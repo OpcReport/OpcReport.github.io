@@ -131817,4 +131817,181 @@
         <tag>Alarmy</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Under $400 to $50K a Month: The One-Week AI App Playbook</title>
+    <url>/opc-report-2026-12-02-1606/</url>
+    <content><![CDATA[<p>Misha Manevich is a college student on a gap year. Twelve months ago he was broke and had shipped nothing that worked — a fitness app called Aesthetics AI and a TikTok Shop discovery tool both went nowhere. Then he changed one variable: instead of hunting for an original idea, he entered a niche that was already paying, and shipped into it in one week. His peptide-tracking app Stacker pulled in roughly $50,000 over the trailing 28 days (about $23,000 in true MRR — he flags the gap himself) with roughly 4,000 to 5,000 new users per day, per his Starter Story interview. This report breaks down his exact machine, then stress-tests it against a Stripe-verified $46K-a-month case, a $1,500-a-month floor case, and one cautionary tally from the most-watched indie founder on the internet.</p>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p><strong>Main case: Stacker — the one-week remix that prints $50K per 28 days.</strong> Misha’s insight inverts standard startup advice. The peptide-tracking niche (people on GLP-1 drugs and other peptides tracking supplies and doses) had already “completely exploded” — a dozen or more trackers existed. He did not claim white space. He studied the two leaders, Pep AI and Peptide Pal, judged them “crowded with features and bloated,” and built the simple version for newcomers. His design reference came from outside the category entirely: he copied the structure of Cal AI, a calorie tracker, because the format maps onto peptide tracking. Build-wise, Claude wrote nearly the whole app; the idea hit the App Store within one week. Distribution was the real engine: he posted TikTok slideshows himself, 2-3 times a day across several accounts, which alone carried Stacker from zero to $5K-$10K a month. Once revenue flowed, he hired a VA to produce the slideshows and ran 5-10 TikTok accounts through a hosting service called Doublespeed AI, then layered paid UGC on top — that took him from $20K to about $50K a month. The cash-flow hack: RevenueCat’s expedited payouts gave him Apple revenue the next day instead of two months later, and he reinvested it daily. Two honest caveats: the $50K figure is founder-reported (though he shows the RevenueCat dashboard on camera), and the revenue-vs-MRR gap is real — annual plans bill about $60 upfront while only ~$6 a month counts toward MRR, so the cash number flatters the run rate. He is also explicit that outright copying violates Apple’s terms; the play is the remix with a spin, not the clone.</p>
+<p><strong>Verified counterweight: Feather.so — what audited numbers look like.</strong> Bhanu Teja Pachipulusu built Feather, a solo product that turns Notion pages into fast, SEO-friendly blogs. Per Indie Hackers’ Stripe Live Verified feed (synced November 30, 2026), Feather does about $46,000 a month — roughly $552K ARR — on tiered pricing of $39-$99 a month. The lesson is patience, not speed: Feather has been grinding for years in the Notion ecosystem, riding a platform with a massive installed base, and publishing monthly growth curves on Indie Hackers the whole time. One person, one platform’s users, one recurring problem.</p>
+<p><strong>Floor case: VibeLing — $1,500 a month and every launch rule broken on purpose.</strong> Vitaly Pavlenko built a vocabulary app in 2025 for exactly one user: himself. No market research, no competitor analysis, no interviews — the opposite of this week’s main case, and it still worked, slowly. Today VibeLing has 13,000+ installs and about $1,500 a month (RevenueCat screenshot in his Indie Hackers post, December 2026). The turning point was quality compounding: paying-user share went from 1% to 5%, store rating from 3.7 to 4.45, and the app began ranking top-10 in store search in several countries — organic installs no longer depended on his posts. A 60-person Telegram community now helps shape the roadmap. Below our $2,800 target, yes — but it is the honest median of what “build something you love” actually yields, and the 5% conversion shows the ceiling is real.</p>
+<p><strong>Reality check: Marc Lou’s November tally — revenue streams rot.</strong> Marc Lou posted his November numbers on X (November 30, 2026): about $105,143 across his portfolio. The detail worth your attention: ShipFast, the boilerplate that made him famous, made $548 — he wrote “R.I.P.” next to it — and his coding course made $2,639, both down month-over-month. The biggest line was TrustMRR, his year-old marketplace for buying and selling software businesses, at $40,023. The man who built his name selling one product now lives off a portfolio where the winners rotate every few months. If a founder with 8,453 customers sees a flagship decay to $548 a month, your plan needs more than one revenue stream too.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>The stack below is Stacker’s actual stack, grouped by the job it does. Total fixed cost: roughly $346 a month before revenue-share tools.</p>
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Cost</th>
+<th>Why this one</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build</td>
+<td>Claude</td>
+<td>$200&#x2F;mo</td>
+<td>Wrote nearly the whole app — the abstraction level means a non-expert ships in a week; Misha’s quote: “within one week of having my idea, I had my app on the App Store”</td>
+</tr>
+<tr>
+<td>Build</td>
+<td>Xcode</td>
+<td>Free</td>
+<td>Required for iOS; no alternatives</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Supabase</td>
+<td>$100&#x2F;mo</td>
+<td>Auth, database and storage in one; free tier exists but a live app outgrows it fast</td>
+</tr>
+<tr>
+<td>Hosting</td>
+<td>Vercel</td>
+<td>$20&#x2F;mo</td>
+<td>Zero-config hosting for the web components</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Sentry</td>
+<td>$26&#x2F;mo</td>
+<td>Crash reports are how a solo founder finds bugs users won’t report</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Mixpanel + PostHog</td>
+<td>Free tiers</td>
+<td>Two free tiers beat one paid tool; funnel data decides what to fix next</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>RevenueCat</td>
+<td>1% of revenue</td>
+<td>Subscription infrastructure plus the real weapon: expedited payouts — cash the next day instead of Apple’s two-month delay</td>
+</tr>
+<tr>
+<td>Paywall</td>
+<td>Superwall</td>
+<td>1% of revenue</td>
+<td>Paywall A&#x2F;B testing without app releases; priced only when you earn</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>TikTok slideshows</td>
+<td>$0 (self-made)</td>
+<td>2-3 posts a day per account; free, scrappy, and the only channel that got Stacker to $5K&#x2F;mo</td>
+</tr>
+<tr>
+<td>Distribution (scale)</td>
+<td>Doublespeed AI</td>
+<td>Varies</td>
+<td>Hosts&#x2F;buys TikTok accounts and auto-posts the VA’s slideshows; note the platform-risk: multi-account automation brushes against TikTok’s terms</td>
+</tr>
+<tr>
+<td>Labor</td>
+<td>Virtual assistant</td>
+<td>Rev-share &#x2F; wage</td>
+<td>Took slideshow production off Misha’s plate once revenue justified it — the first “hire” that is really just a content pipeline</td>
+</tr>
+</tbody></table>
+<p>For the slower path, Feather’s counter-stack is Notion (free, the product’s entire data source), a Next.js front end, and Stripe — proof that a $46K-a-month business runs on borrowed infrastructure.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check first:</strong></p>
+<ol>
+<li>What am I genuinely good at — content, code, design, or just relentless daily posting?</li>
+<li>Which niche is <em>already</em> paying someone else? (List two market leaders with visible revenue before anything else.)</li>
+<li>Can AI cut the build to one week? If the answer is “two months,” the niche will move.</li>
+<li>What do the leaders do badly — usually it is feature bloat aimed at power users, leaving beginners stranded?</li>
+<li>Can I sustain 2-3 posts a day for 30 days without a budget? If not, pick a different channel first.</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — pick the niche by its receipts.</strong> Find a category where two or more apps are visibly making money (public dashboards, TrustMRR, Starter Story). Tear both down feature by feature; interview at least 10 beginners in the niche about what confuses them. Cost: $0. Pitfall: falling in love with your “unique idea” — Misha’s original ideas all failed.</li>
+<li><strong>Week 2 — build the simple version in one week.</strong> Claude ($200&#x2F;mo) + Supabase free tier + Vercel free tier. Steal the <em>format</em> from an adjacent proven app, not the app itself. Hard deadline: 7 days, ship imperfect. Pitfall: adding features to match the incumbents — your whole wedge is having fewer.</li>
+<li><strong>Week 3 — distribution before polish.</strong> Post TikTok slideshows 2-3 times a day on 3 accounts, targeting the niche’s own hashtags. Zero dollars, all consistency. This is the phase that got Stacker to $5K-$10K a month, and most builders quit during it. Pitfall: judging by day 3; judge at post 60.</li>
+<li><strong>Week 4 — first money, then reinvest it same-day.</strong> Set up RevenueCat (1%) and Superwall (1%); push an annual plan hard, but know its cash flatters your MRR. Apply for expedited payouts so tomorrow’s revenue funds tomorrow’s VA. Pitfall: celebrating the cash number while the true MRR is a quarter of it.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open the App Store and find one paid niche with two mediocre leaders — search terms like “tracker,” “log,” “manager” plus any niche community you belong to. Then write down, in one sentence, the version a complete beginner would understand. One evening, zero dollars, and it either kills the idea or gives you Week 2’s build spec.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>The “simple tracker” remix formula.</strong> Target: any exploding niche with bloated incumbents (GLP-1 was the 2026 template; watch whatever community is next). Entry: Claude build week + TikTok slideshows. Starting cost: about $350&#x2F;mo in tools, $0 marketing.</li>
+<li><strong>Platform-wrapper SaaS.</strong> Target: the Notion&#x2F;Feather pattern — a huge platform whose users need export, publishing, or analytics. Entry: one script that solves one recurring chore, priced $39-$99&#x2F;mo. Starting cost: under $100&#x2F;mo.</li>
+<li><strong>Spec tools for the AI-coding crowd.</strong> Target: people with Claude&#x2F;Cursor subscriptions who ship slop without a spec — CodeGuide reportedly runs about $42K MRR at $29&#x2F;mo selling PRDs and docs that coding agents read first. Entry: templated spec generator, sold where builders already are. Starting cost: under $80&#x2F;mo.</li>
+<li><strong>Quality-first niche apps.</strong> Target: crowded categories (vocabulary, habits, water intake) where trust is won by ratings, not ads. Entry: 12 months of iteration toward a 4.5-star rating and a small community. Starting cost: near zero, patience required — expect $1,500&#x2F;mo before you expect $15K.</li>
+<li><strong>Micro-M&amp;A marketplace services.</strong> Target: solo founders who want out (median exit is 2.2× annual revenue). TrustMRR clears $40K&#x2F;mo doing this at scale; a solo version is curation plus escrow hand-holding in one niche. Starting cost: a directory site, under $50&#x2F;mo.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>StepFun shipped Step 5 on December 1: intelligence index up from 29 to 40, API cost down 36%, output tokens down 53%</strong> — and it is live on OpenRouter, plus a wave of coding platforms that made it free or near-free this month (Qoder’s first month at $4.90, Command Code’s zero-fee MOAT plan). The per-task price of the AI inside your product is falling every month while quality climbs. <em>What it means for you:</em> your product’s gross margin improves automatically — re-price your model costs quarterly and pick models by cost-per-completed-task, not by brand loyalty.</li>
+<li><strong>The Sandbox opened its AI game studio free to everyone on December 1</strong> — natural language to runnable TypeScript, with multiplayer, servers, player accounts and Xsolla global payments (1,000+ payment methods, 200+ countries) built in, plus a $1M creator payout pool. The “last mile” of shipping a game — hosting, accounts, payments — is now a free bundle. <em>What it means for you:</em> you can put a monetizable game live with a link and zero infrastructure spend; the cost of testing a game-as-side-income hypothesis just dropped to a weekend.</li>
+</ol>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Investment</th>
+<th>Output</th>
+<th>Channel</th>
+<th>Timeline</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Stacker (Misha Manevich)</td>
+<td>~$346&#x2F;mo tools + VA</td>
+<td>~$50K per 28 days; ~$23K true MRR; 4-5K new users&#x2F;day</td>
+<td>TikTok slideshows 2-3x&#x2F;day → VA → paid UGC</td>
+<td>Idea to App Store in 1 week; $50K&#x2F;mo within ~1 year; two failed apps first</td>
+<td>Founder-reported, RevenueCat dashboard shown on camera</td>
+</tr>
+<tr>
+<td>Feather.so (Bhanu Teja Pachipulusu)</td>
+<td>Solo, borrowed infra (Notion + Stripe)</td>
+<td>$46K&#x2F;mo, ~$552K ARR</td>
+<td>Notion ecosystem + monthly IH growth posts</td>
+<td>Multi-year grind to verified scale</td>
+<td>Stripe Live Verified, synced 2026-11-30</td>
+</tr>
+<tr>
+<td>VibeLing (Vitaly Pavlenko)</td>
+<td>Self-funded nights-and-weekends</td>
+<td>~$1,500&#x2F;mo; 13K installs; 5% pay conversion</td>
+<td>App store search + 60-person community</td>
+<td>Built 2025; months at ~$400&#x2F;mo before compounding</td>
+<td>RevenueCat screenshot in IH post (Dec 2026)</td>
+</tr>
+<tr>
+<td>Marc Lou (portfolio)</td>
+<td>16 revenue streams</td>
+<td>~$105K Nov total; ShipFast $548 (down), TrustMRR $40K</td>
+<td>Own audience + marketplace</td>
+<td>Flagship decayed within ~2 years</td>
+<td>Founder tally on X, 2026-11-30</td>
+</tr>
+</tbody></table>
+<p>The pattern across all four: nobody won with an original idea. The winners picked a niche that already pays, shipped embarrassingly fast (or iterated patiently), and treated distribution — not code — as the product. Pick your niche by its receipts this week.</p>
+<hr>
+<p><em>Sources: Starter Story interview with Misha Manevich (November 2026); Indie Hackers Stripe Live Verified feed (November 30, 2026); Vitaly Pavlenko’s Indie Hackers post (December 2026); Marc Lou on X (November 30, 2026); StepFun &#x2F; The Sandbox announcements (December 1, 2026). Founder-reported figures are flagged as such. Data is for reference only — verify before you build.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+        <tag>TikTok-Marketing</tag>
+        <tag>Mobile-App</tag>
+        <tag>Stacker</tag>
+        <tag>RevenueCat</tag>
+        <tag>AI-Build</tag>
+      </tags>
+  </entry>
 </search>
