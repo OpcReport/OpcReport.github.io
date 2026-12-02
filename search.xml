@@ -131994,4 +131994,97 @@
         <tag>AI-Build</tag>
       </tags>
   </entry>
+  <entry>
+    <title>One-Time $19 Mac App, $14K a Month: Four Verified Solo Plays</title>
+    <url>/opc-report-2026-12-02-2103/</url>
+    <content><![CDATA[<p>Most solo-founder revenue stories you see are subscriptions. This week’s four cases are almost all the opposite: one-time purchases, on-device processing, zero-server apps — business models where the cost structure is nearly flat and the margin is nearly 100%. All four have payment-processor-verified numbers on TrustMRR, and two of them are currently listed for sale, which means you can read the asking prices as a market quote on what a working solo business is actually worth. Here is the playbook, the honest floor, and the steps to copy the most repeatable one.</p>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p><strong>Toolbox — Nikhil Barik, one person, $14.1K in November from a $19 one-time purchase</strong> (TrustMRR listing, revenue verified via DodoPayment API key, updated December 1, 2026; founder’s product update post, December 2). Toolbox is a native SwiftUI Mac app with 100+ offline tools — compress video, edit PDFs, remove backgrounds, transcribe audio — and the entire pitch is “everything runs on your Mac, no account, no uploads, no subscription.” Pricing is one-time: $19 for 1 Mac, $29 for 3, $39 for 5, with purchasing-power-parity discounts in cheaper countries. The verified numbers: $19,052 all-time since launching October 20, 2026 — six weeks — with $14,055 in the last 30 days (+150% versus the previous period) and 950+ paying customers, roughly $20 per customer. Investment was essentially one developer’s time plus the $99&#x2F;year Apple developer fee; the app is Apple-notarized, ships through the Raycast Store as well as its own site, and auto-updates via Sparkle. Distribution: X (2,156 followers) plus SEO and Google search on a domain rating of just 8&#x2F;100 — early traffic came from build-in-public posts, not backlinks. The kicker: Barik listed Toolbox for sale on TrustMRR at $250,000 asking (about 1.5x annualized revenue) — six weeks from commit to sellable asset. Honest caveats: one-time pricing means the revenue resets to zero every month and must be re-earned by new customers; a 100-tool utility spreads thin on support; and listing revenue right before a sale is exactly when platforms warn you to scrutinize the curve.</p>
+<p><strong>Vsub — Ethan Nguyen, Vietnam, $13.2K MRR payment-verified while claiming much more</strong> (The AI Receipts case study, December 1, 2026; TrustMRR verification via Lemon Squeezy API key, last synced December 1). Vsub turns a script into a narrated, illustrated faceless video — stickman, cartoon and claymation templates — for YouTube automation channels. The verified slice: $13,200 MRR on Lemon Squeezy, where TrustMRR can read the payment API directly. The unverified claims stack on top: the founder’s sale listing says total MRR is “about $50K” including PayPal, his X bio says “$80K&#x2F;mo ($1.6M total),” and those two claims contradict each other — which is precisely why you anchor on the verified $13.2K. Pricing runs $99&#x2F;month Premium (<del>81 minutes of video) to $499&#x2F;month Max (</del>616 minutes), with a 25% discount for three months prepaid; the 60% profit margin on the listing is founder-entered. Vsub was founded in March 2024, grew through YouTube-search demand for faceless-channel tools, and was listed for sale on November 26 — again, a founder choosing to rotate out of a working business. The teaching value here is not the headline; it is learning to read a verified figure and a claimed figure as two different facts about the same business.</p>
+<p><strong>Stampa — T Timothy, United States, $388 MRR at a 100% margin from an on-device niche app</strong> (TrustMRR listing, RevenueCat-verified, updated November 27, 2026). Stampa turns your iPhone photos into collectible postage-stamp cutouts and handmade-looking scrapbook pages — themed collections, a calendar diary, washi tape and stickers. It is subscription-only ($6.99&#x2F;month, $39.99&#x2F;year, localized across 16 languages), ad-free, and privacy-focused. The verified numbers: $6,432 all-time, $388 MRR from 103 active subscriptions, 28,000+ downloads, 4.4&#x2F;5 from 700+ ratings across 79 countries. The structural detail worth copying: 100% profit margin, because all processing happens on-device — no servers, no AI inference bills, nothing that scales with users. Growth is fully organic TikTok and Instagram; the founder is one person, bootstrapped, on an Expo&#x2F;React Native stack with RevenueCat handling subscriptions. Yes, $388 MRR is far below the $2,800 target. But this is what a zero-cost-structure niche app looks like at month eight: profitable from the first dollar, no burn, and compounding on a 4.4-star rating.</p>
+<p><strong>WalletGPT — Afaq Ahmed, Pakistan, $47 MRR after almost two years: the honest floor</strong> (TrustMRR listing, RevenueCat-verified, checked November 27, 2026; PrintCashWithAI profile). WalletGPT is a voice-first expense tracker — say what you spent, AI organizes it — with no bank linking, no account, data kept on-device, in 12 languages and 55+ currencies. Verified: $47.41 MRR, $33.45 in the last 30 days, $1,375 all-time, 20 subscriptions, founded February 2025, one person, bootstrapped. Pricing is $3.99&#x2F;month, $49.99&#x2F;year, $49.99 lifetime. Every structural mistake is on display: a category dominated by free apps, lifetime deals capping future revenue, a niche where voice input is a nice-to-have rather than a painkiller, and distribution that never found a channel. This is not a failure — $1,375 from a side project is real money — but it is the median outcome most app-store builds actually produce, and every article on this site should show one. Compare it with Stampa, launched two months later: same solo app-store route, but a sharper emotional niche, organic video distribution, and no lifetime tier. The gap between $47 and $388 MRR is not luck; it is positioning and distribution.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most repeatable path this week is Toolbox: a one-time-purchase, offline-first utility with near-zero running costs. Steps:</p>
+<ol>
+<li><strong>Pick one file-format pain you already have.</strong> PDF merging, video compression, background removal, audio transcription — categories where people currently upload private files to sketchy websites. Your unfair advantage is that you are the user. Cost: $0.</li>
+<li><strong>Study the single-purpose app graveyard, then bundle.</strong> Toolbox’s insight is that nobody wants ten $5 apps doing related jobs on one Mac; they want one $19 app doing all of them. List 8-12 tools in one category cluster (video+audio is the densest). Ship 20-30 tools at launch; the “100+” count is a marketing artifact, but breadth is the pitch. Cost: $0.</li>
+<li><strong>Build native with an AI coding agent.</strong> SwiftUI + Claude Code or Cursor gets a non-expert to a working Mac app in 2-3 weeks — Toolbox is a SwiftUI app from one person. You need Xcode (free), an Apple developer account ($99&#x2F;year), and Apple notarization (included). Avoid Electron: “runs offline, files never leave your Mac” is the entire trust pitch, and it requires a native binary.</li>
+<li><strong>Charge one-time from day one and put PPP pricing in.</strong> $19-39 one-time with purchasing-power tiers removes the trial-optimization work of subscriptions and converts impulse traffic. Tool: Dodo Payments or Paddle as merchant of record (Toolbox uses Dodo, which is also what makes the revenue verifiable on TrustMRR). Cost: ~5-6% of revenue.</li>
+<li><strong>Distribute where the trust decision happens.</strong> Post build-in-public on X with screen recordings of the ugliest jobs (compressing a 2GB video in 40 seconds); list in the Raycast Store for free developer-audience reach; submit the site to Mac utility directories. Toolbox hit $14K&#x2F;month on a DR-8 domain — community chatter, not SEO, carried the first month. Cost: $0.</li>
+<li><strong>Decide early: compound it or flip it.</strong> Toolbox listed at ~1.5x annualized revenue after six weeks. A subscription business compounds; a one-time-purchase business either keeps shipping new tools or becomes an asset to sell. Both are valid — pick on day one.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open your Applications folder and your browser history, and list every single-purpose utility site or app you used in the last 30 days. Circle the three you used most. That cluster is your $19 bundle, and validating it costs one afternoon of reading App Store reviews for the paid apps in that cluster — specifically the 2-star reviews, which are your feature list.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>One-time offline utility bundles for one profession.</strong> Target: accountants, real-estate agents, teachers — people who handle sensitive files and hate uploading them. Entry: SwiftUI (or Windows&#x2F;WPF) bundle of 20-30 tools, $29-49 one-time with PPP tiers. Starting cost: ~$99&#x2F;year developer fee.</li>
+<li><strong>Faceless-video generation for one neglected language or format.</strong> Target: YouTube automation creators in non-English markets (Vsub’s templates are English-centric). Entry: script-to-video pipeline on cheap model APIs, credit-based $49-99&#x2F;mo pricing. Starting cost: ~$50&#x2F;month in API spend.</li>
+<li><strong>On-device memory&#x2F;nostalgia niche apps.</strong> Target: scrapbookers, travelers, new parents — emotional niches with zero tolerance for “upload your baby photos to our servers.” Entry: Expo&#x2F;React Native + on-device processing, $6.99&#x2F;mo, RevenueCat. Starting cost: $0 beyond the $99&#x2F;year Apple fee.</li>
+<li><strong>Lemon Squeezy migration kits.</strong> Target: the thousands of sellers who must leave Lemon Squeezy before payments stop March 31, 2027 (see Signals). Entry: a migration checklist, subscription-porting scripts, or done-for-you service at $200-500 per store. Starting cost: ~$0.</li>
+<li><strong>Micro-SaaS on the new price floor.</strong> Target: hobbyists and small teams priced out of $20&#x2F;month AI tools. Entry: build on models that just got 87% cheaper (see Signals), charge $3-5&#x2F;month. Starting cost: ~$10&#x2F;month in API spend.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ul>
+<li><strong>Lemon Squeezy is shutting down payments: new store registrations closed November 16, 2026, and payments stop March 31, 2027</strong> (Lemon Squeezy announcement, November 16; seller confirmations on active listings). Thousands of indie products — including verified ones like Vsub — sit on its rails and must migrate to Stripe, Paddle or alternatives within four months. What it means for you: if you are on Lemon Squeezy, start migrating this month — migration is a queue, not a switch; and if you sell services, a four-month, thousands-of-sellers migration wave is a momentary window for paid migration help.</li>
+<li><strong>DeepSeek cut DeepSeek V4.1 Flash 1017 prices effective December 2, 2026: input $0.15 → $0.02 per million tokens, output $0.60 → $0.20, cached input $0.003 → $0.001</strong> (llmprices.net price-change tracker, December 2). At $2 per 100M cached-input tokens, the cost floor for agentic backends dropped roughly 87% again. What it means for you: product ideas that failed margin math at $20&#x2F;month of AI cost now clear at $3&#x2F;month price points — re-run the numbers on any tool you shelved this year.</li>
+</ul>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; Team</th>
+<th>Investment</th>
+<th>Revenue (verified)</th>
+<th>Timeline</th>
+<th>Main channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Toolbox (Mac utility, one-time $19-39)</td>
+<td>Nikhil Barik, solo, bootstrapped</td>
+<td>Dev time + $99&#x2F;yr Apple fee</td>
+<td>$14.1K Nov 2026; $19,052 all-time; 950+ customers (DodoPayment via TrustMRR, Dec 1)</td>
+<td>Launched Oct 20, 2026; listed for sale at $250K after 6 weeks</td>
+<td>X build-in-public + SEO + Raycast Store</td>
+</tr>
+<tr>
+<td>Vsub (AI faceless video SaaS)</td>
+<td>Ethan Nguyen, solo, Vietnam</td>
+<td>Founded Mar 2024, solo-built</td>
+<td>$13.2K MRR verified (Lemon Squeezy via TrustMRR, Dec 1); claims of $50K-80K total unverified&#x2F;conflicting</td>
+<td>20 months to verified $13.2K; listed for sale Nov 26, 2026</td>
+<td>YouTube search + faceless-creator community</td>
+</tr>
+<tr>
+<td>Stampa (photo-stamp scrapbook app)</td>
+<td>T Timothy, solo, US</td>
+<td>Dev time + $99&#x2F;yr Apple fee; $0 server cost</td>
+<td>$388 MRR, 103 subs, $6,432 all-time, 28K downloads (RevenueCat via TrustMRR, Nov 27)</td>
+<td>Founded Apr 2026, ~8 months</td>
+<td>Organic TikTok + Instagram</td>
+</tr>
+<tr>
+<td>WalletGPT (voice expense tracker)</td>
+<td>Afaq Ahmed, solo, Pakistan</td>
+<td>Dev time + $99&#x2F;yr Apple fee</td>
+<td>$47.41 MRR, 20 subs, $1,375 all-time (RevenueCat via TrustMRR, Nov 27)</td>
+<td>Founded Feb 2025, ~22 months</td>
+<td>App store search only — the cautionary baseline</td>
+</tr>
+</tbody></table>
+<p><strong>Sources:</strong> TrustMRR listings for Toolbox (DodoPayment-verified, updated December 1, 2026), Stampa (RevenueCat-verified, November 27) and WalletGPT (RevenueCat-verified, November 27); The AI Receipts Vsub case study (TrustMRR&#x2F;Lemon Squeezy verification, December 1, 2026); Lemon Squeezy shutdown announcement (November 16, 2026); llmprices.net price-change tracker (December 2, 2026); founder product updates on X (December 2, 2026).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>AI-Video</tag>
+        <tag>TrustMRR</tag>
+        <tag>Mac-App</tag>
+        <tag>RevenueCat</tag>
+        <tag>Toolbox</tag>
+        <tag>One-Time-Purchase</tag>
+        <tag>Vsub</tag>
+      </tags>
+  </entry>
 </search>
