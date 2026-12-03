@@ -132087,4 +132087,395 @@
         <tag>Vsub</tag>
       </tags>
   </entry>
+  <entry>
+    <title>5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play</title>
+    <url>/opc-report-2026-12-03-1150/</url>
+    <content><![CDATA[<h1 id="5-Days-to-Build-5-000-a-Month-The-Slow-Burn-Solo-App-Play"><a href="#5-Days-to-Build-5-000-a-Month-The-Slow-Burn-Solo-App-Play" class="headerlink" title="5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play"></a>5 Days to Build, $5,000 a Month: The Slow-Burn Solo App Play</h1><p><strong>OPC Report · December 3, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>This week’s main case is the opposite of every “I hit $50K in a week” thread, and that is exactly why it is copyable: the money is real, the input was almost zero, and the timeline is honest.</p>
+<h3 id="The-main-case-Shaun-Donnelly-and-Personal-Best"><a href="#The-main-case-Shaun-Donnelly-and-Personal-Best" class="headerlink" title="The main case: Shaun Donnelly and Personal Best"></a>The main case: Shaun Donnelly and Personal Best</h3><p>Shaun Donnelly is a software engineer in London with about 15 years in the industry. In May 2020, during lockdown, he started a throwaway side project: an iOS app that ranks your three best workouts by distance, calories, and duration. He built the first version in roughly <strong>5 days</strong>, learning SwiftUI from Paul Hudson’s free tutorials at hackingwithswift.com as he went.</p>
+<p>The numbers, as he shared in a recent interview:</p>
+<ul>
+<li><strong>Revenue: about $5,000 MRR</strong> and still growing, while he deliberately keeps the pace slow</li>
+<li><strong>Users: 500,000+ downloads, roughly 50,000 monthly active users</strong></li>
+<li><strong>Distribution: featured on the App Store multiple times, and the app appeared briefly in the WWDC 2026 keynote</strong></li>
+<li><strong>Cost base: an Apple Developer account ($99&#x2F;year) and his time. The only major stack change in six years was adding Claude Code to speed up feature work</strong></li>
+<li><strong>The life design: he left his full-time job and moved to part-time contract work, so the app is not yet his sole income and he is not burning savings</strong></li>
+</ul>
+<p>Total cash investment across the entire run: comfortably under $1,000 in developer fees and tooling. The investment that mattered was consistency: he kept shipping one small feature at a time for over six years, and let the App Store’s editorial featuring and word of mouth do the distribution.</p>
+<h3 id="Why-this-is-a-Copy-This-case"><a href="#Why-this-is-a-Copy-This-case" class="headerlink" title="Why this is a Copy-This case"></a>Why this is a Copy-This case</h3><ol>
+<li><strong>It was built for himself first.</strong> Fitness was the one thing that got him out of the house during lockdown. No market research, no landing page test. He was user #1, and that kept him shipping when the metrics were flat.</li>
+<li><strong>Version 1 was embarrassingly small.</strong> Rank your best three workouts. That is it. He did not need to validate the idea, because he was the customer.</li>
+<li><strong>The niche does its own marketing.</strong> Workout logging has a huge, permanent search volume inside the App Store, and Apple’s editorial team actively looks for well-made apps in that category to feature. Free distribution, forever.</li>
+<li><strong>The economics are brutal in a good way.</strong> At $5,000 MRR with essentially no team and no ad spend, his margin is north of 90%. Part-time contract work covers his rent while the app compounds.</li>
+</ol>
+<h3 id="The-honest-catch"><a href="#The-honest-catch" class="headerlink" title="The honest catch"></a>The honest catch</h3><p>Six and a half years is the real timeline to a comfortable $5,000 MRR. If you need money this quarter, this is the wrong template. But as a parallel track — build in the margins, keep costs at zero, let time do the compounding — it is the highest-survival-rate play in this entire report, because it never required a single dollar of risk capital.</p>
+<h3 id="The-contrast-set-three-fresh-data-points-from-the-other-end-of-the-curve"><a href="#The-contrast-set-three-fresh-data-points-from-the-other-end-of-the-curve" class="headerlink" title="The contrast set: three fresh data points from the other end of the curve"></a>The contrast set: three fresh data points from the other end of the curve</h3><ul>
+<li><strong>Manner</strong> (founder Conner, United States): a B2B tool that feeds your AI assistant your business’s prices, people, and rules so it quotes and follows up correctly. Founded <strong>October 2026</strong> — about two months old. Solo, bootstrapped, zero backlinks, no audience. <strong>$507 MRR, Stripe-verified on TrustMRR as of December 3, 2026</strong>, from just 3 active subscriptions at $129-$599&#x2F;month. Two months from zero to first recurring revenue with no marketing channel at all — the product is the pitch.</li>
+<li><strong>veedio</strong> (founder millet, Austin, TX): AI short-form video on autopilot — it makes clips and posts them to TikTok, Reels, and Shorts, then learns from what performs. Founded September 2026, solo, bootstrapped, built in public on Next.js. <strong>$258 MRR, Stripe-verified</strong>, 12 paying subscriptions, roughly 2,191 registered users, $7-$149&#x2F;month tiers. Channel so far: SEO and content marketing. Launching on Product Hunt December 5.</li>
+<li><strong>SpaceWise</strong> (founder Ojas): a $7.99 Mac utility for developers. He launched with <strong>about 50 X followers</strong>, made his <strong>first $100 from 20+ sales</strong> — the first two within 10 days, from direct DMs — hit top 3 on a Peerlist Launchpad launch, and his single biggest week was Black Friday. No audience, no ads, just one-to-one conversations and listing everywhere free.</li>
+<li><strong>The floor, in public:</strong> SideRoad, a one-person portfolio experiment, publishes every dollar on a live ledger: <strong>26 builds in 26 weeks, $22.55 earned this month, best month ever $45.19</strong>. Most solo portfolios look like this. The three cases above are what separates the ones that get picked up by an App Store editor, a niche B2B buyer, or a DM list.</li>
+</ul>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>The stack below maps to what these four founders actually used, grouped by the job it does.</p>
+<h3 id="Building-the-product"><a href="#Building-the-product" class="headerlink" title="Building the product"></a>Building the product</h3><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier?</th>
+<th>Real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Swift + SwiftUI</td>
+<td>Native iOS app; Apple’s editorial featuring only goes to native, polished apps — that is Personal Best’s entire distribution engine</td>
+<td>Xcode is free</td>
+<td>$0 + $99&#x2F;yr developer account</td>
+</tr>
+<tr>
+<td>Paul Hudson’s hackingwithswift.com</td>
+<td>The free tutorial track Donnelly used to go from zero SwiftUI to shipped in 5 days</td>
+<td>Fully free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Claude Code</td>
+<td>Donnelly’s only stack addition in 6 years — feature work that took days now takes hours</td>
+<td>Trial credits</td>
+<td>$20-$200&#x2F;mo depending on plan</td>
+</tr>
+<tr>
+<td>Next.js + Vercel</td>
+<td>veedio’s frontend; deploy from git in minutes, no server admin</td>
+<td>Yes, generous hobby tier</td>
+<td>$0 to start, ~$20&#x2F;mo later</td>
+</tr>
+</tbody></table>
+<h3 id="Content-and-marketing"><a href="#Content-and-marketing" class="headerlink" title="Content and marketing"></a>Content and marketing</h3><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier?</th>
+<th>Real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Direct DMs</td>
+<td>SpaceWise’s first two sales came from DMs, not broadcasts. With 50 followers, one-to-one beats audience-building</td>
+<td>Free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Peerlist Launchpad</td>
+<td>Weekly launch board for builders; SpaceWise hit top 3 and got his first wave there</td>
+<td>Free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Product Hunt</td>
+<td>veedio launches Dec 5; a featured launch is still the cheapest burst of early adopters</td>
+<td>Free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>TrustMRR listing</td>
+<td>Manner’s $507 MRR is Stripe-verified there — third-party proof converts skeptical B2B buyers</td>
+<td>Free</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>SEO content pages</td>
+<td>veedio’s only channel pre-launch; comparison and use-case pages compound</td>
+<td>Free</td>
+<td>Your time</td>
+</tr>
+</tbody></table>
+<h3 id="Backend-and-operations"><a href="#Backend-and-operations" class="headerlink" title="Backend and operations"></a>Backend and operations</h3><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier?</th>
+<th>Real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>RevenueCat</td>
+<td>The standard for iOS subscription management and app-store analytics</td>
+<td>Free under $2.5K&#x2F;mo tracked revenue</td>
+<td>$0 until meaningful scale</td>
+</tr>
+<tr>
+<td>Supabase</td>
+<td>Auth + database on the free tier is enough for the first several hundred users</td>
+<td>Yes</td>
+<td>$0 to start</td>
+</tr>
+</tbody></table>
+<h3 id="Payments-and-monetization"><a href="#Payments-and-monetization" class="headerlink" title="Payments and monetization"></a>Payments and monetization</h3><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier?</th>
+<th>Real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Stripe</td>
+<td>Both Manner and veedio verify revenue through it; B2B buyers expect it</td>
+<td>Pay per transaction</td>
+<td>2.9% + $0.30</td>
+</tr>
+<tr>
+<td>Apple In-App Purchase</td>
+<td>Mandatory for digital features inside iOS apps; Personal Best’s subscriptions run through it</td>
+<td>Pay per transaction</td>
+<td>15% (small business program)</td>
+</tr>
+</tbody></table>
+<p>Note: Lemon Squeezy has stopped new store registrations (as of November 16, 2026) and shuts payments down on March 31, 2027 — start any new storefront on Stripe, Paddle, or DodoPayment instead.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><h3 id="The-5-question-self-check-first"><a href="#The-5-question-self-check-first" class="headerlink" title="The 5-question self-check first"></a>The 5-question self-check first</h3><ol>
+<li><strong>What am I already good at?</strong> Donnelly had 15 years of engineering; but the pattern also worked for a non-coder building on no-code tools. Your edge can be domain knowledge, not code.</li>
+<li><strong>Which niche has a permanent, boring pain?</strong> Workout logging, appointment reminders, invoice chasing — permanent demand beats trendy demand.</li>
+<li><strong>Can AI make me 10x faster at serving it?</strong> Claude Code cut Donnelly’s feature cycle from days to hours; for a B2B tool like Manner, the AI <em>is</em> the product.</li>
+<li><strong>What is broken about the current solution?</strong> Donnelly’s v1 ranked only three workouts — deliberately simple where competitors were bloated. Manner exists because generic AI assistants quote wrong prices.</li>
+<li><strong>Can I ship an MVP in under 3 months?</strong> Donnelly shipped in 5 days. Manner in weeks. If your answer is “6 months”, cut the scope in half, twice.</li>
+</ol>
+<h3 id="The-30-day-sprint"><a href="#The-30-day-sprint" class="headerlink" title="The 30-day sprint"></a>The 30-day sprint</h3><p><strong>Week 1 — user interviews and competitive teardown (cost: $0).</strong><br>Talk to at least 10 people in your target niche. Then do what Donnelly did with the peptide tracker space and what Misha did before him: pick the two leading apps or tools in your niche and list exactly where they are bloated. That bloat list is your positioning. Write it down before writing any code.</p>
+<p><strong>Week 2 — build the MVP with AI tools (cost: under $50).</strong><br>One core feature only. Native if you want App Store featuring; a web tool on Next.js + Vercel if you want speed. Use Claude Code or your AI IDE of choice. If you cannot demo the whole thing in one screen-recording, it is still too big.</p>
+<p><strong>Week 3 — seed users and feedback (cost: $0).</strong><br>Launch on Peerlist Launchpad and r&#x2F;SideProject the same week. DM 20 people who complained about the incumbents — SpaceWise’s data says DMs convert better than any broadcast at zero followers. Collect every objection in one sheet.</p>
+<p><strong>Week 4 — iterate and take the first payment, even $7 (cost: $0-$20).</strong><br>Ship the top-requested fix, then turn on Stripe or RevenueCat. Manner got to $507 MRR from three subscriptions — three people paying anything is proof of demand. Price for the buyer’s budget, not your ambition: veedio started at $7&#x2F;month.</p>
+<p><strong>The realistic 30-day outcome:</strong> 0 to $500 MRR if the niche is right, or an honest kill decision. Personal Best took years; Manner took two months; both started with a single paying user in month one of the product existing.</p>
+<h3 id="Your-first-step-this-week"><a href="#Your-first-step-this-week" class="headerlink" title="Your first step this week"></a>Your first step this week</h3><p>Open the App Store or the tool directory your niche lives in, find the two most-downloaded products, and write a one-page teardown of everything they do badly or overcomplicate. Do not build anything yet. That one page is the seed of your positioning, and it costs nothing.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Niche workout&#x2F;health loggers beyond the big categories.</strong> Climbing, running streaks, postpartum recovery, rehab PT homework. Target: the community around that activity. Entry: SwiftUI + RevenueCat, under $100 all-in — Personal Best proves the category compounding works even late.</li>
+<li><strong>“Teach your AI the rules” for one vertical.</strong> Manner is horizontal. The same wedge for dentists, HVAC contractors, or real-estate agents — quote-correct AI follow-ups — is a weekend build on top of any LLM API. Target: small service businesses already paying for a CRM. Entry: prompt-layer tool + Stripe, under $100.</li>
+<li><strong>Faceless short-video autopilot for one boring niche.</strong> veedio is general; a version that turns local real-estate listings or restaurant menus into daily Reels is a tighter wedge with buyers who already pay agencies $500&#x2F;mo. Target: local businesses. Entry: video-gen API + $19-49&#x2F;mo tiers.</li>
+<li><strong>$5-10 one-time Mac utilities for a developer-adjacent pain.</strong> SpaceWise’s whole playbook: DMs first, list on every free directory, launch on Peerlist, treat Black Friday as your paid ad. Entry: under $50, one weekend.</li>
+<li><strong>Revenue-verification setup as a service.</strong> TrustMRR-verified dashboards and public ledgers (the Manner and SideRoad pattern) convert buyers — but most bootstrapped founders will not wire up the Stripe integration themselves. Target: indie makers launching on Product Hunt. Entry: $0 plus templates; charge $49-99 per setup.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>ScaleDown is giving away 50 million tokens, no credit card, for all of December</strong> (verified December 2, 2026), covering its constrained-decoding models for compress, summarize, extract, and classify — then $0.05 per 1M tokens after. Structured-output tasks — the backend of most practical AI tools — just became free to prototype for the entire month. What it means for you: if your idea involves summarizing, extracting, or classifying text, build and demo it this month with $0 inference cost, and your post-January unit economics are already known at half a cent per thousand tasks.</p>
+<p><strong>Mistral released Clipstral, a 1.2B open-weight multimodal embedding model</strong> (December 1, 2026) that maps images, video, and multilingual text into one shared embedding space, with weights, demos, and a technical report public. What it means for you: semantic search across photos and video clips can now run on-device or on a $5 VPS instead of a per-call embedding API — a genuine differentiator for any offline-first or privacy-first app, and free forever once you download the weights.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verification</th>
+<th>Revenue</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Personal Best</td>
+<td>Shaun Donnelly (London)</td>
+<td>iOS workout logger</td>
+<td>Founder-reported, interview</td>
+<td>~$5,000 MRR, 500K+ downloads, 50K MAU</td>
+<td>5-day v1 (May 2020) → $5K MRR over ~6.5 years</td>
+<td>App Store featuring + word of mouth</td>
+<td>&lt;$1,000 lifetime ($99&#x2F;yr)</td>
+</tr>
+<tr>
+<td>Manner</td>
+<td>Conner (US)</td>
+<td>AI rules layer for small business</td>
+<td>Stripe-verified (TrustMRR, Dec 3, 2026)</td>
+<td>$507 MRR, 3 subs</td>
+<td>Oct 2026 → first revenue in ~2 months</td>
+<td>Product-first, no channel yet</td>
+<td>&lt;$100&#x2F;mo tools</td>
+</tr>
+<tr>
+<td>veedio</td>
+<td>millet (Austin)</td>
+<td>AI short-video autopilot</td>
+<td>Stripe-verified (TrustMRR)</td>
+<td>$258 MRR, 12 subs, ~2,191 users</td>
+<td>Sept 2026 → revenue in ~2 months</td>
+<td>SEO&#x2F;content, PH launch Dec 5</td>
+<td>&lt;$100&#x2F;mo tools</td>
+</tr>
+<tr>
+<td>SpaceWise</td>
+<td>Ojas</td>
+<td>$7.99 Mac dev utility</td>
+<td>Founder-reported</td>
+<td>First $100+, 20+ sales</td>
+<td>Weeks</td>
+<td>DMs + Peerlist + Black Friday</td>
+<td>~$0</td>
+</tr>
+<tr>
+<td>SideRoad</td>
+<td>Anonymous solo</td>
+<td>26-build portfolio, public ledger</td>
+<td>Live public ledger</td>
+<td>$22.55 this month; best $45.19</td>
+<td>26 weeks</td>
+<td>Affiliate + content</td>
+<td>~$0</td>
+</tr>
+</tbody></table>
+<p><strong>The pattern across all five:</strong> the winners either picked a niche with free, permanent distribution (App Store editorial, in-app search) or talked to buyers one at a time before they had any audience. None spent meaningful money. The only difference between SideRoad’s $22 and Manner’s $507 in the same two-month window is whether the product solves a painful enough problem that three strangers will pay without being asked twice.</p>
+<hr>
+<p><em>One-person company intel, every day. OPC Report tracks the solo-founder and AI-solopreneur economy with named sources and hard numbers — new reports up to 4x daily.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+        <tag>Personal-Best</tag>
+        <tag>iOS-App</tag>
+        <tag>SwiftUI</tag>
+        <tag>Manner</tag>
+        <tag>veedio</tag>
+        <tag>App-Store</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>30 Tiny Apps, $1 Million: The Portfolio Play Solo Devs Can Copy</title>
+    <url>/opc-report-2026-12-03-1210/</url>
+    <content><![CDATA[<h1 id="30-Tiny-Apps-1-Million-The-Portfolio-Play-Solo-Devs-Can-Copy"><a href="#30-Tiny-Apps-1-Million-The-Portfolio-Play-Solo-Devs-Can-Copy" class="headerlink" title="30 Tiny Apps, $1 Million: The Portfolio Play Solo Devs Can Copy"></a>30 Tiny Apps, $1 Million: The Portfolio Play Solo Devs Can Copy</h1><p><strong>OPC Report · December 3, 2026 · Case-File Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Most one-person-company stories sell you a single winner. This week’s case file is about the opposite bet: ship many small things, expect most to fail, and let the few winners compound. Four named founders, four verification levels — labeled on every number, because a self-reported R$10K and a TrustMRR-verified $28.9K MRR are not the same kind of fact.</p>
+<h3 id="The-main-case-Sanskar-Tiwari-and-the-30-app-portfolio"><a href="#The-main-case-Sanskar-Tiwari-and-the-30-app-portfolio" class="headerlink" title="The main case: Sanskar Tiwari and the 30-app portfolio"></a>The main case: Sanskar Tiwari and the 30-app portfolio</h3><p>Source: Starter Story interview, summarized in Applied AI Hub’s case study (third-party reported, no payment-processor audit).</p>
+<p>Who: Sanskar Tiwari, solo founder, zero full-time employees (“zero people in our team”), six years in.</p>
+<p>What: MagicSlides and a portfolio of 30+ shipped micro-products — mostly single-feature Google Workspace add-ons and web utilities. Eight products make money; roughly 73% of experiments never monetize.</p>
+<p>Numbers: Over $1,000,000 in cumulative revenue — about $856,000 processed through Stripe, $85,000+ via AppSumo, the rest direct and platform sales. Around 1,000 paying customers per month across the portfolio. One product, SheetAI, does $2,000+ MRR on YouTube traffic alone.</p>
+<p>Timeline: $0 in year one, $0 in year two, then compounding once distribution clicked. This is the honest version of the “solo millionaire” story: six years, thirty bets, eight winners.</p>
+<p>Channels: Built-in buyer intent. The add-ons live inside the Google Workspace Marketplace, where people arrive already searching for a fix. On top of that: a dedicated YouTube channel with demo videos, and raw phone-shot Instagram Reels. No paid ads disclosed.</p>
+<p>Stack: Claude for AI-assisted coding, Next.js, Supabase, Cloudflare, Google Apps Script for the Workspace add-ons, Resend for email, Stripe for billing. Lean enough that one person maintains eight live revenue products.</p>
+<p>The copyable core is the shape of the bet: pick an ecosystem that already has buyers (Workspace Marketplace, Chrome Web Store, Figma, Notion, Shopify), build one single-feature utility, and let the marketplace do distribution. Fail cheaply, repeatedly, in public.</p>
+<h3 id="The-verified-case-SEObot-John-Rush’s-internal-tool-that-got-out"><a href="#The-verified-case-SEObot-John-Rush’s-internal-tool-that-got-out" class="headerlink" title="The verified case: SEObot, John Rush’s internal tool that got out"></a>The verified case: SEObot, John Rush’s internal tool that got out</h3><p>Source: TrustMRR verified listing (Stripe), December 2, 2026, via The AI Receipts.</p>
+<p>Who: John Rush, solo builder behind a portfolio of products (Unicorn Platform and others), first full coverage of SEObot in this report.</p>
+<p>What: SEObot is an AI SEO agent that writes and publishes blog content into Unicorn Platform, Webflow, WordPress, Ghost, Wix and Next.js blogs. $49&#x2F;month plan, no cheaper tier.</p>
+<p>Numbers (all processor-verified): $28,900 MRR, 450 active subscriptions, $1.95M all-time revenue, $796K over the last 12 months, $29.4K last 30 days. All-time, that is just under $2M from one $49-a-month product with no team.</p>
+<p>Timeline: started in late 2022 as an internal agent automating SEO across the founder’s own 24 projects — the product existed before the product. January 2024: revenue “doubling every month” while most users sat on a waitlist. September 2024: out of beta. December 27, 2024: Product Hunt launch. October 21, 2026: $34,906 MRR. November 10: $32,167. December 2: $28,900.</p>
+<p>Channel: cross-promotion inside his own product portfolio — every Unicorn Platform user is a warm lead for SEObot. That is a distribution asset most solo founders never build, and it is why the product grew without an ad budget.</p>
+<p>The honest part worth printing: revenue has declined for three straight months, from $34.9K to $28.9K MRR. Even verified winners decay. The lesson is not “SEO bots print money”; it is “solve your own expensive problem first, then sell the solution” — plus “keep shipping, because the curve does not care about your past numbers.”</p>
+<h3 id="The-localized-niche-case-LicitaCerta-in-Brazil"><a href="#The-localized-niche-case-LicitaCerta-in-Brazil" class="headerlink" title="The localized-niche case: LicitaCerta in Brazil"></a>The localized-niche case: LicitaCerta in Brazil</h3><p>Source: X post by @thallisribeiro, October 14, 2026, cataloged by Shipped &amp; Paid. Self-reported — no processor audit, and we say so.</p>
+<p>Who: a solo founder in Brazil using the handle @thallisribeiro, building with Claude Code.</p>
+<p>What: LicitaCerta is a bot that reads Brazil’s public procurement portals and pushes matching government tenders to small businesses on WhatsApp.</p>
+<p>Numbers: R$10,000 (about $1,850 USD) in 30 days. Self-reported, so treat it as a claim, not an audit. But the shape is what matters: a niche the big players ignore, a delivery channel (WhatsApp) that is the default communication tool for the target customer, and a skill barrier (reading messy government portals) that keeps competition low.</p>
+<p>The copyable core: every country has public data portals that businesses must watch — procurement, licenses, permits, compliance deadlines. Pick one, build the monitoring bot with a coding agent, and charge the businesses who lose money when they miss an announcement.</p>
+<h3 id="The-floor-case-Counterstar-sold-door-to-door"><a href="#The-floor-case-Counterstar-sold-door-to-door" class="headerlink" title="The floor case: Counterstar, sold door to door"></a>The floor case: Counterstar, sold door to door</h3><p>Source: TrustMRR verified listing (Stripe API), November 28, 2026.</p>
+<p>Who: Ben Jones, solo founder, United Kingdom, launched November 2026.</p>
+<p>What: Counterstar is a done-for-you counter card that asks every shop customer for a Google review, plus a monthly report counting the shop’s reviews against a nearby rival’s. £149 a year, paid up front, card included. No app, no subscription infrastructure, no code beyond a landing page on Vercel.</p>
+<p>Numbers: $0 verified revenue so far. We include it deliberately, right after a $1M portfolio and a $1.95M agent, for one reason: distribution. Ben’s channel is walking into local shops and selling in person. Zero ads, zero SEO, zero followers. Some launches start exactly here, and the ones that survive show a revenue line that starts at zero.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>Two plays from this week are the most copyable for an ordinary person: the tiny-bets portfolio (Tiwari) and the localized-data bot (LicitaCerta).</p>
+<h3 id="Play-A-the-tiny-bets-portfolio-14-day-first-bet"><a href="#Play-A-the-tiny-bets-portfolio-14-day-first-bet" class="headerlink" title="Play A: the tiny-bets portfolio, 14-day first bet"></a>Play A: the tiny-bets portfolio, 14-day first bet</h3><ol>
+<li><strong>Pick an ecosystem with built-in buyer intent.</strong> Google Workspace Marketplace, Chrome Web Store, Figma Community, Notion integrations, Shopify App Store. Buyers there are already searching for a fix — you skip the cold-traffic problem that kills most first products.</li>
+<li><strong>Steal the single-feature rule.</strong> One workflow, one button, one output. Tiwari’s winners are add-ons that do exactly one thing inside Slides, Sheets or Forms. Every extra feature doubles your build time and halves your clarity.</li>
+<li><strong>Research proven demand before writing anything.</strong> Browse TrustMRR and the marketplace’s own “trending” lists for one evening. Note: Tiwari’s first two years made $0 — the portfolio only worked after he stopped inventing categories and started copying formats that already sell.</li>
+<li><strong>Put a buy button before the product.</strong> A one-page site with a live Stripe checkout, promising delivery in 10–30 days. If nobody buys a pre-order, you saved two weeks. Cost: domain ~$10&#x2F;year, Stripe free to start.</li>
+<li><strong>Build with a coding agent.</strong> Next.js + Supabase + Cloudflare (all free tiers) for web utilities; Apps Script (free) for Workspace add-ons. Claude or Codex writes the code; you review and ship.</li>
+<li><strong>Film one raw demo video per app.</strong> Phone-shot is fine — Tiwari’s channel is raw short-form demos. One video per product, uploaded to YouTube with the marketplace keywords in the title. Cost: $0.</li>
+<li><strong>Expect 7 failures out of 10 and keep the winners.</strong> The portfolio math only works if you stop emotionally investing in each bet. Eight profitable products out of 30+ is the realistic ratio.</li>
+</ol>
+<h3 id="Play-B-the-localized-data-bot-one-weekend"><a href="#Play-B-the-localized-data-bot-one-weekend" class="headerlink" title="Play B: the localized-data bot, one weekend"></a>Play B: the localized-data bot, one weekend</h3><ol>
+<li><strong>List the public portals in your country or city</strong> that businesses must monitor: procurement, licensing, permits, inspection results. Talk to 5–10 business owners about what they miss and what it costs them.</li>
+<li><strong>Build the monitor with Claude Code.</strong> A scheduled scraper, a filter for relevance, and a WhatsApp (or Telegram) push. The government portal is the moat: ugly data, no API, low competition.</li>
+<li><strong>Charge a flat monthly price</strong> — LicitaCerta’s market pays for alerts, not dashboards. Start at the price of one missed contract, not $5.</li>
+<li><strong>Label your numbers honestly.</strong> LicitaCerta’s R$10K&#x2F;30 days is self-reported. When you share yours, say which kind of number it is — buyers of your product, and readers of your marketing, both reward that.</li>
+</ol>
+<h3 id="Your-first-step-this-week"><a href="#Your-first-step-this-week" class="headerlink" title="Your first step this week"></a>Your first step this week</h3><p>Open the Google Workspace Marketplace (or the app store of the ecosystem you already use), sort by popular in one category you understand, and write down three single-feature tools with visible user counts. That list is your first bet menu. It costs nothing and takes one evening.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Google Docs proposal redliner.</strong> A sidebar add-on that turns a discovery-call transcript into a formatted client proposal, or flags risky clauses. Distributed on the Workspace Marketplace. Start cost: ~$10 domain + free tiers; target agencies and freelancers.</li>
+<li><strong>One-click ad-variant localizer for Figma&#x2F;Canva.</strong> Take one winning ad frame, translate and reformat copy into 12 regional languages without leaving the canvas. Monetize via Stripe credits. Target: small e-commerce brands running paid social.</li>
+<li><strong>Meeting-prep brief Chrome extension.</strong> Paste a prospect’s LinkedIn URL, get a 5-bullet prep card inside Google Calendar. Single-purpose, like Tiwari’s early winners. Free tier + $9&#x2F;mo Pro.</li>
+<li><strong>Procurement-alert bot for another country’s portals.</strong> LicitaCerta’s model transplants: India’s GeM, EU TED tenders, Philippine PhilGEP. Every market has the same gap. Claude Code + WhatsApp Business API. Start cost: &lt;$50&#x2F;month in API credits.</li>
+<li><strong>Review-generation kit for local services.</strong> Counterstar’s niche, minus the card: a print-at-home QR counter sign + a monthly “you vs. the rival down the street” email report. Sell at £49–99&#x2F;year to barbers, salons, dentists. Start cost: a landing page and one walk down your high street.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Apple opened group subscriptions to App Store developers (December 1).</strong> New StoreKit options let one subscription cover up to 100 people, with volume purchasing and up to five discount tiers for organizations and schools. What it means for you: team and classroom pricing — a seat-based revenue tier indie apps never had access to without building license servers — is now a checkbox in App Store Connect, not a backend project.</li>
+<li><strong>EU platform rules are closing in on small developers.</strong> Google Play requires all developers to declare “trader” status by February 1, 2027, and traders must display personal contact details publicly (home address and phone number included, PO boxes rejected). Apple, under the DMA, is forcing EU developers onto a single business model with a 5% Core Technology Commission. What it means for you: if you sell in the EU&#x2F;UK through the app stores, decide your market list deliberately — and consider web-based checkout (Stripe&#x2F;Paddle on your own site), which none of these rules touch.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>What</th>
+<th>Revenue (verification)</th>
+<th>Investment</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>MagicSlides portfolio</td>
+<td>Sanskar Tiwari (solo, 0 employees)</td>
+<td>30+ single-feature apps, 8 winners</td>
+<td>$1M+ cumulative, ~1,000 monthly payers (third-party reported)</td>
+<td>~6 years part-time, organic only</td>
+<td>Workspace Marketplace + YouTube</td>
+<td>$0 yrs 1–2, then compounding</td>
+</tr>
+<tr>
+<td>SEObot</td>
+<td>John Rush (solo)</td>
+<td>AI SEO blog agent, $49&#x2F;mo</td>
+<td>$28,900 MRR, $1.95M all-time (TrustMRR&#x2F;Stripe verified)</td>
+<td>Internal tool built on own 24 projects</td>
+<td>Portfolio cross-promo + PH</td>
+<td>2022 internal → PH 12&#x2F;2024 → peak $34.9K 10&#x2F;2026, declining</td>
+</tr>
+<tr>
+<td>LicitaCerta</td>
+<td>@thallisribeiro (solo, Brazil)</td>
+<td>Procurement-portal bot → WhatsApp alerts</td>
+<td>R$10K (~$1,850)&#x2F;30 days (self-reported)</td>
+<td>Claude Code + scraping infra</td>
+<td>WhatsApp word-of-mouth in a niche</td>
+<td>~1 month to first revenue</td>
+</tr>
+<tr>
+<td>Counterstar</td>
+<td>Ben Jones (solo, UK)</td>
+<td>Review-ask counter card, £149&#x2F;yr</td>
+<td>$0 verified so far (Stripe-verified listing)</td>
+<td>Landing page + printed cards</td>
+<td>In-person sales to local shops</td>
+<td>Launched Nov 2026</td>
+</tr>
+</tbody></table>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+        <category>Case-Study</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Side-Income</tag>
+        <tag>Portfolio-Strategy</tag>
+        <tag>SEObot</tag>
+        <tag>Google-Workspace</tag>
+        <tag>LicitaCerta</tag>
+        <tag>Counterstar</tag>
+      </tags>
+  </entry>
 </search>
