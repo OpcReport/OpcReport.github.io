@@ -132733,4 +132733,395 @@
         <tag>High-Ticket</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Ads First, Code Second: The Solo Playbook to $20,679 MRR</title>
+    <url>/opc-report-2026-12-06-1650/</url>
+    <content><![CDATA[<h1 id="Ads-First-Code-Second-The-Solo-Playbook-to-20-679-MRR"><a href="#Ads-First-Code-Second-The-Solo-Playbook-to-20-679-MRR" class="headerlink" title="Ads First, Code Second: The Solo Playbook to $20,679 MRR"></a>Ads First, Code Second: The Solo Playbook to $20,679 MRR</h1><p><strong>OPC Report · December 6, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>This week’s main case is the cleanest answer we have found yet to the question every aspiring one-person company owner actually asks: <em>how do I know anyone will pay before I sink months into building?</em></p>
+<p><strong>The main case: StoryShort (Samuel Rondot, France).</strong> Rondot is a former optometrist with no programming background. His first serious product — useArtemis, a LinkedIn lead-gen and email-finder tool built while learning from a 15-hour YouTube coding course — reached roughly $15,000&#x2F;month self-reported by July 2025 with about 10,000 customers, but he openly calls it a mistake: he charged into a market head-on against Apollo and lemlist with no filtering process. He built a filter process, and the next product is what happened.</p>
+<p>StoryShort, launched August 2024, auto-generates and schedules faceless short videos for TikTok and YouTube. The numbers, Stripe-verified through TrustMRR as of December 3, 2026:</p>
+<ul>
+<li><strong>All-time revenue: $622,708</strong> since August 2024</li>
+<li><strong>MRR: $20,679</strong> across 374 active subscriptions (average $55.29 per subscriber)</li>
+<li><strong>For sale at $1.2 million</strong> (~4.7x revenue), with 22 interested buyers</li>
+<li><strong>Self-reported costs: ~$5,000&#x2F;month</strong>, roughly a 75% pre-tax margin (founder-reported, not verified)</li>
+<li><strong>Pricing:</strong> Starter $39&#x2F;mo, Growth $69&#x2F;mo, Influencer $129&#x2F;mo, Ultra $199&#x2F;mo, 40% off annual plans</li>
+</ul>
+<p>How did an optometrist with no code background do it? Not by inventing a category. He saw someone on X building a faceless-video tool, then checked where that competitor’s customers came from — almost entirely Facebook ads. That was the whole insight: if a rival pays for ads month after month and stays profitable, the acquisition path can be copied within days. He built the tool with Next.js, Node.js, Vercel and Stripe in one to two weeks, skipped password-reset pages and settings screens, and ran ads immediately to buy an answer to the only question that matters: does anyone pay?</p>
+<p>Then he converted rented traffic into owned assets in four stacked steps: paid ads to test demand → SEO with Ahrefs and the AI writer Outrank.so targeting long-tail keywords → the product itself as a distribution engine (its auto-scheduling runs several of his own faceless channels on YouTube, TikTok and Instagram) → a lifetime 30% recurring affiliate program that turns tutorial YouTubers into his sales team. The site now carries 50+ free micro-tools and comparison pages, and has earned an Ahrefs Domain Rating of 42.</p>
+<p><strong>The counter-case that proves the rule: Capacity (also Rondot).</strong> His third product, an AI app-builder, hit Lovable and Bolt.new head-on. He estimated VC-funded rivals were willing to spend over $200 in ads to acquire a $25–39&#x2F;month customer. A bootstrapped solo founder cannot win a bidding war against subsidized losses. His fix: pull out of paid ads entirely, and reposition Capacity from “AI website builder” to a $25&#x2F;month “AI agent that runs your business after the site is built” — the niche incumbents ignore.</p>
+<p><strong>The open-source distribution case: Scira (Zaid Mukaddam, Mumbai).</strong> A solo-built AI search engine — web, X, Reddit, papers, videos, with visible sources — that open-sourced its entire codebase. In a December 2, 2026 interview on The Solo Entrepreneur, Mukaddam reported roughly <strong>$10,000 MRR</strong> from a <strong>$5&#x2F;month paid plan</strong>. His growth hack costs nothing: he found his first users by answering questions <em>in the replies of bigger rivals’ posts on X</em>, and one launch earned 5,000 GitHub stars in three days. Founder-reported, not independently verified — but the mechanism (open code builds trust, rival-reply farming builds an audience for free) is directly copyable.</p>
+<p><strong>The verified reality check: Heyron (Robbie Houston, US).</strong> Houston, a $180K-a-year operations director with 20 spare hours a week and a $400&#x2F;month budget cap, handed an AI agent a $100 budget and the mandate “make money.” A TikTok video about the experiment passed a million views, 617 people paid a $10 pre-order deposit, and his hosted-agent product Heyron hit $8,400 MRR within 13 days of its March 1, 2026 launch. Stripe-verified through TrustMRR as of December 5: <strong>$15,424 MRR, 531 subscribers, $326,763 all-time.</strong> The honest part: monthly revenue peaked at $62,946 in April and has fallen 75.3% since — hype launches without a retention engine decay, and a YC-backed rival (Agent37) now sells similar hosting from $4.76&#x2F;month.</p>
+<p>The pattern across all three: the channel was chosen <em>before</em> the code, and the founders who struggled were the ones fighting channels they could not win.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>Rebuilt from a copyist’s perspective — what you would actually need to run the Rondot playbook this month:</p>
+<p><strong>Build &amp; ship</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Next.js + Vercel</td>
+<td>Rondot’s exact stack; deploy a working SaaS front-end in a day, scales to traffic spikes without ops work</td>
+<td>Vercel Hobby free; Pro $20&#x2F;mo when revenue justifies</td>
+</tr>
+<tr>
+<td>Claude Code or Cursor</td>
+<td>Rondot’s own assessment: AI coding tools now handle ~90% of common app features; ship the MVP in 1–2 weeks and skip secondary screens</td>
+<td>Claude Pro $20&#x2F;mo; Cursor free tier, Pro $20&#x2F;mo</td>
+</tr>
+<tr>
+<td>Supabase</td>
+<td>One-line auth, database and storage for a solo backend — no dedicated server to babysit at 2 a.m.</td>
+<td>Free to ~$25&#x2F;mo</td>
+</tr>
+</tbody></table>
+<p><strong>Channel research (before any code)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Meta Ad Library + Google Ads Transparency Center + TikTok Ad Library</td>
+<td>The core of the playbook: see whether rivals pay for ads month after month — proof of a copyable acquisition path</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Ahrefs &#x2F; Semrush (free tier)</td>
+<td>Check rivals’ organic and AI-referral traffic (ChatGPT, Perplexity); founder fame alone &#x3D; walk away</td>
+<td>Free tiers limited; paid from ~$29–49&#x2F;mo if you get serious</td>
+</tr>
+<tr>
+<td>TrustMRR &#x2F; WhyItEarns</td>
+<td>Find niches with Stripe-verified revenue screenshots before you pick one — proof people pay is a search filter, not a hope</td>
+<td>Free to browse</td>
+</tr>
+</tbody></table>
+<p><strong>Marketing &amp; SEO</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Outrank.so</td>
+<td>The AI writer Rondot used to mass-produce long-tail SEO pages alongside Ahrefs keyword data</td>
+<td>Paid from ~$29&#x2F;mo; start with free credits</td>
+</tr>
+<tr>
+<td>50+ free micro-tools pattern</td>
+<td>Each free tool page (like StoryShort’s) is a keyword magnet that compounds into DR 40+ over time</td>
+<td>Your own code; ~$0 marginal cost</td>
+</tr>
+<tr>
+<td>Affiliate program (30% lifetime, via Rewardful or Lemon Squeezy alternatives)</td>
+<td>Turns tutorial creators into a fixed-CAC sales team — the fourth step of the flywheel</td>
+<td>Rewardful from $49&#x2F;mo; cheaper: manual payouts via Stripe</td>
+</tr>
+</tbody></table>
+<p><strong>Payments &amp; monetization</strong></p>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; real cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Stripe</td>
+<td>Rondot’s processor; also what makes TrustMRR-style verification — and a future exit listing — possible</td>
+<td>2.9% + $0.30 per transaction</td>
+</tr>
+<tr>
+<td>Credit-based pricing ($39–199 ladder)</td>
+<td>StoryShort’s point system metering GPU spend per video protects margin against per-user AI costs — the #1 margin killer for AI tools</td>
+<td>Your own billing logic</td>
+</tr>
+</tbody></table>
+<p>Total to start: under $100&#x2F;month if you use free tiers aggressively — roughly a Claude subscription, a Vercel hobby project, and a small ad test budget you only spend <em>after</em> the ad libraries prove the channel exists.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before anything else:</strong></p>
+<ol>
+<li>What professional task have I personally paid for or watched others struggle with? (Rondot only builds tools he uses)</li>
+<li>Which niche already has people publishing verified revenue screenshots? (If nobody pays, the market is not “untapped” — it is empty)</li>
+<li>Can AI tools build 90% of this MVP in one to two weeks? (If it needs 6 months, the window kills you)</li>
+<li>What is broken about the existing solution my version fixes? (One sharp angle beats a feature list)</li>
+<li>Can one person maintain the backend without insomnia? (Rondot’s filter #4 — heavy automation instances killed useArtemis margins)</li>
+</ol>
+<p><strong>The Rondot four filters, applied in order:</strong> (1) you will genuinely use it long-term; (2) someone in the niche already collects money publicly; (3) demand is not manufactured by VC-subsidized ad spending; (4) the backend is simple enough for one person.</p>
+<p><strong>30-day sprint:</strong></p>
+<ul>
+<li><strong>Week 1 — Channel research, zero code.</strong> List 10 candidate niches from TrustMRR&#x2F;WhyItEarns verified listings. For each: check the leader’s Meta&#x2F;Google&#x2F;TikTok ad libraries (are they buying traffic?), Ahrefs organic + AI-referral traffic (is it founder-fame-dependent?), and pricing pages. Kill anything where rivals bid &gt;5x your expected entry price against VC money (the Capacity lesson). Interview at least 10 people in your best surviving niche.</li>
+<li><strong>Week 2 — MVP with AI tools.</strong> Next.js + Supabase + Stripe, built with Claude Code. Skip password resets, settings pages, and admin dashboards. One core workflow, credit-metered so AI costs cannot outrun revenue. Ship it ugly.</li>
+<li><strong>Week 3 — Buy the answer.</strong> $10–20&#x2F;day Meta or Google ads on the exact angle the ad-library research validated. Target: at least one paying customer by day 21. If nobody converts after ~$150, the channel test failed — go back to Week 1 with the next niche. Meanwhile plant SEO seeds: two long-tail comparison pages.</li>
+<li><strong>Week 4 — Stack the flywheel.</strong> If ads converted: double down, add the first free micro-tool page, open a simple 30% lifetime affiliate program, and start your own faceless&#x2F;build-in-public channel on the same platforms your product serves. Iterate on the one objection every buyer mentions. Revenue beats polish: first dollar, then optimization.</li>
+</ul>
+<p><strong>Your first step this week:</strong> open Meta Ad Library tonight and search three products you admire. Note which ones are actively running ads right now. That is your copyable-channel shortlist — and it costs nothing.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Faceless video verticals by language.</strong> StoryShort dominates English; Brainrot-style generators for specific languages and niches (local recipes, regional football, exam prep) remain open. Target: content creators in non-English markets. Entry: clone the generate-and-schedule workflow with Seedance&#x2F;Kling APIs (image gen now from $0.0047&#x2F;image, video from $0.019&#x2F;second via aggregators). Cost: under $100&#x2F;mo.</li>
+<li><strong>“Runs your business after launch” agents for one platform.</strong> Capacity’s pivot worked because “AI website builder” is a VC bloodbath while “keeps my Stripe dunning and SEO alive” is not. Pick one platform (Shopify stores, local WordPress sites) and sell ongoing operation, not building. Target: small merchants already paying for a site. Entry: $25–49&#x2F;mo retainer product. Cost: API bills only.</li>
+<li><strong>Ad-library teardown service.</strong> Every indie founder needs the exact research Rondot does, and almost none have the discipline. Sell a $49 “channel viability report”: ad library screenshots, traffic estimates, VC-subsidy check, verdict. Target: first-time SaaS builders. Entry: a Notion template plus 3 hours of your time. Cost: $0.</li>
+<li><strong>Open-source tool with a $5 hosted plan.</strong> Scira proves the model: open code earns GitHub stars and trust, hosted convenience earns money, rival-reply replies earn users. Target: developers frustrated with an existing closed tool. Entry: fork-and-improve plus a one-click hosted tier. Cost: ~$20&#x2F;mo in AI&#x2F;search API credits.</li>
+<li><strong>Affiliate-first tutorial sites.</strong> StoryShort pays lifetime 30% — meaning every “how to make faceless videos” tutorial YouTube channel is an income stream. Build the comparison&#x2F;tutorial content layer for a tool category with live affiliate programs. Target: searchers evaluating AI video or AI writing tools. Entry: one site, one program, 10 articles. Cost: domain + hosting under $20&#x2F;mo.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>Baidu listed ernie-5.5-flash-preview at $0 per million tokens on OpenRouter on December 5</strong> — a fully free flagship-tier model from a major Chinese lab, sitting alongside DeepSeek’s off-peak flash tier at $0.15&#x2F;M cache-miss input. Validation-stage model bills are trending toward zero. What it means for you: you can run your entire Week 2–3 MVP and user-testing workload on free flagship-tier models — but build the paid product against a real provider with pinned versions, because free tiers vanish the moment the vendor’s strategy shifts (the Gemini free-tier removals earlier this year already proved it).</p>
+<p><strong>Moonshot is retiring the entire K2 model series by late December 2026</strong>, pushing users to new Kimi K3.1 Pro (1M-token context, batch inference at 60% of standard price). Deprecations are now a routine operating cost, not an anomaly. What it means for you: pin model versions in your product, keep provider-switching behind one config layer, and when picking models for background&#x2F;batch work, price against the batch discounts — 50% off at OpenAI, Anthropic and Google; that spread can be your entire gross margin on processing-heavy features.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Investment</th>
+<th>Output</th>
+<th>Channel</th>
+<th>Timeline</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>StoryShort (Samuel Rondot, France)</td>
+<td>Solo; ~$5,000&#x2F;mo running costs; small ad-test budget; no VC</td>
+<td>$20,679 MRR; 374 subs; $622,708 all-time; listed $1.2M</td>
+<td>Copied rival’s Facebook-ad path → SEO (DR 42, 50+ free tool pages) → auto-posting channels → 30% lifetime affiliates</td>
+<td>Launched Aug 2024; verified snapshot Dec 3, 2026</td>
+<td>TrustMRR via Stripe API</td>
+</tr>
+<tr>
+<td>Scira (Zaid Mukaddam, Mumbai)</td>
+<td>Solo; open-source; ~$20&#x2F;mo tool subscriptions</td>
+<td>~$10,000 MRR on a $5&#x2F;mo plan; 5,000 GitHub stars in 3 days</td>
+<td>Reply-farming under rivals’ X posts; open-source launches</td>
+<td>Interview Dec 2, 2026</td>
+<td>Founder-reported (interview)</td>
+</tr>
+<tr>
+<td>Heyron (Robbie Houston, US)</td>
+<td>$100 seed + $400&#x2F;mo budget cap + Claude Max</td>
+<td>$15,424 MRR; 531 subs; $326,763 all-time; -75.3% from April peak $62,946</td>
+<td>Viral TikTok experiment (1M+ views) → $10 pre-orders (617)</td>
+<td>Experiment Feb 2026; launch Mar 1, 2026; snapshot Dec 5, 2026</td>
+<td>TrustMRR via Stripe API</td>
+</tr>
+<tr>
+<td>Capacity (Rondot, counter-case)</td>
+<td>Solo</td>
+<td>Was $900&#x2F;mo vs rivals spending $200+ per $25 customer</td>
+<td>Paid ads — abandoned vs VC-subsidized competitors; repositioned</td>
+<td>Pivot through 2025–2026</td>
+<td>Founder-reported</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: in 2026 the build is the easy 10%. The business is deciding <em>before you write code</em> which channel you can copy, and refusing every market where the ads are subsidized by someone else’s venture fund.</p>
+<p>Your move this week: three ad-library searches, one evening, zero dollars.</p>
+<p>Sources: TrustMRR verification of StoryShort (Stripe API, synced December 3, 2026) and Heyron (December 5, 2026); Tenten’s December 4, 2026 analysis of the Rondot traffic playbook, citing his Starter Story interview (July 26, 2025) and October 15, 2025 framework video; The Solo Entrepreneur interview with Zaid Mukaddam (December 2, 2026) via Starbelo; Global Economic Times report on Heyron verified figures (December 2026); OpenRouter listing of ernie-5.5-flash-preview (December 5, 2026) via GeekPark overnight digest; Moonshot platform docs on K2 retirement and K3.1 Pro batch pricing (December 2026).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>AI-Startup</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Solo Founder, 9 Years, $2.6M: The Anti-Hype App Playbook</title>
+    <url>/opc-report-2026-12-07-1200/</url>
+    <content><![CDATA[<h1 id="Solo-Founder-9-Years-2-6M-The-Anti-Hype-App-Playbook"><a href="#Solo-Founder-9-Years-2-6M-The-Anti-Hype-App-Playbook" class="headerlink" title="Solo Founder, 9 Years, $2.6M: The Anti-Hype App Playbook"></a>Solo Founder, 9 Years, $2.6M: The Anti-Hype App Playbook</h1><p><strong>OPC Report · December 7, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>Every week this feed surfaces launch-hype numbers: $8,400 MRR in 13 days, then a 75% collapse six months later. This week we lead with the opposite dataset — a case where nothing exploded and everything compounded — because after tracking verified revenue for months, the decay cases (Heyron: down 75% from its April peak; ThreadMaster: down 12 months straight) all share one trait: they sold a moment. The case below sold a habit.</p>
+<p><strong>The main case: Amazing Marvin (Christina Willner, Zurich, Switzerland).</strong> Willner is a self-described master procrastinator and software developer. In 2014 she started her own business, drowned in tasks, tried every to-do app on the market, and found none that fit how her brain works. Instead of shipping a me-too app, she did something slower and smarter: she researched procrastination obsessively, read the behavioral-psychology literature, and talked to hundreds of other procrastinators before building. Her conclusion became the product thesis — one-size-fits-all task apps fail precisely because brains are different, so the app should adapt to the user, not the reverse.</p>
+<p>Marvin launched in May 2017. Nine years later, the numbers are Stripe-verified through TrustMRR as of December 6, 2026:</p>
+<ul>
+<li><strong>All-time revenue: $2,625,026</strong> since May 2017 — ranked #53 on TrustMRR</li>
+<li><strong>MRR: $27,301</strong> across 3,056 active subscriptions (roughly $327K&#x2F;year run rate)</li>
+<li><strong>Last 30 days: $31,574, up 36% versus the prior period</strong> — nine years in, it is still growing</li>
+<li><strong>Pricing: $12&#x2F;month billed monthly, $8&#x2F;month billed yearly</strong>, 14-day free trial, plus student discounts and pay-what-you-can tiers</li>
+<li><strong>Funding: bootstrapped from day one.</strong> No investors, no exit strategy, no growth theater</li>
+<li><strong>Team: founded and still led by Willner solo</strong> (“Founder &amp; Everything” on the company’s own page), with one or two support&#x2F;marketing contractors — the small-team shape this report exists for</li>
+</ul>
+<p>What exactly did she build? A to-do app with more than 50 toggleable “strategies” and 300+ settings: GTD, time blocking, Pomodoro, kanban, gamification — users assemble their own workflow like Lego instead of accepting a fixed one. The ADHD-community favorite features are Super Focus Mode (the entire task list disappears; you see one task) and a Procrastination Wizard that breaks a paralyzing task into steps. It runs on web, Mac, Windows, Linux, iOS and Android.</p>
+<p>The distribution stack is deliberately boring: SEO (domain rating 53), a newsletter, content marketing, and an affiliate program. No launch spikes, no paid-ads lottery, no virality dependency. The GetLatka estimate trail tells the honest middle of the story — roughly $76K&#x2F;year in 2021, $137K in 2023, $248K estimated in October 2024, and now $327K run-rate verified. That is a nine-year grind with a visible compounding curve, not a hockey stick.</p>
+<p>Two supporting cases bracket the other end of the timeline:</p>
+<p><strong>The first-dollar case: DropMyPage (Atul, @atul_0403).</strong> A single-purpose tool that turns any HTML page or PDF into a short link plus a QR code. On December 1, 2026 — 33 days after launch — Atul posted his first paying customer: a stranger, $9.99&#x2F;month, from a site doing roughly 20 visitors a day. The pricing wedge is worth copying: the free version needs no account, but free links die after 7 days; Pro links never expire and the destination page can be edited without reprinting the QR code. That matters enormously if the code is printed on a restaurant menu or a poster. He found the moment his free version stops being enough and put the upgrade exactly there.</p>
+<p><strong>The free-funnel case: LaunchShots (Sedat OKUTAN, Türkiye).</strong> Founded December 2026 — weeks old — a browser-based maker of App Store and Google Play screenshots: 17 device frames, captions, auto-translation into 25 languages, ZIP export per language, no watermark, no sign-up. It never uploads your screenshots (everything runs client-side), and it ships a free MCP server so Claude, ChatGPT or Cursor can design the whole screenshot set for the developer. Revenue so far: $319 all-time from optional supporter payments, DodoPayment-verified as of December 6. Tiny numbers — but the architecture is the lesson: a genuinely free tool for a niche audience (indie app developers), distributed through blog, SEO, Reddit and X, with a free AI-agent integration that makes assistants recommend it.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>The stack below mirrors what the three cases actually run, grouped by function. Costs are list prices or founder-reported.</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build: web app</td>
+<td>React + Vite</td>
+<td>Marvin’s frontend; the largest hiring&#x2F;tutorial ecosystem means AI code tools work best on it</td>
+<td>Free, open source</td>
+</tr>
+<tr>
+<td>Build: desktop + mobile</td>
+<td>Electron + React Native</td>
+<td>One React codebase ships Mac&#x2F;Win&#x2F;Linux&#x2F;iOS&#x2F;Android — how a tiny team covers 5 platforms</td>
+<td>Free, open source</td>
+</tr>
+<tr>
+<td>Build: no-code MVP</td>
+<td>Claude Code or Cursor</td>
+<td>Scaffold a strategy-toggle MVP in days; both cases built solo with AI assistance</td>
+<td>~$20&#x2F;mo, limited free tiers</td>
+</tr>
+<tr>
+<td>Build: browser-only tools</td>
+<td>Vanilla JS, fully client-side</td>
+<td>LaunchShots runs with zero backend — screenshots never leave the browser; hosting is nearly free</td>
+<td>$0–$10&#x2F;mo static hosting</td>
+</tr>
+<tr>
+<td>Content &amp; marketing: SEO</td>
+<td>Own blog + comparison pages</td>
+<td>Marvin’s channel mix is SEO + content marketing; DR 53 earned over years, compounds for free</td>
+<td>$0 (sweat equity)</td>
+</tr>
+<tr>
+<td>Content &amp; marketing: newsletter</td>
+<td>Any ESP (Buttondown, MailerLite)</td>
+<td>Owns the audience so launch-directory gatekeeping cannot tax you (see Signals)</td>
+<td>Free to ~1,000 subs</td>
+</tr>
+<tr>
+<td>Content &amp; marketing: affiliates</td>
+<td>Rewardful or manual PayPal payouts</td>
+<td>Marvin’s affiliate program and StoryShort’s 30% lifetime deal both run on this; pay only for results</td>
+<td>From ~$49&#x2F;mo or $0 manual</td>
+</tr>
+<tr>
+<td>Distribution: communities</td>
+<td>Reddit (r&#x2F;SideProject), X build-in-public</td>
+<td>Atul’s first customer came from ~20 visitors&#x2F;day; LaunchShots posts on Reddit and X</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Go on Google Cloud</td>
+<td>Marvin’s backend; boring, cheap at small scale, scales rarely needed for B2C</td>
+<td>Usage-based, starts ~$10&#x2F;mo</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Stripe</td>
+<td>Verified-revenue dashboards (TrustMRR) read Stripe APIs — transparency doubles as marketing</td>
+<td>2.9% + 30¢ per charge</td>
+</tr>
+<tr>
+<td>Payments (non-US founders)</td>
+<td>Dodo Payments</td>
+<td>LaunchShots’ merchant-of-record choice from Türkiye; handles tax compliance without a US entity</td>
+<td>Per-transaction fee</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>Five-question self-diagnosis before you start:</strong></p>
+<ol>
+<li>What am I best at — and what workflow of mine personally hurts? (Willner: her own procrastination; Atul: printing a QR code then needing to change the destination)</li>
+<li>Which niche audience has this pain acutely enough to pay $8–12&#x2F;month? (Marvin: ADHD and chronic-procrastination users abandoned by rigid apps)</li>
+<li>Can AI tooling let one person cover web + desktop + mobile? (Electron + React Native + AI coding makes this a yes for the first time)</li>
+<li>What defect do existing solutions share? (One-size-fits-all workflows; expiring free tiers; manual localized screenshot work)</li>
+<li>Can I ship an MVP in 3 months at under $300 total? (Two of this week’s three cases did it for under $50&#x2F;month in running costs)</li>
+</ol>
+<p><strong>30-day sprint timeline:</strong></p>
+<ul>
+<li><strong>Week 1 — interviews and teardown.</strong> Post in r&#x2F;ADHD-adjacent and productivity communities (or your niche’s equivalent), interview at least 10 people about their current tool and where it breaks. Cost: $0. Pitfall: pitching instead of listening — ask what they tried last and why they quit it.</li>
+<li><strong>Week 2 — MVP with toggles.</strong> Build the narrow core with AI coding tools (~$20&#x2F;mo). Copy Marvin’s architecture insight: make the differentiator <em>configurability</em>, not one clever feature. Cost: under $50 total. Pitfall: building 50 strategies — build 5, structured so 45 more can be added.</li>
+<li><strong>Week 3 — seed users on the free tier.</strong> Launch the free version with zero sign-up friction (the LaunchShots rule: never gate a utility tool). Post on r&#x2F;SideProject and X. Target: 20 visitors&#x2F;day is enough to test. Pitfall: launch-day silence — line up 5 people who agreed to try it <em>before</em> launch day.</li>
+<li><strong>Week 4 — first money, any amount.</strong> Add the cheapest paid tier where the free version naturally expires or caps (the DropMyPage wedge: free links die in 7 days, Pro never expire). One stranger at $9.99&#x2F;month is the milestone — it validates willingness to pay, not scale. Cost: Stripe or Dodo Payments per-transaction only.</li>
+</ul>
+<p><strong>Your first step this week:</strong> open the app you use most for work, run a 10-minute frustration audit — every place you fight the tool’s fixed workflow, write it on one list. Then search the app’s competitor marketplace or subreddit for people complaining about the same three items. If you find them, item #1 on that list is your MVP spec.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>“Build your own workflow” versions of rigid categories.</strong> Marvin’s move applied elsewhere: resume builders, invoicing tools, CRMs all force one template. Sell a toggleable-workflow version for one underserved segment (ADHD freelancers, tutors, wedding photographers). Entry: no-code stack + ~$20&#x2F;mo. Target price: $8–15&#x2F;mo.</li>
+<li><strong>Never-expire QR&#x2F;link products for the physical world.</strong> DropMyPage proves strangers pay for editable destinations on printed assets. Nicho it down: restaurant menus, clinic intake forms, event posters. Entry: ~$20&#x2F;mo hosting, one weekend to build. Pricing wedge: free expires, paid persists.</li>
+<li><strong>Free utility + MCP server &#x3D; AI-agent distribution.</strong> LaunchShots ships an MCP server so Claude&#x2F;ChatGPT&#x2F;Cursor can operate the tool; every AI-coding user becomes a potential referral the agent itself makes. Pick any small developer chore (icon resizing, changelog formatting, privacy-policy drafting), make it free and client-side, monetize via supporter payments and an adjacent paid tool. Entry: $0–$10&#x2F;mo.</li>
+<li><strong>Strategy-content moat for configurable products.</strong> Marvin’s 50 strategies are also 50 SEO pages waiting to exist (“GTD vs time blocking for ADHD brains”). If you build a configurable tool, every toggle is a comparison article with affiliate links to the alternatives you beat. Entry: a domain and 10 weekends of writing.</li>
+<li><strong>Pay-what-you-can student tiers as a growth engine.</strong> Marvin offers student discounts and pay-what-you-can pricing — goodwill pricing in universities converts into years of word-of-mouth and referral reviews at near-zero cost. Entry: a pricing-page toggle and an .edu email check. Cost: $0.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The State of Indie Makers 2026 (IndieMakerList, data as of December 6, 2026)</strong> profiled 911 makers with 2,842 products: 50% bootstrapped, 36% solo founders, 33% building in public. Of the 179 who publish revenue, the median is $26K&#x2F;month — but the median time to reach $10K MRR is <strong>5 years</strong>, 77% have shipped two or more products, and 17% have exited (213 acquisitions total). What it means for you: the five-year median is the real base rate — Marvin’s nine-year curve is the norm, not the exception. Pick a model that compounds (subscription + SEO + affiliates) and budget patience, because the survivors’ median economics are excellent.</p>
+<p><strong>The free launch route is closing (ShowMeYourSaaS directory dataset, terms read November 2026).</strong> BetaList has dropped free submissions entirely (all paid, refunded if not selected), Microlaunch is paid-only, Toolify charges $99 for a 48-hour AI-tool listing, There’s An AI For That charges a $49 review fee — and no major directory offers an unconditional free followed link anymore. What it means for you: launch-day spikes are now a paid feature, which is exactly why Marvin’s boring stack (SEO, newsletter, affiliates) is the only free distribution left that compounds — build owned channels from day one, and treat any directory you do pay for as an experiment with a measurable conversion number, not a milestone.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Investment</th>
+<th>Output</th>
+<th>Channel</th>
+<th>Timeline</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Amazing Marvin (Christina Willner, Switzerland)</td>
+<td>Bootstrapped; founder’s time from 2014 research through 2017 launch; 1–2 support contractors</td>
+<td>$27,301 MRR; 3,056 subs; $2,625,026 all-time; +36% last 30 days</td>
+<td>SEO (DR 53) + newsletter + content + affiliates; zero paid ads</td>
+<td>Founded May 2017; 9 years to $2.6M cumulative</td>
+<td>TrustMRR via Stripe API, Dec 6, 2026</td>
+</tr>
+<tr>
+<td>DropMyPage (Atul)</td>
+<td>Solo; ~20 visitors&#x2F;day site; no ad spend disclosed</td>
+<td>First stranger customer $9.99&#x2F;mo at day 33</td>
+<td>Free no-account tool; Reddit&#x2F;X build-in-public</td>
+<td>Launched ~Oct 29, 2026; first payment Dec 1, 2026</td>
+<td>Founder-reported (X post)</td>
+</tr>
+<tr>
+<td>LaunchShots (Sedat OKUTAN, Türkiye)</td>
+<td>Solo; browser-only app, near-zero backend cost</td>
+<td>$319 all-time supporter revenue; weeks old</td>
+<td>Blog, SEO, Reddit, X; free MCP server for AI agents</td>
+<td>Founded December 2026</td>
+<td>TrustMRR via DodoPayment, Dec 6, 2026</td>
+</tr>
+</tbody></table>
+<p>The pattern across all three: solve a workflow pain you personally live with, let configurability (or expiring free tiers) create the payment moment, and use distribution you own rather than launch spikes you rent. The verified decay cases in recent weeks all sold hype; this week’s verified compounders all sold habits. Your move this week: run the 10-minute frustration audit on your own daily tools — the list you end up with is someone else’s paid subscription waiting to exist.</p>
+<p>Sources: TrustMRR verification of Amazing Marvin &#x2F; Amazing GmbH (Stripe API, updated December 6, 2026); Amazing Marvin company about page and GetLatka profile (revenue estimates 2021–2024); Atul (@atul_0403) December 1, 2026 X post via Slap Alert’s weekly indie roundup (December 3, 2026); TrustMRR listing for LaunchShots (DodoPayment API, updated December 6, 2026); IndieMakerList State of Indie Makers 2026 (data as of December 6, 2026); ShowMeYourSaaS directory terms dataset (November 2026).</p>
+<hr>
+<p><em>This report is based on publicly available information as of December 7, 2026. Data is for reference only. Please combine with your personal situation for specific decisions.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>AI-Startup</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+      </tags>
+  </entry>
 </search>
