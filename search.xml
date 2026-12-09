@@ -133382,4 +133382,181 @@
         <tag>Build-and-Sell</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Sell AI to Boring Businesses for $14K MRR</title>
+    <url>/opc-report-2026-12-09-0900/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Sell-AI-to-Boring-Businesses-for-14K-MRR"><a href="#How-Solo-Founders-Sell-AI-to-Boring-Businesses-for-14K-MRR" class="headerlink" title="How Solo Founders Sell AI to Boring Businesses for $14K MRR"></a>How Solo Founders Sell AI to Boring Businesses for $14K MRR</h1><p><strong>OPC Report · December 9, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p><strong>Main case: NotFair — an AI agent that manages Google Ads for businesses nobody writes case studies about.</strong> Tong Chen, a solo founder in the US, launched in April 2026. The product does one unglamorous job: connect a small business’s or agency’s Google Ads account, find wasted spend — bids set too high, keywords that convert nobody, budget leaking into irrelevant placements — and then fix bids and keywords automatically. The buyers are SMBs and e-commerce operators, not AI enthusiasts. The entry point is a free plan; the Growth plan runs about $79 a month billed annually.</p>
+<p>The numbers are Stripe-verified through TrustMRR, synced December 7, 2026. First full month (May 2026): $5,300 in verified revenue. August 2026: $15,100, still the best month on record. September: $14,500. October: $13,300 MRR, $65,400 all-time, 110 subscriptions. As of this week: <strong>$14,400 MRR from 120 subscriptions — roughly $120 per customer per month</strong>, which is about four times what a typical consumer AI tool charges. The timeline from launch to a verified $14K run rate is about eight months, and the growth curve is a staircase, not a hockey stick: $5.3K → $15.1K → $14.5K → $13.3K → $14.4K. Honest flags: the listing says 2,700+ connected ad accounts and ~95% margins, but those are founder statements, not verified — only the revenue is. And on October 20 the business was listed for sale at a $1.5M asking price, about 2.4× annualized revenue. That is not a red flag so much as a reminder that a boring, verified, B2B cash flow is an asset somebody will pay seven figures for.</p>
+<p><strong>The lifetime-license case: AutoPrintEmail — software that prints emails.</strong> Yes, really. A solo founder who goes by Mitch (handle kelonye), based in the UAE, launched in December 2025 a desktop app for Windows, Mac and Linux that watches an inbox — orders@, invoices@, fax@ — and prints every new email or PDF on the printer you pick, the moment it arrives. It works with Gmail, Outlook, Microsoft 365 and IMAP, uses OAuth, and the privacy story is clean: content is printed on the customer’s own computer and never touches his servers. The buyers are warehouses, accounts offices, pharmacies, clinics, couriers and fire stations — businesses where paper is still the workflow and someone currently opens every email and clicks print by hand. Pricing: 3-day trial, then $29&#x2F;month or $499 once per computer, with admin seats free.</p>
+<p>Stripe-verified numbers (TrustMRR, synced November 21, 2026): <strong>MRR of about $615 from 31 active subscriptions, all-time revenue $26,320, and 90,000+ emails printed.</strong> The honest shape of this business: most cash arrives as $499 lifetime licenses, so monthly “revenue” swings between roughly $1,200 and $1,700 in ordinary weeks — and TrustMRR’s own newsletter once clocked a single 30-day window at $10,354 (+4,831%) when a few big licenses landed at once. That is not a subscription business; it is a license business with a subscription option, and the lifetime price pulls cash forward at the exact moment a solo founder needs it most. Distribution is equally unglamorous and worth copying: a Shopify App Store listing and a Microsoft Store listing, plus a Domain Rating of 27 built on utility pages — no ads, no viral moments.</p>
+<p><strong>The floor case: MakerMap — what the first year of a verified side project really looks like.</strong> For calibration, one more Stripe-verified listing, updated December 7, 2026. Martijn Verbove, a Dutch engineer, built MakerMap solo on Next.js and Vercel: an illustrated map putting thousands of indie makers from X on one page, so people can find builders in their own city. It earns from paid profile pins and sponsored “boats” on the map. Verified numbers: <strong>$153 in the last 30 days, $173 MRR from 19 active subscriptions, $1,102 all-time.</strong> Asked whether it was vibe-coded, he answered on X: “i use claude&#x2F;codex like everyone — so even though it hurts to admit this as engineer; yes.” Keep this one next to the $14K headline. The median payment-verified AI product makes about $190 a month (more on that below), and MakerMap is what honest, real, on-the-board traction looks like while it compounds.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; ship</td>
+<td>Claude Code</td>
+<td>Agent-style products (watch a feed, decide, act) are exactly what coding agents are good at building; NotFair-class glue work ships in weeks</td>
+<td>Free to start; Pro $20&#x2F;mo, Max ~$100–200&#x2F;mo</td>
+</tr>
+<tr>
+<td>Build &amp; ship</td>
+<td>Next.js + Vercel</td>
+<td>The default solo stack; free tier covers a B2B landing page and app shell for months</td>
+<td>$0 until traffic justifies Pro ($20&#x2F;mo)</td>
+</tr>
+<tr>
+<td>Backend &amp; data</td>
+<td>Supabase</td>
+<td>Auth, Postgres and cron jobs in one free tier — enough to poll inboxes and ad accounts</td>
+<td>$0 early; Pro $25&#x2F;mo when it earns it</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Stripe</td>
+<td>Subscription and one-time license in the same checkout; the $499 license option is a real cash-flow lever, not a gimmick</td>
+<td>2.9% + $0.30 per transaction</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>TrustMRR listing</td>
+<td>Free; publishing a read-only Stripe key turns revenue into a trust asset and a discovery channel — Decible, an AI voiceover service, reported ~$1,900 in its first 30 days after joining, with TrustMRR itself as the referral source</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>Shopify App Store + Microsoft Store</td>
+<td>AutoPrintEmail’s only paid-traffic substitutes; marketplace listings put you where paper-bound merchants already shop for tools</td>
+<td>Free to list</td>
+</tr>
+<tr>
+<td>Pricing lever</td>
+<td>Free plan → annual B2B tier</td>
+<td>NotFair’s free plan gets accounts connected; the $79&#x2F;mo billed annually tier converts the boring half (analytics, automation)</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Alternatives watch</td>
+<td>Ad platform APIs</td>
+<td>Your product’s surface area is someone else’s API terms; monitor policy changes the way you monitor your own churn</td>
+<td>$0</td>
+</tr>
+</tbody></table>
+<p>The pattern: every business above runs on well under $300 of monthly software — the expensive parts are distribution positions (marketplace listings, a verified revenue page) that cost nothing but patience.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before you start:</strong></p>
+<ol>
+<li>What am I genuinely good at — and does it include one domain where businesses still run on manual drudgery (printing, invoicing, ad accounts, scheduling)?</li>
+<li>Which specific boring niche can I name in one sentence — “pharmacies that print prescriptions,” not “small businesses”?</li>
+<li>Can AI tools let one person build and operate this? (Three verified founders above did it with coding agents and free tiers.)</li>
+<li>What is broken in existing solutions — usually it is that nobody serves a market too small for a VC-backed team to care about?</li>
+<li>Can I ship a working MVP within 3 months? If no, narrow the niche until yes.</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — Pick the drudgery and interview the drudges.</strong> Choose one manual workflow a specific business repeats daily (opening emails to print, checking ad accounts for waste, copying orders to paper). Interview at least 10 owners or staff — trade Facebook groups and subreddit communities are free and dense. Cost: $0. Pitfall: asking about “AI” instead of “show me how you did this yesterday.”</li>
+<li><strong>Week 2 — Build the watch-and-act MVP.</strong> One input (inbox, ad account, calendar), one automated action, one obvious value moment. Use Claude Code + Supabase + Vercel; keep everything else free-tier. Ship a 3-day trial, not a demo video. Cost: $0–$20. Pitfall: building dashboards before the core action works.</li>
+<li><strong>Week 3 — Get listed where buyers already look.</strong> Marketplace listing (Shopify App Store, Microsoft Store, or the equivalent for your niche), a TrustMRR profile with a read-only Stripe key, and a free plan that connects real accounts. NotFair’s free plan is its top of funnel; AutoPrintEmail’s 3-day no-card trial is its demo. Cost: $0. Pitfall: spending on ads before one listing has produced a single stranger trial.</li>
+<li><strong>Week 4 — Price for cash, not vanity.</strong> Offer both $29-ish monthly and a one-time license or annual plan; B2B buyers with budgets prefer the annual line-item, and lifetime licenses fund your next two months. One paying stranger at full price counts as validation. Pitfall: consumer pricing ($9&#x2F;mo) on a business problem ($79&#x2F;mo) — the $120-per-customer arithmetic is the whole game.</li>
+</ol>
+<p><strong>Your first step this week:</strong> write down three manual, paper-or-spreadsheet workflows you have personally witnessed in any business you’ve worked with or bought from — a printout, an inbox someone babysits, a report retyped by hand. Pick the one where the person doing it would pay $50&#x2F;month to never do it again, and message five of them today asking what they last paid for a tool that was supposed to fix it. That conversation decides your niche; the code is the easy 10%.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>A Google Ads auditor for one vertical.</strong> NotFair proves the demand: businesses bleed money in ad accounts and will pay ~$79&#x2F;month for an agent that finds waste. The solo opening is a narrower wedge — dentists, local HVAC, wedding venues — with an audit report as the free hook. Target: small local service businesses. Startup cost: under $100 (API costs on free tiers).</li>
+<li><strong>One-workflow print&#x2F;bridge utilities.</strong> The AutoPrintEmail pattern — bridge a cloud inbox (or feed, or form) to a physical or legacy output — has dozens of unserved verticals: clinic faxes, kitchen tickets, warehouse pick slips per country. Sell $29&#x2F;month or $499 lifetime per machine. Target: back offices that run on paper. Startup cost: a desktop app via coding agent, under $50.</li>
+<li><strong>Manual-entry niche budgeting apps.</strong> Budget Bestie, an iPhone cash-envelope budgeting app with no bank connection at all, reportedly hits ~$20,000&#x2F;month (self-reported via a November 30, 2026 case post — treat as unverified) after one 30M-view short video of a woman checking what’s left before payday. The copyable part: manual input is the feature (the pain moment drives behavior), no bank integration means no compliance burden and global reach. Target: gig workers, students, couples in one country you know. Startup cost: under $200.</li>
+<li><strong>Niche community maps and directories with paid pins.</strong> MakerMap earns $173 MRR from paid profile pins at week-zero scale — the format (a visual directory of a specific community, monetized by placement) transfers to any tight community: local developers, clinic owners, newsletter operators. Expect small verified numbers and treat it as a compounding asset, not a salary. Startup cost: Next.js + Vercel free tiers, under $30.</li>
+<li><strong>Vertical voice&#x2F;dubbing services.</strong> Decible, an AI voiceover service for YouTube creators, reported ~$1,900 in its first 30 days — with TrustMRR’s public revenue page acting as its discovery channel. A one-niche version (e-learning narrators, real-estate walkthrough videos) with a transparent, verified revenue page can ride the same referral loop. Startup cost: TTS API credits, under $50 to start.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The verified base rate is $190 a month — plan accordingly.</strong> BigIdeasDB’s November 5, 2026 analysis of 1,350 payment-verified AI products (TrustMRR-sourced transaction data, not surveys): median monthly revenue $190; 332 products (24.6%) clear $1,000; 73 (5.4%) clear $10,000; only 7 (0.5%) clear $100,000; the top 1% of products hold 54.6% of all MRR. The same dataset’s 5,700+ revenue-generating SaaS products have a median of $140&#x2F;month, and median AI-product gross margin is 80% versus 90% for SaaS overall. What it means for you: MakerMap’s $153 is the median reality and NotFair’s $14.4K is the 5.4% — the realistic plan is B2B pricing on a boring problem (which is what every $10K+ outlier in this dataset sells), plus 12–24 months of patience, not a viral launch fantasy.</p>
+<p><strong>Sell the finished outcome, charge a payroll line.</strong> A December 2026 analysis of TrustMRR data split AI businesses into those selling a “model menu” (a wrapper subscription) versus those selling a finished, business-level outcome. The outcome-sellers — AiSDR (AI sales outreach, ~$1,000 per customer per month at $182K MRR), Funneled (Shopify landing pages, ~$840), White Glove Content (done-for-you faceless video, ~$120) — had a median MRR of $19,900 and a median of roughly $350 per customer per month, versus about $46 per customer for thin wrappers. The analyst’s line: “model menus get priced like consumer subscriptions; a finished piece of work sold to a business gets priced like a payroll line.” What it means for you: at $46 per customer you need 470 subscribers to reach $22K a month; at $350 you need 63. Choosing “an outcome a business already budgets for” is the single highest-leverage decision you make before writing any code.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>NotFair</td>
+<td>Tong Chen (US)</td>
+<td>AI agent managing Google Ads for SMBs&#x2F;agencies</td>
+<td>TrustMRR via Stripe API, Dec 7, 2026</td>
+<td>$14,400 MRR, 120 subs (~$120&#x2F;customer), $65,400+ all-time; May 2026 $5,300 → Aug peak $15,100; listed for sale at $1.5M ask (Oct 20, 2026)</td>
+<td>Founded Apr 2026; ~8 months to $14K run rate</td>
+<td>Free plan + B2B annual tier ($79&#x2F;mo billed annually)</td>
+<td>Not disclosed; solo-run, margin ~95% founder-claimed</td>
+</tr>
+<tr>
+<td>AutoPrintEmail</td>
+<td>Mitch &#x2F; kelonye (UAE)</td>
+<td>Desktop app auto-printing order&#x2F;invoice&#x2F;fax emails</td>
+<td>TrustMRR via Stripe API, Nov 21, 2026</td>
+<td>~$615 MRR, 31 subs, $26,320 all-time; 30-day cash swings $1.2K–$10.4K on $499 lifetime licenses; 90,000+ emails printed</td>
+<td>Founded Dec 2025; ~11 months old</td>
+<td>Shopify App Store + Microsoft Store listings; DR 27</td>
+<td>Near-zero infra (local printing, no server storage)</td>
+</tr>
+<tr>
+<td>MakerMap</td>
+<td>Martijn Verbove (NL)</td>
+<td>Illustrated map&#x2F;directory of indie makers</td>
+<td>TrustMRR via Stripe API, Dec 7, 2026</td>
+<td>$173 MRR, 19 subs, $153 last 30 days, $1,102 all-time</td>
+<td>Built 2026 solo on Next.js + Vercel, vibe-coded with Claude&#x2F;Codex</td>
+<td>X community + paid pins</td>
+<td>Free-tier stack (~$0&#x2F;mo)</td>
+</tr>
+<tr>
+<td>Decible</td>
+<td>Solo founder (self-reported)</td>
+<td>AI voiceover for YouTube creators</td>
+<td>Founder-reported via TrustMRR join</td>
+<td>~$1,900 in first 30 days</td>
+<td>2026</td>
+<td>TrustMRR public revenue page as discovery channel</td>
+<td>TTS API costs</td>
+</tr>
+<tr>
+<td>Budget Bestie</td>
+<td>Founder not publicly named</td>
+<td>iPhone cash-envelope budgeting, no bank connection</td>
+<td>Unverified (case post by @rsalimx, Nov 30, 2026)</td>
+<td>~$20,000&#x2F;month claimed; App Store 4.7; one video 30M+ views</td>
+<td>2026</td>
+<td>Scenario-driven short video</td>
+<td>Under $200 (self-build)</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: in December 2026 the payment-verified money is not in glamorous AI — it is in printing emails for pharmacies, fixing wasted ad spend for dentists, and pricing an outcome like the payroll line it replaces. Your move this week: name one boring workflow, find five people who do it daily, and ask what they’d pay to never do it again.</p>
+<p>Sources: TrustMRR verification of NotFair (Stripe API, synced December 7, 2026) and AutoPrintEmail (November 21, 2026); The AI Receipts case studies on NotFair (December 7, 2026) and AutoPrintEmail; Wlad’s Stripe-verified breakdown of AutoPrintEmail licensing mix (October 14, 2026); MissumAI profile of MakerMap with TrustMRR data (December 7, 2026) and Martijn Verbove on X (October 18, 2026); TrustMRR Newsletter “This email printing tool just exploded 4,831%”; ezindie Indie Weekly #168 (December 2026) for Budget Bestie, Decible and ScaleReach.ai (@rsalimx, November 30, 2026); BigIdeasDB verified-revenue distribution analysis, November 5, 2026; Hubwiz analysis of TrustMRR outcome-pricing data, December 2026.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>AI-Startup</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+        <tag>B2B</tag>
+      </tags>
+  </entry>
 </search>
