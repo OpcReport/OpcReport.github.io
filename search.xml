@@ -134108,4 +134108,115 @@
         <tag>Copy-This</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Turn $32 Into Five Figures a Month</title>
+    <url>/opc-report-2026-12-11-1200/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Turn-32-Into-Five-Figures-a-Month"><a href="#How-Solo-Founders-Turn-32-Into-Five-Figures-a-Month" class="headerlink" title="How Solo Founders Turn $32 Into Five Figures a Month"></a>How Solo Founders Turn $32 Into Five Figures a Month</h1><p><strong>OPC Report · December 11, 2026 · Playbook Edition</strong></p>
+<p>Every week the feeds are full of overnight wins. This edition is the opposite: three named, checkable businesses where the interesting number is not the revenue — it is the starting cost. One founder spent three years and six side projects before quitting his job. One launched on $32 and two weeks. One started an agency with about $35 and flipped the model instead of grinding harder. Each one shows the real first 30 days, the channel that actually worked, and what you can copy this week.</p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><h3 id="Jonathan-Geiger-—-six-side-projects-over-three-years-then-quit-at-6-4K-MRR"><a href="#Jonathan-Geiger-—-six-side-projects-over-three-years-then-quit-at-6-4K-MRR" class="headerlink" title="Jonathan Geiger — six side projects over three years, then quit at $6.4K MRR"></a>Jonathan Geiger — six side projects over three years, then quit at $6.4K MRR</h3><p><strong>Who:</strong> Jonathan Geiger, a software developer at a small startup for almost 5 years, who spent the last 3 years building on nights and weekends.</p>
+<p><strong>The numbers (self-reported in a December 2026 Indie Hackers interview, not payment-verified):</strong> his fifth and sixth products now bring in roughly $6.4K per month combined, and this month he quit to go full-time.</p>
+<ul>
+<li><strong>SocialKit</strong> — a social media scraping API (transcripts, comments, stats, profiles, AI summaries from YouTube, TikTok, Instagram, Facebook, LinkedIn, X). Launched 13 months ago. About $3.5K&#x2F;month: $2.8K MRR plus ~$700 average one-time payments, 110 active subscriptions.</li>
+<li><strong>PostPeer</strong> — a unified posting API that schedules and publishes to LinkedIn, X, Instagram, TikTok, YouTube and Facebook through one endpoint. Launched April 2026. About $2.9K&#x2F;month: $2.4K MRR plus ~$500 in one-time payments, 1,000 users. His fastest-growing product.</li>
+</ul>
+<p><strong>The honest ladder before that:</strong> LectureKit, sold for $7K. WaitListKit — one pre-sale, refunded because he did not want to build it. NextUpKit — $400 with zero marketing, then open-sourced. CaptureKit — grew to $127 MRR, sold for $15K 2.5 months after launch. Four “failures” by normal standards, each one paying for the next attempt.</p>
+<p><strong>Cost:</strong> domains, servers, and a few AI subscriptions — the total cash spend over three years stays under a few hundred dollars. The real investment was nights and weekends.</p>
+<p><strong>His selection rule, worth stealing verbatim:</strong> build only where there are at least 2-3 solid competitors each doing $20K–$80K a month, in a domain he already understands. No competitors usually means no demand. His differentiation is deliberately small: minute-level support response and APIs designed for AI agents before competitors shipped them. He also built and marketed simultaneously — by launch day his blog posts were already ranking and free tools were already pulling traffic. And he set a quit threshold: go full-time only past $3K&#x2F;month. “If you jump from solid ground, you never have to work out of desperation.”</p>
+<h3 id="Adi-Leviim-Mohammad-El-Esawi-—-a-32-browser-extension-at-five-figures-a-month"><a href="#Adi-Leviim-Mohammad-El-Esawi-—-a-32-browser-extension-at-five-figures-a-month" class="headerlink" title="Adi Leviim &amp; Mohammad El-Esawi — a $32 browser extension at five figures a month"></a>Adi Leviim &amp; Mohammad El-Esawi — a $32 browser extension at five figures a month</h3><p><strong>Who:</strong> Adi Leviim (7+ years building products) and Mohammad El-Esawi, a two-person shop called Infi Developments. No funding, no ads.</p>
+<p><strong>What:</strong> AI Toolbox — a browser extension that adds nested folders, full-text search across all your conversations, bookmarks, a prompt library and bulk export to ChatGPT, Gemini, Claude and Grok. The index runs on your own device; nothing touches their servers. The feature nobody asked for and no AI company will ever build: searching across all four competitors at once.</p>
+<p><strong>The numbers (founder-reported, Indie Hackers interview and public Product Hunt profile, December 2026):</strong> launched September 2024 on the Chrome Web Store. Now 35,000–40,000 active users in 150+ countries, a 4.5&#x2F;5 rating, Google’s Featured badge, and five figures in monthly recurring revenue. Infrastructure costs $45&#x2F;month.</p>
+<p><strong>The start:</strong> $32 total. $27 for a VM to run the backend, $5 for the Chrome Web Store developer fee. Version 1.0 did exactly one thing — search your ChatGPT history — and took two weeks. Folders, export and the prompt library came later, each one from a real user request.</p>
+<p><strong>The channel is the marketplace’s own search bar.</strong> Leviim’s line: “Chrome Web Store search, by a distance — someone typing ‘export chatgpt conversations’ has the problem right now.” His platform-picking rule: search volume inside a marketplace beats audience size of the marketplace, every time.</p>
+<p><strong>The free tier converts at the moment of need.</strong> Capping folders converted badly. Capping search results at five converted well — the limit hits while you are actively hunting for something you know you wrote, and the product immediately shows you it found more. Export is the highest-converting upgrade. And support is the growth loop: a real answer produces a rating, ratings lift store ranking, ranking produces installs.</p>
+<h3 id="Stavya-Nilawar-—-35-in-119-000-in-one-month-out-with-caveats"><a href="#Stavya-Nilawar-—-35-in-119-000-in-one-month-out-with-caveats" class="headerlink" title="Stavya Nilawar — $35 in, $119,000 in one month out (with caveats)"></a>Stavya Nilawar — $35 in, $119,000 in one month out (with caveats)</h3><p><strong>Who:</strong> Stavya Nilawar, 19, a sophomore at Babson College.</p>
+<p><strong>The numbers (the strongest verification in this issue — Business Insider reviewed his business-account statements, but only for one month):</strong> his creator-marketing agency generated $119,000 in revenue in October 2026. He started the agency with roughly $35. Caveats stated plainly: a single verified month is not a run rate, and the AI-sector marketing budgets underneath the model could tighten.</p>
+<p><strong>The model flip:</strong> his first agency filmed and edited short videos for local businesses — about 30 videos a month for roughly $750, around $25 per video, every unit requiring his physical presence. His own verdict: the time cost was insane. Instead of selling his own production labor, he now brokers deals between the people who make content and the companies that pay for it, taking a cut of each project fee — reportedly around 20%.</p>
+<p><strong>Why AI clients:</strong> not passion. “I was not passionate about AI at all, to be honest.” AI companies were growing fast and carried real budgets for creator partnerships. His framework: pick a business vehicle you enjoy running, but choose the niche on strictly commercial criteria — clear need plus ability to pay. His clients include CodeRabbit and Wispr Flow.</p>
+<p><strong>The lesson inside the number:</strong> the same person, the same industry (media), the same skills — a labor-bound model earned $750&#x2F;month; a brokerage model on the same buyer pool earned $119,000 in a month. He did not outwork his old business. He removed himself from the delivery path.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most copyable of the three is Leviim’s $32 extension. Geiger’s ladder is the better long-term template. Both decompose cleanly.</p>
+<h3 id="Copy-AI-Toolbox-the-32-marketplace-search-play"><a href="#Copy-AI-Toolbox-the-32-marketplace-search-play" class="headerlink" title="Copy AI Toolbox: the $32 marketplace-search play"></a>Copy AI Toolbox: the $32 marketplace-search play</h3><ol>
+<li><strong>Harvest complaints, not ideas.</strong> Spend an evening reading Reddit threads, the OpenAI community forum, and one-star and three-star reviews of popular AI tools. Leviim’s rule: nobody posts about a minor annoyance — a frustration people bother to write out is a real one. Collect repeated phrases in the posters’ own words. Cost: $0.</li>
+<li><strong>Test the marketplace search bar.</strong> Type each frustration phrase into Chrome Web Store search. Look at what ranks, its rating, and what reviews complain about. If people are already typing the exact phrase, you have demand proof before writing code. Cost: $0.</li>
+<li><strong>Ship one feature only.</strong> Leviim’s v1 did search and nothing else. Pick the single phrase with the clearest search demand, build just that, two weeks. With AI coding tools this is a weekend-to-two-week build on a free tier or a ~$27 VM. Cost: under $50.</li>
+<li><strong>Pay the $5 developer fee and launch.</strong> Free tier capped exactly at the moment of need — a search-results limit converts; feature-count limits do not.</li>
+<li><strong>Run the support loop personally.</strong> Answer every email yourself, fast. Real answers become ratings, ratings become ranking, ranking becomes installs. Leviim’s roadmap is literally his support inbox. Cost: $0 plus your evenings.</li>
+</ol>
+<p><strong>Your first step this week:</strong> 30 minutes. Type ten pain phrases around the AI tools you already use into Chrome Web Store search and write down what ranks, how it is rated, and what users complain about in reviews. That sheet is your idea filter.</p>
+<h3 id="Copy-the-Geiger-ladder-fail-forward-with-a-quit-threshold"><a href="#Copy-the-Geiger-ladder-fail-forward-with-a-quit-threshold" class="headerlink" title="Copy the Geiger ladder: fail forward with a quit threshold"></a>Copy the Geiger ladder: fail forward with a quit threshold</h3><ol>
+<li><strong>Pick a niche where competitors are already paid.</strong> 2-3 solid products each doing $20K–$80K&#x2F;month, in a domain you know from work or hobby. No competitors is a red flag, not an opportunity.</li>
+<li><strong>Build and market in parallel, never sequentially.</strong> Start the blog posts, the free mini-tools, and the social account the same week you start coding. Geiger’s products had ranking articles before launch day.</li>
+<li><strong>Differentiate on boring service, not features.</strong> Minute-level support replies plus agent-ready APIs — small, real differences that competitors with big backlogs cannot match quickly.</li>
+<li><strong>Sell or sunset every attempt.</strong> LectureKit went for $7K, CaptureKit for $15K after 2.5 months. A $127-MRR product is a $15K asset. Track the transferable lessons from each: B2C churned, one-time payments starved, subscriptions in boring B2B worked.</li>
+<li><strong>Set the quit number before you quit.</strong> Geiger’s was $3K&#x2F;month combined. Below it, keep the day job and the nights-and-weekends cadence; above it, the math is safe.</li>
+</ol>
+<p><strong>Your first step this week:</strong> write down your last three side projects or work skills, and beside each, the one transferable asset it left you (code, an audience, a domain, a lesson). If the list is empty, pick the three competitors earning $20K+&#x2F;month in a field you know and note one gap each.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>One-platform scraping or posting API for one profession.</strong> Geiger sells generic social APIs to developers. The same pattern unwrapped for one niche — a transcript API sold only to podcast coaches, a listing API only to real-estate marketers — faces almost no direct competition. Target customer: agencies and solo operators in that niche. Entry: one API integration, a landing page, ~$20 in domain and hosting.</li>
+<li><strong>Marketplace-search-first browser extensions.</strong> The Chrome Web Store is still a queue of people with a stated problem and a payment method attached, and AI-tool pain phrases (“export claude conversations”, “organize gemini chats”) keep spawning. Entry: $5 developer fee plus a weekend. Check search demand before building anything.</li>
+<li><strong>Brokerage for a hot sector’s content budgets.</strong> Nilawar’s cut comes from matching AI companies’ creator budgets to YouTubers. The same brokerage works with newsletter writers, podcast sponsors, or course creators on the sell side of any sector with fast-growing marketing budgets. Entry cost: effectively $0 — a spreadsheet, DMs, and diligence on who has budget.</li>
+<li><strong>A verified-revenue or open-metrics page as a trust asset.</strong> Every founder in this issue leans on public, checkable numbers (Indie Hackers features, Business Insider statements, store badges). Under $10K MRR, a public metrics page is free marketing; the featured-story pipeline rewards it. Entry: connect your payment processor to a public dashboard and write the honest backstory.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Verified does not mean predictable.</strong> The TrustMRR leaderboard currently shows 1Lookup, a phone&#x2F;email verification API, at $245,343 Stripe-verified MRR with $5,106,927 all-time — but its last-30-day revenue is $367,690, a $122,347 gap between recurring revenue and actual cash (TrustMRR data via small-start.com, December 8, 2026). Usage-based pricing makes cash spiky and MRR an under-count — even on a verified dashboard. What it means for you: when you benchmark any business on TrustMRR or similar boards, read MRR and 30-day revenue as two different animals — and if you build usage-based APIs yourself, anchor your pricing on a subscription floor so your own income is not a lottery.</li>
+<li><strong>Transparency has a phase limit.</strong> The 2026 build-in-public consensus has split: below $10K MRR, founders use public revenue data as their acquisition channel — screenshots, honest monthly reviews, leaderboard entries; above $10K, most switch tracking off and go quiet (“build in public, grow in private”), as thread reach on X keeps declining while plain links get pushed (xiaoliblog growth SOP, December 2026). What it means for you: while you are under $10K, an open metrics page and honest monthly reviews are the cheapest distribution you will ever get — but plan the privacy switch now instead of learning it mid-scaling.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Business</th>
+<th>Founder(s)</th>
+<th>Start cost</th>
+<th>Revenue now</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SocialKit + PostPeer (APIs)</td>
+<td>Jonathan Geiger, solo</td>
+<td>~$100s over 3 years (domains, servers)</td>
+<td>$6.4K&#x2F;mo combined (self-reported, IH)</td>
+<td>SEO blog + free tools + agent-ready APIs</td>
+<td>6 projects &#x2F; 3 years; quit Dec 2026</td>
+</tr>
+<tr>
+<td>AI Toolbox (extension)</td>
+<td>Adi Leviim &amp; Mohammad El-Esawi</td>
+<td>$32 ($27 VM + $5 store fee)</td>
+<td>5-figure MRR, 35K–40K users (founder-reported)</td>
+<td>Chrome Web Store search + support loop</td>
+<td>Sept 2024 launch → 5 figures in &lt;2 years</td>
+</tr>
+<tr>
+<td>Nilawar (creator-marketing agency)</td>
+<td>Stavya Nilawar, 19</td>
+<td>~$35</td>
+<td>$119,000 in Oct 2026 (BI-reviewed statements, one month)</td>
+<td>Brokerage cut (~20%) on AI-company creator deals</td>
+<td>$750&#x2F;mo labor agency → flipped model</td>
+</tr>
+</tbody></table>
+<p><strong>The common thread:</strong> none of the three bought inventory, ads, or a course. Starting costs: $35, $32, and a few hundred dollars spread over three years. What they actually invested was one decision repeated: verify the demand in someone else’s words, then remove yourself from the delivery path as fast as the numbers allow.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>Case-Study</tag>
+        <tag>Side-Project</tag>
+      </tags>
+  </entry>
 </search>
