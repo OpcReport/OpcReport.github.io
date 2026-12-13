@@ -134450,4 +134450,336 @@
         <tag>Case-Study</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How a Solo Founder Pre-Sold $20K and Built a $30K Month</title>
+    <url>/opc-report-2026-12-12-0005/</url>
+    <content><![CDATA[<h1 id="How-a-Solo-Founder-Pre-Sold-20K-and-Built-a-30K-Month"><a href="#How-a-Solo-Founder-Pre-Sold-20K-and-Built-a-30K-Month" class="headerlink" title="How a Solo Founder Pre-Sold $20K and Built a $30K Month"></a>How a Solo Founder Pre-Sold $20K and Built a $30K Month</h1><p><strong>OPC Report · December 12, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p><strong>Main case: Subscribr — sell the product before it exists, then vibe-code it.</strong> Gil, a developer who started coding at 15, dropped out of college, survived Hurricane Katrina, and previously co-founded a social publishing platform that grew past $10 million in revenue before being acquired (and a VC-backed crypto accounting startup that was sold), decided his next company would be bootstrapped. The product: Subscribr, an AI script-writing tool for YouTube creators. His validation move is the whole story: before writing any code, he pre-sold <strong>50 lifetime licenses</strong> at deliberately low prices — the first 10 nearly free, then each batch of 10 more expensive, building FOMO into the pricing ladder. It sold out in two to three days. <strong>He collected his first $20,000 before the idea was even built</strong>, with one catch he advertised himself: buyers could ask for their money back at any time, and he gave himself 60 days to deliver plus a two-week refund window after. Then he built it — by his own account roughly 90% of the code is written by Claude Code (“I vibe-coded this app”), on a deliberately boring stack: a Laravel app hosted on DigitalOcean.</p>
+<p>The numbers, self-reported on the Starter Story interview published December 7, 2026: typically <strong>around $30,000 a month in subscription revenue, over $700,000 in sales in the past year, 4,000+ customers</strong>, plans from $49 to $300 a month, and profitable from day one. Distribution is three quiet engines — word of mouth, social media, and programmatic SEO campaigns that bring in <strong>30,000+ views a month from Google</strong>. The honest part is the cost side, which he shared in full: about <strong>$3,500 a month in AI compute</strong> across multiple model providers, <strong>$2,000 a month in ads</strong>, and <strong>$1,500 a month in everything else</strong> (web scraping, hosting, email). That is roughly $7,000 of monthly cost against $30,000 of revenue — a ~77% margin that shows what the AI-model bill really does to an AI wrapper at scale. His stated rules: never fall in love with an idea without a pre-sale, and for a bootstrapper “profit is better than growth.”</p>
+<p><strong>The craft case: Lovelace — one year on one app, now near $20,000 a month.</strong> Edwin spent the past year building a single product: a RuneScape-inspired gamified habit tracker where completed habits and to-dos earn XP, coins and energy that send your character on an idle adventure in a fantasy world. It is not a game you sit and play — it runs in the background of your day. On the Starter Story interview published December 6, 2026, he showed his revenue dashboard: about <strong>$100 in June 2026, $5,700 in July, an explosion in August</strong> coinciding with the iOS launch, and close to <strong>$20,000 in the last 30 days</strong> (he says it would be over $20K on a clean 30-day window). Pricing is deliberately simple — <strong>$6&#x2F;month, $50&#x2F;year, $100 lifetime</strong> — with roughly 90% of revenue arriving upfront from yearly and lifetime plans, and <strong>over 80% of revenue still coming from Android</strong>. The app is fully premium in spirit: no ads, no pay-to-win.</p>
+<p>Two honesty flags matter here. First, Edwin is not a beginner: he has been building online since age 13 (RuneScape private servers, Minecraft servers, CS:GO trading), grew a crypto portfolio app to 160,000 users with zero marketing spend in 2017, and ran a legal-services marketplace that made €2.8 million lifetime before it hit a scaling cap. Lovelace itself, though, started from a low point — a Silicon Valley accelerator matchmaking project was shut down after a letter from Riot Games, four ideas in a row had failed, and he deliberately chose to build something fun again. Second, the team is two people: Edwin plus his cousin, an art director at a game studio — the cousin is why the app looks like it costs a studio. The marketing philosophy is the contrarian hook: everyone on X says put 80% of your time into marketing; his only job was to build the most exceptional product in the niche (his self-set brief: “Finch meets RuneScape”, aimed at incumbents like Finch and Habitica he judged insufficiently immersive) and let the “wow” do the marketing.</p>
+<p><strong>The verified floor case: ZenMode — $1,729 MRR doing one tedious thing on desktop.</strong> Jonathan Lis (posting as @ZenModeJon) ships a Mac and Windows desktop app that automates LinkedIn outreach from your own computer and IP: it finds target profiles, sends connection requests and follow-up sequences, and syncs the inbox, from $15 a month. TrustMRR verified it via Stripe on October 21, 2026: <strong>$1,729 MRR, $1,724 in the last 30 days, $9,447 all-time since founding in April 2026</strong>, built with Claude Code. That is below our usual $2,800 bar, and it is here on purpose: the numbers are processor-verified, the build is a solo AI-coded desktop app, and the lesson is the shape — LinkedIn outreach is tedious, B2B buyers pay for tedium removal from $15 a month, and running locally from the user’s own IP is the compliance-sensitive wedge that cloud bots cannot copy. Six months in, it is small, real, and verified.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Claude Code</td>
+<td>Gil estimates ~90% of Subscribr’s code; Lis built ZenMode’s desktop app with it; the common denominator of this entire issue</td>
+<td>$20–200&#x2F;mo per seat</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>Laravel (PHP) + DigitalOcean</td>
+<td>Gil’s deliberate “boring stack”: one framework, one server, no Kubernetes — hosting stays trivial</td>
+<td>droplet from ~$6&#x2F;mo; he reports ~$1,500&#x2F;mo for hosting + scraping + email combined</td>
+</tr>
+<tr>
+<td>Build &amp; ship</td>
+<td>Android-first (Kotlin&#x2F;Flutter class) then iOS</td>
+<td>Lovelace earns 80%+ of revenue on Android; shipping Android first caught the paying half of the market months earlier</td>
+<td>$25 one-time Google Play fee, then $99&#x2F;yr Apple</td>
+</tr>
+<tr>
+<td>Art &amp; differentiation</td>
+<td>A real game artist (his cousin)</td>
+<td>The “wow” that markets Lovelace for free is art direction quality a solo coder cannot fake</td>
+<td>Revenue share or ~$2–5K of contract art to start</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Programmatic SEO</td>
+<td>Subscribr’s 30,000+ monthly Google views from templated, intent-matched pages; compounds while ad spikes decay</td>
+<td>~$10&#x2F;yr domain + template dev time</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Founder’s own ads, measured</td>
+<td>Gil runs $2,000&#x2F;mo of ads <em>on a $30K business</em> — 7% of revenue, after product-market fit, not before</td>
+<td>Start at $5–10&#x2F;day per channel</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>Revenue dashboard shown in public</td>
+<td>Edwin’s video dashboard and Gil’s cost breakdown are the marketing; open numbers build the trust that pre-sales require</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Subscriptions with upfront annual + lifetime tiers</td>
+<td>Lovelace: ~90% of revenue lands upfront from $50&#x2F;yr and $100 lifetime — cash now funds development</td>
+<td>Stripe&#x2F;Paddle ~3–5%</td>
+</tr>
+</tbody></table>
+<p>The pattern: none of the three started with an expensive stack. Gil’s entire running cost is ~$7,000&#x2F;month against $30,000 of revenue; Lovelace’s biggest line is art, not servers; ZenMode is one desktop app and a Stripe account. What they owned was the audience insight (YouTube script writers, habit-tracker Refusers who want immersion, LinkedIn users terrified of cloud bots) and the pre-sale that proved it.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before you start:</strong></p>
+<ol>
+<li>What tedious or emotionally sticky job do I understand well enough to judge “exceptional” output in? (Gil: scripts; Edwin: game-feel productivity; Lis: LinkedIn tedium.)</li>
+<li>Can I name 10 people in that audience and reach them this week?</li>
+<li>Can AI tools let me ship the artifact at solo cost — and do I know my compute bill per user?</li>
+<li>What do incumbents get wrong? (Edwin’s answer: Finch and Habitica were not immersive enough — the gap was feel, not features.)</li>
+<li>Can I pre-sell or validate with money before building? If nobody pays a deposit, the idea is a hobby.</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — Find the audience and the incumbent’s flaw.</strong> Pick one community you can judge quality in. Interview 10 people about what they use, what feels cheap, what they pay. Write the one-line brief (“Finch meets RuneScape”, “scripts that sound like the creator”). Cost: $0. Pitfall: asking whether they like your idea instead of what they already pay for.</li>
+<li><strong>Week 2 — Pre-sell or kill it.</strong> Sell 10–50 deposits or lifetime licenses with a public refund promise and a delivery date (Gil: 50 licenses, sold out in days, $20K collected, 60-day clock). Price in an ascending ladder to reward the fastest believers. Cost: a landing page and a payment link. Pitfall: promising delivery you cannot make — the refund guarantee is the trust that makes the pre-sale work, and you must honor it.</li>
+<li><strong>Week 3 — Build the one artifact with Claude Code.</strong> Boring stack: Laravel or Next.js on a cheap droplet or Vercel free tier; budget $100–300 of API credits and <em>measure</em> per-user compute from day one — Gil’s $3,500&#x2F;mo bill is what happens when you do not. For an app, ship Android first (Lovelace’s 80% revenue share). Pitfall: polishing a dashboard before the core output is genuinely better than the incumbent’s.</li>
+<li><strong>Week 4 — Deliver, seed the wow, turn on one channel.</strong> Deliver to pre-sale buyers first and ask for public reactions; the “wow” screenshots are your launch. Turn on exactly one paid channel at $5–10&#x2F;day (Gil ads at 7% of revenue — after fit, never before) and publish the programmatic-SEO pages for the searches your buyers actually type. Pitfall: scaling ads while churn is still unknown.</li>
+</ol>
+<p><strong>Your first step this week:</strong> write down the one community where you can personally judge whether output is exceptional or cheap. Then draft the pre-sale offer — the tiered lifetime license, the money-back promise, the delivery date — and show it to five of them before you write a line of code. Gil’s entire business started as that message.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Pre-sold niche AI tools in crafts you can judge.</strong> Script writing for YouTubers is taken; the same pre-sale-first template transfers to Etsy listing writers, real-estate listing descriptions, sermon prep, grant narratives — any craft with a paying audience and mediocre incumbent tools. Target: one creator or professional community you know. Startup cost: landing page + payment link; build only after the deposits land.</li>
+<li><strong>Android-first gamified trackers for one identity.</strong> RuneScape nostalgia for ex-players, gamified language practice, gamified finance cleanups — habit XP plus an idle loop plus real art direction. Target: one fandom or self-improvement niche with money. Startup cost: app tooling + $2–5K contract art; ship Android first, add iOS at traction.</li>
+<li><strong>Local-first desktop automation for one compliance-tense workflow.</strong> ZenMode verified that “runs on your machine, your IP” is a wedge cloud tools cannot safely copy — the same shape exists for other platforms’ outreach, scraping, or bulk actions where cloud bots get accounts banned. Target: B2B operators doing a tedious daily loop. Startup cost: a Claude Code-built desktop app and a $15–30&#x2F;mo price point.</li>
+<li><strong>The upfront-cash pricing ladder.</strong> Lovelace lands ~90% of revenue upfront via $50&#x2F;year and $100 lifetime tiers. Any small subscription product can add a lifetime founding tier to fund development — target: your own product’s launch window. Startup cost: one pricing-page change.</li>
+<li><strong>Programmatic pages for “script&#x2F;template&#x2F;prompts for X”.</strong> Subscribr’s 30K monthly Google views come from templated intent pages. The same page-factory works for any output format niche (“cold email template for agencies”, “syllabus generator for teachers”). Target: searchers with tool-buying intent. Startup cost: template development time and ~$10&#x2F;yr domain.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The honest timeline dataset now exists, and the median is five years.</strong> John Rush’s IndieMakerList published its December 6, 2026 recalibration across 911 hand-researched maker profiles and 2,841 products: among the 179 makers who publish revenue, the median self-reported revenue is $26K&#x2F;month; the median time to reach $10K MRR is five years (upper bound of their data); the median exit price where both numbers are public is 2.2× annual revenue (n&#x3D;5); and 38% of products launched since 2023 are AI products. What it means for you: Edwin’s one year to $20K and Gil’s 18 months to $30K are on the fast side of a five-year median — plan runway and a day job accordingly, and if you ever sell, the honest anchor is roughly 2× annual revenue, not the fantasy multiples on leaderboard asks.</p>
+<p><strong>The deadline-contest economy hits its finale on December 16.</strong> Marc Lou and Jack Friks’ Ship or Die $100K hackathon (prize money from Higgsfield) closes December 16 with 7,287 builders entered; the leaderboard’s leader, listed only as Joshua, showed $55,817 by the evening of December 5 — more than second (Ernesto Lopez, $33,046, who launched VolumeReel, AI reaction clips for app videos, on December 1) and third (Jacky Chou, webdesign.so, $21,079) combined. Prizes are judged on verified profit: customer payments minus refunds, chargebacks, fees and paid marketing. Twenty-eight of the top 100 showed $1,000 or more in revenue. What it means for you: a deadline community is now a measurable distribution channel — last week’s Nordpolgruß sat at #8 of 7,500 on the same board — but the metric is profit, not revenue; entering with an ad-fueled revenue spike can literally cost you the prize, so bring a zero-CAC product.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Subscribr</td>
+<td>Gil (solo, US; ex-SaaS exits)</td>
+<td>AI YouTube script-writing SaaS, $49–$300&#x2F;mo</td>
+<td>Self-reported (Starter Story, Dec 7, 2026) — revenue dashboard shown, not processor-audited</td>
+<td><del>$30K&#x2F;mo; $700K+ past year; 4,000+ customers; $20K pre-sale before build; ~$7K&#x2F;mo costs (</del>$3.5K AI compute)</td>
+<td>Pre-sale first, 60-day build, profitable from day one; 18 months in</td>
+<td>Pre-sale → word of mouth + programmatic SEO (30K+ views&#x2F;mo) + $2K&#x2F;mo ads</td>
+<td>~$7K&#x2F;mo running costs; small upfront stack</td>
+</tr>
+<tr>
+<td>Lovelace</td>
+<td>Edwin + cousin&#x2F;art director (2 people)</td>
+<td>RuneScape-style gamified habit tracker, $6&#x2F;mo, $50&#x2F;yr, $100 lifetime</td>
+<td>Self-reported (Starter Story, Dec 6, 2026) — revenue dashboard shown on video</td>
+<td>~$20K&#x2F;mo last 30 days; curve: $100 (Jun) → $5,700 (Jul) → boom (Aug, iOS launch); ~90% revenue upfront; 80%+ from Android</td>
+<td>~1 year of focused build after 4 failed ideas; revenue took off month 8–10</td>
+<td>Product “wow” as marketing; no ad spend reported</td>
+<td>Art direction (contract artist); normal app stack</td>
+</tr>
+<tr>
+<td>ZenMode</td>
+<td>Jonathan Lis &#x2F; @ZenModeJon (solo)</td>
+<td>Mac&#x2F;Windows desktop LinkedIn outreach from own IP, from $15&#x2F;mo</td>
+<td>Stripe via TrustMRR, verified Oct 21, 2026</td>
+<td>$1,729 MRR; $1,724 last 30 days; $9,447 all-time (floor case, below $2,800 bar — included for verified early numbers)</td>
+<td>Founded April 2026; ~6 months to verified $1.7K MRR</td>
+<td>Niche B2B outreach audience</td>
+<td>Claude Code subscription + desktop dev time</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: December’s most copyable solo money came from getting paid before building — a $20K pre-sale that became a $30K month on a boring Laravel stack — and from one obsessive year on a habit app whose art quality does its own marketing. Your move this week: draft the pre-sale offer for the craft you can judge, and show it to five people before you write any code.</p>
+<p>Sources: Starter Story interview with Gil, “How I Built It: $30K&#x2F;month Micro-SaaS (Subscribr Breakdown)” (published December 7, 2026), including his cost, pre-sale and programmatic-SEO disclosures; Starter Story interview with Edwin, “How I Built It: $20K&#x2F;Month Mobile App” on Lovelace (published December 6, 2026), including the on-screen revenue dashboard, pricing, platform split and team details; TrustMRR verified listing for ZenMode (Stripe, October 21, 2026) via Shipped &amp; Paid; IndieMakerList research pages by John Rush (data as of December 6, 2026); Indie Hackers tracking post on the Ship or Die revenue board (December 4–5, 2026 snapshots).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>AI-Startup</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Vibe-Coding</tag>
+        <tag>Copy-This</tag>
+        <tag>Pre-Sale</tag>
+        <tag>Programmatic-SEO</tag>
+        <tag>Habit-App</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Under 9 Months to $22K-$27K MRR: Three Verified Solo Plays</title>
+    <url>/opc-report-2026-12-13-1200/</url>
+    <content><![CDATA[<h1 id="Under-9-Months-to-22K-27K-MRR-Three-Verified-Solo-Plays"><a href="#Under-9-Months-to-22K-27K-MRR-Three-Verified-Solo-Plays" class="headerlink" title="Under 9 Months to $22K-$27K MRR: Three Verified Solo Plays"></a>Under 9 Months to $22K-$27K MRR: Three Verified Solo Plays</h1><p><strong>OPC Report · December 13, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The AI-revenue internet is full of two kinds of numbers: the $50K-MRR monsters that get written up everywhere, and the $45-first-month floor cases that make for honest but discouraging reading. The band in between — the one you can actually aim at in your first year — gets far less coverage. This week’s blueprint is that band: three businesses, all founded in 2026, all payment-processor verified within the last six days, all sitting between <strong>$22,600 and $27,500 in monthly recurring revenue</strong> with teams of one to five people. One automates boring chores, one rides a trend with an AI scan, one teaches people to speak a language. None of them invented a category.</p>
+<p><strong>Main case: ControlResell — automate the chores nobody wants, sell to a niche you can talk to.</strong> Lyes Benchoubane is a solo founder in France with <strong>437 followers on X</strong>. His product, ControlResell, is workflow software for used-clothing sellers operating across Vinted and Shopify — the people who list dozens of items a week on secondhand platforms. The product does not do anything glamorous: it drafts listing copy from photos, refreshes old listings, adjusts prices, answers discount requests within the seller’s own margin floor, relists stale stock after seven days, and keeps shipping and bookkeeping tidy. Benchoubane’s own framing names <strong>seven repetitive tasks that consume about 52 hours a month for every 100 items</strong> a seller handles. That is the entire pitch: the buyer is not purchasing AI, they are buying back two working days a month. The verified numbers come from a TrustMRR dashboard wired to his Stripe account: <strong>$201,289 all-time revenue, $22,643 MRR and 468 active paying subscriptions, read December 7, 2026</strong> — roughly <strong>$48 per customer per month</strong>, which means he needed fewer than 500 customers to cross $22K. The AI Receipts leaderboard’s mid-December pull shows $22,688 MRR, so the account is holding steady, not spiking. Distribution is the most copyable part: Benchoubane did not buy ads. He runs <strong>a French YouTube channel and a podcast about reselling</strong> that have pulled tens of thousands of views — seller-education content that demonstrates exactly the pain his product removes. One honesty flag: ProvenStartups’ breakdown notes that the revenue evidence is stronger than his self-reported margin and GMV figures, and that automating actions on someone else’s marketplace carries <strong>platform-policy exposure</strong> — a risk to manage, not ignore.</p>
+<p><strong>The trend-scan case: AbMaxx — one AI photo scan, one obsessed niche, $27K MRR in nine months.</strong> Lino Leighton (7,100 followers on X) founded AbMaxx in March 2026. It is a consumer fitness app with a single wedge: photograph your torso, the AI analyzes your abs, and the app builds a plan around your specific physique instead of generic workouts. Free to download, paid through in-app subscriptions. It is riding the “looksmaxxing” fitness trend, and it does so with paid social: the named channels are <strong>TikTok, Instagram and Meta ads</strong>. The app was built in <strong>Lovable over roughly two months, then rebuilt before launch</strong> — a vibe-coded product that reached App Store quality anyway; it now holds a <strong>4.7&#x2F;5 rating across 2,907 ratings</strong>. The verified numbers come from RevenueCat via TrustMRR (updated December 12, 2026): <strong>$27,019 MRR from 7,576 active subscriptions, $255,088 all-time, and $53,916 collected in the last 30 days — up 30% versus the previous period.</strong> Do the per-customer math, because it changes what “small” means: at ~$3.60 per subscriber per month, AbMaxx needed <strong>seven and a half thousand customers</strong> to hit what ControlResell hit with 468. Same revenue, sixteen times the customer count, and a trend-dependent churn profile. Honest flags: no founder-reported costs or profit exist yet, ad spend is not public, and The AI Receipts’ own verdict is “replicable? yes — but trend-dependent.”</p>
+<p><strong>The speak-first case: Verbi — a crowded category entered with one sharp wedge.</strong> Pedro Machado (pedrotech_, 1,628 followers on X) runs Verbi from Canada, founded April 2026 with a team of 2-5 people, bootstrapped. Language learning is one of the most saturated app categories on earth, and Verbi did not try to out-Duolingo Duolingo. Its wedge, stated plainly on the listing: <strong>“the fastest path to confidence is speaking, not endless flashcards.”</strong> The app is AI voice conversation practice across nine languages, with vocabulary picked up along the way and progress tracking per skill; React Native front end, Node.js back end, RevenueCat subscriptions, $9.99&#x2F;month or $47.99–$79.99 annual. Verified through RevenueCat (updated December 12, 2026): <strong>$27,541 MRR from 5,466 active subscriptions and $285,870 all-time.</strong> The AI Receipts leaderboard names TikTok, Instagram and Meta ads as the channels. One honesty flag worth studying more than the headline: the listing shows <strong>$13,421 collected in the last 30 days against $27,541 MRR</strong>. The gap is most plausibly annual-plan cash timing — yearly subscriptions booked months ago are still “MRR” but not new cash — but the listing does not explain it, so treat the cash figure as the conservative floor. Revenue is not cash; this case is the reminder.</p>
+<p>The pattern across all three: founded in 2026, first revenue within months, and each one is a <strong>single wedge into a group that already spends money</strong> — resellers drowning in chores, looksmaxxing youth photographing themselves, learners who freeze when asked to talk. Nobody built a platform. Nobody waited for permission.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Lovable</td>
+<td>Leighton built AbMaxx’s first version in it in ~2 months, then rebuilt for App Store quality — proof the AI-builder-to-native-app path works</td>
+<td>Free tier to prototype; paid from ~$25&#x2F;mo</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>Claude Code &#x2F; Cursor</td>
+<td>The standard solo stack for web workflow tools like ControlResell; prompt-first, no team needed</td>
+<td>$20–$100&#x2F;mo depending on plan</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Own YouTube channel + podcast</td>
+<td>Benchoubane’s only real channel: reseller education content that demonstrates the pain and sells the fix; he started with 437 X followers</td>
+<td>$0 (a microphone and consistency)</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>TikTok + Instagram + Meta Ads</td>
+<td>The named growth channels for AbMaxx and Verbi; short video showing the AI scan or a live speaking session is the ad creative</td>
+<td>Test from $5–10&#x2F;day; real spend not public</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Content that names the search</td>
+<td>“App that identifies thrift items,” “Vinted listing tool” — niche search terms with buyer intent behind them</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>Node.js back end</td>
+<td>Verbi’s listed backend: boring, hireable-anywhere, cheap to run</td>
+<td>From ~$5&#x2F;mo on a small VPS</td>
+</tr>
+<tr>
+<td>Payments &amp; subscriptions</td>
+<td>Stripe</td>
+<td>ControlResell’s processor of record; the same account feeds TrustMRR verification</td>
+<td>2.9% + fixed fee</td>
+</tr>
+<tr>
+<td>Payments &amp; subscriptions</td>
+<td>RevenueCat</td>
+<td>Both mobile cases run subscriptions through it — handles App Store billing, paywall logic, and doubles as your public revenue proof</td>
+<td>Free under $2.5K&#x2F;mo, then percentage</td>
+</tr>
+<tr>
+<td>Payments &amp; subscriptions</td>
+<td>RevenueCat + TrustMRR combo</td>
+<td>Public verification is a marketing asset: “payment-verified” listings rank and convert better than screenshots</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Growth lever</td>
+<td>Sell the hour count, not the AI</td>
+<td>“52 hours a month back per 100 items” outsells “powered by AI” in every niche</td>
+<td>$0</td>
+</tr>
+</tbody></table>
+<p>The pattern: the expensive parts are rented — AI builders at $25&#x2F;month, per-use voice APIs, RevenueCat for subscription plumbing. What each founder owned was the audience insight: French resellers, abs-focused fitness TikTok, learners who want to talk. Total cash outlay before first revenue was in the hundreds of dollars for all three, plus ad spend once channels were live.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before you start:</strong></p>
+<ol>
+<li>Which group do I personally know that repeats the same tedious chore every week — sellers, landlords, coaches, tutors, resellers, gig workers?</li>
+<li>Can I name the chore in hours? (“About 50 hours a month per 100 listings” is a pitch; “it’s annoying” is not.)</li>
+<li>Can AI tools collapse the production cost? (Drafting copy, analyzing photos, running voice conversation — all have per-use APIs now.)</li>
+<li>What do existing solutions get wrong — generic output, price-first instead of wedge-first, no local language, no mobile app?</li>
+<li>Can I ship an MVP in 3 months? Every business in this report did its real build in weeks-to-two-months.</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — Sit with 10 members of one niche and count their chores.</strong> Not interviews about your idea — watch a reseller prepare 20 listings, or a learner try to hold a conversation, and write down the repeated motions with time estimates. Cost: $0. Pitfall: asking “would you use this?” instead of measuring how long their current routine takes.</li>
+<li><strong>Week 2 — Automate one chore end to end.</strong> One input, one output that replaces hours: photo-to-drafted-listing, photo-to-plan, prompt-to-spoken-conversation. Stack: Lovable or Claude Code for the app, Stripe or RevenueCat for billing. Budget: under $300 including API credits. Pitfall: automating three chores badly instead of one chore completely — ControlResell’s seven-task scope came after the first one worked.</li>
+<li><strong>Week 3 — Start the education channel and charge from day one.</strong> Publish content that walks your niche through the chore you automated (Benchoubane’s French reseller videos), and put a price on the product immediately — ControlResell sits at ~$48&#x2F;month, AbMaxx at ~$3.60&#x2F;sub, Verbi at $9.99. Pitfall: free beta forever. None of the three launched free.</li>
+<li><strong>Week 4 — Turn on one paid channel and read the cash line.</strong> AbMaxx and Verbi run TikTok&#x2F;Instagram&#x2F;Meta; pick one, spend $5–10&#x2F;day for a week, and track <strong>collected cash, not MRR</strong> — Verbi’s $27.5K MRR against $13.4K collected is the lesson. Pitfall: celebrating a subscription count while your Stripe balance stalls.</li>
+</ol>
+<p><strong>Your first step this week:</strong> pick the niche closest to your own life — the side hustle your friends already do, the hobby where people grind through repetitive admin — and write down its three most repetitive chores with an honest hours estimate. Show that list to five people in the niche. The one they laugh at hardest is your product.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Busywork automation for one marketplace you know.</strong> ControlResell proved the shape on Vinted and Shopify; the same seven-chores pattern exists for eBay collectors, Poshmark sellers, Etsy vintage shops, car classifieds, rental hosts, freelancers chasing invoices. Target: sellers doing 50+ listings or transactions a month. Startup cost: Claude Code plan plus API credits, under $300.</li>
+<li><strong>A local-language clone of a proven tool.</strong> Verbi’s insight is speak-first tutoring; ControlResell’s is French-first. Pick an English-language tool earning verified money and rebuild it for your language market — Czat.ai did exactly this with ChatGPT in Polish. Target: your own language community. Startup cost: AI builder subscription plus API usage.</li>
+<li><strong>One-wedge AI scan apps in fitness-adjacent niches.</strong> AbMaxx (abs scan, $27K MRR) and similar scan-first apps show the pattern: photo in, analysis out, plan attached. Adjacent wedges: posture, running form, skin routines, plant health, meal plates. Target: a trend-heavy community on TikTok you can study for a week first. Startup cost: Lovable + vision-API credits, then paid social from $5&#x2F;day. Caveat: trend-dependent by design — build fast, expect churn.</li>
+<li><strong>Podcast-and-YouTube education for an unglamorous niche.</strong> Benchoubane’s real asset is not the code, it is the French reseller audience he built with a mic. The same slot is open for estate-sale flippers, print-on-demand sellers, local service businesses learning ads. Target: any niche where you can publish 20 helpful videos. Startup cost: $0–$150 in equipment.</li>
+<li><strong>Annual-plan-first pricing for subscription apps.</strong> Verbi’s $47.99–$79.99 annual tiers (against a $9.99 monthly) are why its MRR holds while monthly cash fluctuates — annual prepay is the solo founder’s cash-flow cushion. Target: your own subscription product’s pricing page. Startup cost: an afternoon.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The verified middle band has a benchmark now, and the median is $2,802.</strong> TrustMRR’s micro-SaaS page (updated December 13, 2026) counts <strong>492 small software businesses verified between $1K and $50K MRR, with a median of $2,802 — and 60% of those sharing team size are run by one person.</strong> What it means for you: this report’s usual $2,800&#x2F;month bar is not an aspiration, it is literally the median of the verified population — so plan your first year around roughly 50–500 customers at real prices, not around the $50K-MRR headlines, and treat a slower ramp as normal rather than failure.</p>
+<p><strong>December’s launch-contest leaderboard says one-time $39–$99 products own launch week.</strong> On the Ship or Die revenue board run by Marc Lou and Jack Friks (prizes paid by Higgsfield, $45K for first), the leader listed only as “Joshua” went from $30,976 on December 3 to <strong>$45,202 by December 4</strong> — with the top five entries all selling one-time products priced $39 to $99, and runner-up Ernesto Lopez’s VolumeReel (AI reaction clips for app videos, launched December 1) at $28,942. The rules rank by <strong>revenue minus refunds, chargebacks, fees and ad spend — not profit</strong>, as Lou himself notes. What it means for you: a $39–$99 one-time purchase is the highest-converting launch format when attention spikes, but board numbers are gross economics; the 7,000+ entrants fighting over one leaderboard should tell you the contest is a marketing tactic, not a business model — price recurring after the spike, or plan for the spike to end.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>ControlResell</td>
+<td>Lyes Benchoubane (France, solo, 437 X followers)</td>
+<td>Listing, relisting &amp; buyer-reply automation for Vinted&#x2F;Shopify resellers (~$48&#x2F;mo)</td>
+<td>Stripe via TrustMRR, read Dec 7, 2026</td>
+<td>$22,643 MRR; 468 subs; $201,289 all-time; leaderboard shows $22,688 on Dec 12</td>
+<td>Founded 2026; 7 named chores ≈ 52 hrs&#x2F;mo per 100 items (founder estimate)</td>
+<td>French YouTube channel + reseller podcast; no ads</td>
+<td>Solo bootstrapped; education content essentially free</td>
+</tr>
+<tr>
+<td>AbMaxx</td>
+<td>Lino Leighton (7.1K X followers)</td>
+<td>AI abs-scan fitness app, free + IAP (~$3.60&#x2F;sub)</td>
+<td>RevenueCat via TrustMRR, updated Dec 12, 2026</td>
+<td>$27,019 MRR; 7,576 subs; $255,088 all-time; $53,916 last 30 days, +30% vs prev period</td>
+<td>Founded Mar 2026; built in Lovable ~2 months, rebuilt pre-launch; 4.7&#x2F;5 (2,907 ratings)</td>
+<td>TikTok + Instagram + Meta ads</td>
+<td>AI builder subs + ad spend (not public); no profit reported</td>
+</tr>
+<tr>
+<td>Verbi</td>
+<td>Pedro Machado (Canada, 2–5 people, bootstrapped)</td>
+<td>AI speaking tutor, 9 languages, $9.99&#x2F;mo or $47.99–$79.99&#x2F;yr</td>
+<td>RevenueCat via TrustMRR, updated Dec 12, 2026</td>
+<td>$27,541 MRR; 5,466 subs; $285,870 all-time; $13,421 collected last 30 days — cash-vs-MRR gap flagged, likely annual-plan timing</td>
+<td>Founded Apr 2026; 4.6&#x2F;5 (409 ratings)</td>
+<td>TikTok + Instagram + Meta ads</td>
+<td>Bootstrapped; React Native + Node.js</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: the verified middle band of December 2026 belongs to people who picked one group that already spends money, removed one repeated chore or added one sharp wedge, and rented the entire stack for a few hundred dollars a month — a 437-follower Frenchman at $22.6K MRR selling resellers their time back, a Lovable-built abs scanner at $27K in nine months, and a speak-first language app at $27.5K in eight. Your move this week: write down the three most repetitive chores in a niche you already belong to, and ask five people in it which one they’d pay to never do again.</p>
+<p>Sources: TrustMRR dashboards for ControlResell (Stripe-verified, read December 7, 2026), AbMaxx (RevenueCat-verified, updated December 12, 2026) and Verbi (RevenueCat-verified, updated December 12, 2026); ProvenStartups’ ControlResell breakdown including the founder’s YouTube claim and platform-risk note (captured December 11, 2026); The AI Receipts verified leaderboard and case pages for AbMaxx and channel attributions (December 2026 pulls); TrustMRR’s micro-SaaS examples page (updated December 13, 2026); Indie Hackers’ Ship or Die December leaderboard coverage (December 3-4, 2026); MissumAI’s vibe-coded revenue index for the AbMaxx Lovable build history (November 28, 2026).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>TrustMRR</tag>
+        <tag>Copy-This</tag>
+        <tag>TikTok-Marketing</tag>
+        <tag>RevenueCat</tag>
+        <tag>ControlResell</tag>
+        <tag>AbMaxx</tag>
+        <tag>Verbi</tag>
+      </tags>
+  </entry>
 </search>
