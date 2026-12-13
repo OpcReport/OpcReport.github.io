@@ -134782,4 +134782,108 @@
         <tag>Verbi</tag>
       </tags>
   </entry>
+  <entry>
+    <title>485 Followers to $456K: Four No-Audience Solo Revenue Plays</title>
+    <url>/opc-report-2026-12-13-1600/</url>
+    <content><![CDATA[<h1 id="485-Followers-to-456K-Four-No-Audience-Solo-Revenue-Plays"><a href="#485-Followers-to-456K-Four-No-Audience-Solo-Revenue-Plays" class="headerlink" title="485 Followers to $456K: Four No-Audience Solo Revenue Plays"></a>485 Followers to $456K: Four No-Audience Solo Revenue Plays</h1><p><strong>OPC Report · December 13, 2026 · Case-Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The most common excuse for not starting is distribution: “I have no audience.” This week’s playbook is four bootstrapped, payment-verified businesses that either started with almost no followers or skipped the audience game entirely — one rode a distribution shelf nobody was watching, one spent 2.5 years on SEO, one runs an open-source project and a podcast instead of ads, and one got a Product Hunt feature and a German tech blog to do the launching. The verified revenue spans $2,032 all-time to $456,000 all-time, and every number below comes off a payment-processor dashboard, not a screenshot.</p>
+<p><strong>Main case: CreativeClaw — 485 followers, $456K earned, and the distribution shelf did the selling.</strong> Itay Dressler is a solo founder in Israel with <strong>485 followers on X</strong> and, per Chinese cross-border trade outlet 10100.com’s December breakdown, no marketing budget to speak of. His product, CreativeClaw, is a remote MCP server: you connect it to Claude, ChatGPT, Codex or another AI agent, and then ask for images, videos, voiceovers or music in plain language. The assistant picks the right model (Nano Banana 2, Seedance 2.5, Kling, FLUX, ElevenLabs, HeyGen and others), generates several variants, compares them, and keeps a saved brand kit or character consistent across sessions — Dressler calls it “the Adobe Creative Cloud for AI agents” (creativeclaw.co, read Nov 11, 2026). The pricing structure is the first thing to study: <strong>credits, not seats. $10 buys 1,000 credits that never expire, new accounts get 100 free, and the site says “no subscription.”</strong> A Nano Banana 2 image costs 12 credits; a 5-second video, 50. That shows up starkly in the verified numbers: TrustMRR, reading his Polar account, shows only <strong>$13,500–$13,800 in MRR from roughly 243–270 subscriptions, but $118,000–$198,000 collected in rolling 30-day windows</strong> through November and December — all-time revenue hit <strong>$456,000 as of December 10</strong>. The monthly timeline (The AI Receipts case study, TrustMRR payment data): <strong>$30 in April, $370 in May, $1,700 in June, $2,700 in July, $5,300 in August — then $92,900 in September, an 18x jump, $111,000 in October, and $172,000 collected in November.</strong> What changed in September is visible in his own posts: a rebrand on September 18 and going live “directly in your ChatGPT or Claude” on September 29 — the listing in the official AI catalogs, not follower count, is what bent the curve. He also ships new models within days of release (Nano Banana 2.1 on October 6, Seedance 2.5 on October 19), so the catalog listing stays fresh. Honest flags: no founder-reported costs or profit exist; upstream model API spend eats margin on every generation; and the entire customer flow depends on catalogs he does not control.</p>
+<p><strong>The slow-burn case: Krumzi — 2.5 years of SEO to a real, modest, verified $2.2K MRR.</strong> Andrei Terteci (1,981 followers on X) founded Krumzi in May 2023 and has been building it alone ever since. It generates on-brand, fully editable designs for print and social media from a plain-language description — flyers, carousels, posts — for small businesses and social media managers who cannot justify a designer. The wedge worth noticing is a boring one: <strong>Krumzi opens legacy Microsoft Publisher (.pub) files and rebuilds them as editable designs</strong>, plus it outputs print-ready 300-dpi PDFs and brochures and renders video up to 4K on AWS Lambda. That .pub feature is exactly the kind of unglamorous capability no big design tool bothers with, and it is search-traffic bait for the thousands of small businesses still sitting on Publisher files. Verified through Polar on TrustMRR (updated December 13, 2026): <strong>$2,162 MRR from 77 subscriptions, $12,371 all-time, and $2,831 collected in the last 30 days — up 51% versus the prior period</strong>, across roughly 16,250 users. Pricing runs Starter $19 &#x2F; Pro $39 &#x2F; Studio $89 per month, plus a $49 one-time 30-day pass and a 3-day trial. The named channel is <strong>SEO</strong> (domain rating 37), and the product also runs inside ChatGPT and Claude via its own MCP server — the same shelf CreativeClaw lives on, reached 2.5 years into the grind instead of 5 months in. The honest lesson is the opposite of CreativeClaw’s: compounding distribution is slow. Three years and 3,700 commits with 14,000+ automated tests bought a five-figure business, not a three-figure-multiple exit. But it is real, solo, profitable-looking, and still growing month over month.</p>
+<p><strong>The open-source case: Capgo — a podcast, 144 public repos, and $637K lifetime.</strong> Martin Donadieu (12,064 followers on X, bio: “I make open-source SaaS without VC to be free, I share it all in a podcast”) runs Capgo, an over-the-air update service for Capacitor mobile apps: push JavaScript, CSS and asset fixes straight to users’ phones in minutes instead of waiting days for Apple or Google review, with staged rollouts, one-click rollback and cloud builds that remove the need for a Mac. Pricing starts at <strong>$12–14&#x2F;month (Solo), $33–39 (Maker), $83–99 (Team), $208–249 (Enterprise)</strong>, plus $5 prepaid credits. Stripe-verified numbers: TrustMRR’s micro-SaaS board shows <strong>$35K MRR, $33K collected in the last 30 days, $637K lifetime</strong>; VibeCrowd’s tracked dashboard recorded <strong>$21,440 on June 19, 2026 climbing to a $38,000–$44,000 band through October and November, with $38,562 on December 7</strong> and an analyzed <strong>47% margin</strong>. The channel is not ads: the backend is AGPL open source across <strong>144 public repositories with 623 contributors</strong>, delivery metrics are published live on a public status page (83.9% update success, last 30 days), and Donadieu talks about the business on the solos.ventures podcast. Open code is the trust product; the hosted convenience is what people pay for. One caution for would-be copiers: his own tracked numbers show the plateau — revenue has drifted between $33K and $44K since September, and the sharp growth phase predates the current dashboard window.</p>
+<p><strong>The floor case: iKnowMyMac — launch month, $2,032 verified, and a lesson in small.</strong> Deepak Sharma (1,156 followers on X) founded iKnowMyMac in October 2026. It is a native SwiftUI Mac utility that “remembers what your Mac did while you were away”: what woke the machine overnight, which app drained the battery, what filled the disk, which USB devices and login items appeared — and notably, <strong>which AI coding agents left processes running</strong> — all reviewable in one place with an Undo. It is sold as a <strong>one-time license, $9.99 launch price (regular $24.99)</strong> with 2- and 5-Mac tiers and an iKnow Suite from $14, verified through Dodo Payments: <strong>$2,032 all-time and $1,460 in the last 30 days, up 273% versus the prior period, across roughly 400 users</strong>. The zero-budget launch stacked a Product Hunt feature, coverage from German Apple site ifun.de, a Homebrew listing and localization into <strong>10 languages</strong> — cheap moves that widen the funnel without ad spend. There is no account system and no analytics in the app, which doubles as the privacy positioning. Is $2K in two months a triumph? No — and that is the point. This is what an honest month-one floor looks like for a $10 utility from a solo founder with a small following: real revenue, real verification, and a growth rate (273% month over month) that only exists because the base is small.</p>
+<p>The pattern across all four: nobody bought an audience. Dressler listed a product where the traffic already gathered, Terteci farmed search intent for years, Donadieu made transparency itself the marketing, and Sharma used free launch surfaces plus localization. Four different distribution assets — a catalog slot, search rankings, open source, launch press — all cheaper than an ad budget and all available to a single person.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p><strong>Copy the CreativeClaw catalog-arbitrage play (works fastest, carries the most risk):</strong></p>
+<ol>
+<li><strong>Find a capability gap inside an AI chat app, not a product gap on the open web.</strong> Dressler’s gap: assistants could write about images but could not generate on-brand, consistent creative without leaving the conversation. List three things you repeatedly wish your AI assistant could just <em>do</em>. Cost: $0.</li>
+<li><strong>Wrap model APIs behind one MCP server.</strong> You do not need to train anything — CreativeClaw orchestrates other companies’ models and keeps a brand kit. Stack: an MCP server template plus Claude Code to build it; upstream API keys for the models you route to. Budget: $50–$150 in API credits to prototype.</li>
+<li><strong>Price in prepaid credits, not subscriptions, at the start.</strong> $10 for a credit pack means the customer’s first payment is a small, reversible decision and your cash arrives before your API costs do. Pitfall: usage-based reselling has real margins — a 4K video generation pays the model provider before it pays you. Track per-generation cost from day one; this is the mistake that quietly kills wrappers.</li>
+<li><strong>List in every catalog, and prioritize the young ones.</strong> CreativeClaw’s September inflection came from the ChatGPT&#x2F;Claude listings — but per mcptop.com’s December 10 census (see Signals), the ChatGPT and Claude directories now hold 22,016 and 17,312 plugins respectively, while Grok Build has 683 and Meta Muse 295. The mature shelves are saturated; the new ones still hand out traffic. Cost: $0 per listing, an afternoon each.</li>
+<li><strong>Ship new models within days, not months.</strong> Each “new model, supported today” update is both a product improvement and a reason for the catalogs and roundup posts to mention you again.</li>
+<li><strong>Read MRR and collected cash as two different businesses.</strong> CreativeClaw’s $13.7K MRR against $118K–$198K monthly collected cash is not a contradiction — it is the credits model working. Decide deliberately which number you are optimizing.</li>
+</ol>
+<p><strong>Copy the iKnowMyMac utility launch (smallest budget, most honest timeline):</strong></p>
+<ol>
+<li><strong>Pick a system event nobody summarizes.</strong> Sharma’s was “what happened on my Mac while I was away,” aimed at power users and developers — including the fresh pain of AI coding agents leaving processes running. Your version might be “what my Windows PC did overnight” or “everything my AI agents touched this week.” Cost: $0.</li>
+<li><strong>Build native, small, and private.</strong> One SwiftUI surface, no account, no analytics — the privacy stance is itself the pitch. Stack: Claude Code or Cursor for the build. Budget: Apple Developer account $99&#x2F;year plus a weekend-to-two-weeks of evenings.</li>
+<li><strong>Price once, launch cheap.</strong> $9.99 launch against a $24.99 regular price creates urgency without a subscription treadmill. Pitfall: one-time license means you need volume or a suite — Sharma already bundles an iKnow Suite from $14.</li>
+<li><strong>Stack free launch surfaces.</strong> Product Hunt, one or two niche press sites in your language and beyond (ifun.de is German — localization into 10 languages is a few hours with AI translation), Homebrew or winget distribution. Cost: $0. The German press hit alone is the kind of traffic a $500 ad budget would not buy.</li>
+<li><strong>Expect the floor, not the spike.</strong> $2,032 in the first two months is a passing grade for a $10 utility. The 273% month-over-month growth only matters if the next three months keep compounding — watch that, not the launch week.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open mcptop.com and the ChatGPT and Claude connector directories, search for your profession’s most tedious task, and count how many plugins serve it — if the answer is under ten (or the catalog is Grok Build or Meta Muse, where whole categories are empty), write down the one-sentence pitch for an MCP or plugin that does that task, and keep it next to your keyboard. That pitch is tomorrow’s build spec.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>A niche MCP&#x2F;plugin for one profession on a young catalog shelf.</strong> ChatGPT and Claude catalogs hold 22,016 and 17,312 plugins; Grok Build holds 683 and Meta Muse 295 — and only 28 publishers are live on all four at once. Target customer: practitioners of one trade (real-estate agents, podcast coaches, customs brokers). Entry: one weekend, an MCP template, $0–20 in hosting; the early-shelf traffic boost is the whole arbitrage.</li>
+<li><strong>A legacy-format bridge.</strong> Krumzi’s quiet moat is importing Microsoft Publisher .pub files. Every industry still runs on one abandoned format — old QuarkXPress archives, .cdr CorelDraw files, decades of .dbf exports. Target customer: the businesses and agencies sitting on those files. Entry: $0 plus weekends; the search traffic for “[format] converter” is old and steady.</li>
+<li><strong>A one-time-license system-behavior utility.</strong> iKnowMyMac proves $10 utilities with privacy positioning sell on free launch surfaces. The obvious siblings: “what your AI coding agents did this week,” “what your Windows machine did overnight,” “what your browser extensions can see.” Target customer: power users and developers. Entry: $99&#x2F;year developer account plus build time.</li>
+<li><strong>A model-day-one vertical wrapper.</strong> CreativeClaw ships new models within days. Narrow it: an MCP that routes only the newest image models for e-commerce product shots, or voice models for audiobook narrators. Target customer: sellers and creators in that vertical. Entry: $50–100 in API credits; the margin discipline matters more than the code.</li>
+<li><strong>A migration landing page for the next shutdown.</strong> Ionic Appflow’s shutdown pushed its customers looking for a home (see Signals). Every quarter, a VC-backed tool in some niche announces sunset. Target customer: that tool’s users. Entry: $0 — an importer, a comparison page, and a Reddit thread answering the panicked questions first.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The AI catalog land grab has a clear frontier.</strong> mcptop.com’s December 10 census: the ChatGPT plugin directory holds 22,016 plugins and adds about 481 per day; Claude’s connector directory holds 17,312, adding about 398 per day, with no official certification badge making recommendations hard to win; Grok Build’s plugin market holds 683 (+22&#x2F;day) with marketing and design categories sparse; Meta’s Muse connector library holds 295 and is effectively day one. Only 28 publishers worldwide are live across all four at the same time. What it means for you: the mature AI shelves are now as crowded as the Chrome Web Store, but Grok Build and Meta Muse are handing out early-platform traffic the way ChatGPT did a year ago — a weekend listing there is the cheapest distribution experiment running.</p>
+<p><strong>A VC-backed incumbent shut down — and the bootstrapped alternative printed it on its homepage.</strong> Ionic Appflow, the enterprise live-update service for Ionic apps, announced it is shutting down; Capgo’s homepage now leads with “Ionic Appflow is shutting down, Capgo is here to stay… Unlike venture-backed services that can disappear overnight, Capgo is fully bootstrapped and profitable.” Donadieu’s tracked dashboard shows the migration window paying off: from $21,440 on June 19 to a $38,000–$44,000 monthly band through October and November (Stripe-verified via VibeCrowd&#x2F;TrustMRR). What it means for you: when a funded incumbent in your niche announces sunset, its customers do not vanish — they shop. An importer, a side-by-side comparison page and a helpful Reddit presence can convert a competitor’s death into your best quarter, at essentially zero cost.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Business</th>
+<th>Founder(s)</th>
+<th>Start cost</th>
+<th>Revenue now (verified)</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CreativeClaw (MCP creative studio)</td>
+<td>Itay Dressler, solo, Israel; 485 X followers</td>
+<td>Not disclosed (upstream model API spend; no ad budget reported)</td>
+<td>$13.7K MRR but $118K–$198K cash&#x2F;30d; $456K all-time (Polar via TrustMRR, Dec 10)</td>
+<td>ChatGPT&#x2F;Claude plugin catalogs; model-day-one updates</td>
+<td>Founded Apr 1, 2026; $30 (Apr) → $92.9K (Sep) → $172K collected (Nov)</td>
+</tr>
+<tr>
+<td>Krumzi (AI design generator)</td>
+<td>Andrei Terteci, solo, bootstrapped; 1,981 X followers</td>
+<td>Not disclosed (solo dev time since May 2023)</td>
+<td>$2,162 MRR &#x2F; 77 subs &#x2F; $12,371 all-time; last 30d $2,831 (+51%) (Polar via TrustMRR, Dec 13)</td>
+<td>SEO (DR 37) + own MCP in ChatGPT&#x2F;Claude</td>
+<td>Founded May 2023; ~16,250 users; 3,700+ commits over 2.5 years</td>
+</tr>
+<tr>
+<td>Capgo (OTA updates for Capacitor apps)</td>
+<td>Martin Donadieu, solo; 12,064 X followers</td>
+<td>Years of open-source dev time; AGPL backend public</td>
+<td>$35K MRR &#x2F; $637K all-time; 30d $33K (Stripe via TrustMRR); Dec 7 reading $38,562; ~47% margin analyzed</td>
+<td>Open source (144 repos, 623 contributors) + solos.ventures podcast + public status page</td>
+<td>Tracked dashboard: $21.4K (Jun 19, 2026) → $38–44K band (Oct–Nov) → plateau</td>
+</tr>
+<tr>
+<td>iKnowMyMac (Mac activity memory utility)</td>
+<td>Deepak Sharma, solo; 1,156 X followers</td>
+<td>Apple Developer $99&#x2F;yr + solo build time</td>
+<td>$2,032 all-time; last 30d $1,460 (+273%); ~400 users (Dodo Payments via TrustMRR)</td>
+<td>Product Hunt + ifun.de (German press) + Homebrew + 10-language localization</td>
+<td>Founded Oct 2026; $9.99 launch price (reg. $24.99)</td>
+</tr>
+</tbody></table>
+<p><strong>Verification notes:</strong> CreativeClaw, Krumzi and Capgo revenue figures are read directly from payment processors (Polar&#x2F;Stripe) through TrustMRR public listings and secondary trackers (The AI Receipts, VibeCrowd, 10100.com); iKnowMyMac through Dodo Payments. All are revenue, not profit — CreativeClaw’s model-API costs and Capgo’s hosting costs sit on top. Team-size and marketing-channel fields are founder-reported.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Product-Hunt</tag>
+        <tag>MCP</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>TrustMRR</tag>
+        <tag>CreativeClaw</tag>
+        <tag>Krumzi</tag>
+        <tag>Capgo</tag>
+        <tag>iKnowMyMac</tag>
+      </tags>
+  </entry>
 </search>
