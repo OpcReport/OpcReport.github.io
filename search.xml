@@ -134998,4 +134998,311 @@
         <tag>Services-First</tag>
       </tags>
   </entry>
+  <entry>
+    <title>$9.99 App to $8K in 30 Days: Sell Into Habits That Already Pay</title>
+    <url>/opc-report-2026-12-14-0008/</url>
+    <content><![CDATA[<h1 id="9-99-App-to-8K-in-30-Days-Sell-Into-Habits-That-Already-Pay"><a href="#9-99-App-to-8K-in-30-Days-Sell-Into-Habits-That-Already-Pay" class="headerlink" title="$9.99 App to $8K in 30 Days: Sell Into Habits That Already Pay"></a>$9.99 App to $8K in 30 Days: Sell Into Habits That Already Pay</h1><p><strong>OPC Report · December 14, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The hardest part of a one-person business is not building the product — it is finding people willing to pay for it. This week’s blueprint looks at four founders who skipped that problem entirely: instead of creating demand, each one sold into a habit where money was already changing hands. A Mac user who buys cozy desktop decorations. A self-publisher who already spends on journals and planners. A developer who already pays for AI coding agents. An agency that already sells Reddit marketing to clients. None of them invented a market. All four attached a product to an existing wallet.</p>
+<p><strong>Main case: CozyMac — a $9.99 one-time app that collected ~$8K in its first month, with zero SEO.</strong> Sukhmanpreet Singh is a solo founder in the United States who founded CozyMac in November 2026: a Mac app that turns your desktop into a cozy seasonal scene — snow and rain that follow your local live weather, accumulating on windows, interactive winter details. The pricing is as plain as the pitch: <strong>$9.99 one-time for one Mac, no subscription</strong>. The verified numbers come from TrustMRR reading his Stripe account directly: <strong>$8,304 all-time revenue, effectively all of it collected in the last 30 days</strong> (tracked observations show $6,491 on November 30, $6,870 on December 7, $8,083 on December 11 — a steady daily drip, not one spike). That is roughly 830 customers in about a month for a product with a <strong>domain rating of 3 out of 100</strong> — meaning Google sends him essentially nothing. The listed channels are <strong>Instagram and TikTok</strong>, where short videos of animated snow on a real desktop are the ad, the demo and the product in one clip. He launched in the exact month his product is about: December is peak cozy season. Honest flags: this is one-time revenue, not recurring — each month needs new customers or new products; no costs or profit are published; and a seasonal app will decay. But as a first-month proof of distribution, it is one of the cleanest verified numbers of December: a solo founder, a $9.99 app, and social video doing all the selling.</p>
+<p><strong>The slow-burn case: Low Content AI — annual-only pricing to a side-hustle crowd, $673K collected over two years.</strong> Brian Donatiello founded Low Content AI in the UK in August 2024. The product generates the text and images for “low content” books — journals, planners, coloring books — ready to upload to Amazon KDP, the self-publishing platform where a huge side-hustle crowd already tries to make money. He did not sell to people who want to read; he sold picks-and-shovels to people already digging. The pricing structure is the lesson: <strong>annual plans only, at €390, €490 or €990 a year</strong> — no monthly option, so cash arrives in lumps and churn is decided once a year. The verified numbers (TrustMRR via Stripe, December 13, 2026): <strong>$14,900 MRR from 350 active subscriptions — about $43 per customer — $673,000 all-time, $13,300 collected in the last 30 days.</strong> Around 1,000 users total. Two honest flags worth studying: the MRR has been flat between $14.2K and $15.2K for three straight months — stable, not growing — and his domain rating is just 4, so the traffic source is not SEO and the listing does not specify it; do not assume organic search. The AI Receipts verdict on replicability is “partly,” with one dependency named plainly: <strong>KDP’s policy on AI content is the business’s load-bearing wall.</strong></p>
+<p><strong>The wedge case: Remodex — a 22-year-old student shipped an iPhone remote for Codex in one night, ~$10K in the first month.</strong> Emanuele Di Pietro is a computer-science student in Naples, Italy, running Remodex as a side project. He lived inside local AI coding agents and hated one thing: when Codex was running on his Mac and he left the desk, he could not steer the session, answer prompts or push commits. His first attempt (Phodex) was a heavy cloud setup with VPS and Docker — then rumors spread that OpenAI might ship an official mobile&#x2F;remote direction, and instead of competing head-on he narrowed the wedge: <strong>a local-first iPhone remote for Codex, shipped before the official app could arrive.</strong> Around midnight on March 8, 2026 he posted the challenge publicly, used Codex itself to help build, and had the first working version by about 4 AM. Trust is the product’s hook and its marketing at once: the bridge is <strong>open source</strong>, everything stays on the user’s Mac, and the phone connects through an end-to-end encrypted session — which is exactly why MacStories reviewed it as the best Codex remote client for iOS until an official OpenAI app exists. Distribution was proof, not ads: public building on X, a Product Hunt launch, the open-source repo, and that review. Revenue: <strong>roughly $10,000 within about 30 days</strong> of launch (MRR Story, founder-reported — not payment-verified, and a first-month sales figure is not proof of durable recurring revenue). First customer: day one.</p>
+<p><strong>The two-product case: Neel Seth — human-in-the-loop Reddit marketing, $5.3K MRR, zero ads.</strong> Neel Seth spent 2020-2024 as product lead at Dukaan, the Indian e-commerce company, helping grow enterprise clients from zero to 10,000+. In 2024 he left and went solo in Bengaluru. His first product, ReplyDaddy, started as a script for his own problem — finding leads on Reddit — and became an AI Reddit marketing co-pilot: it scans 50,000+ posts, scores them for intent (relevance, urgency, competition, authority), reads each subreddit’s rules, drafts a reply in the subreddit’s voice — and then <strong>the human must click post</strong>. No Reddit account connection, no auto-posting. That design decision is why agencies trust it: about <strong>60% of his customers are agencies</strong> selling Reddit marketing to clients, paying around <strong>$49&#x2F;month</strong>. Early validation was scrappy: he ran a raw script on Reddit for a week and got 127 signups; the first 70 days brought $6,000; nine months crossed $20,000 total. A second product, NoobBookLM, went enterprise-custom and adds <strong>about $3,800 MRR through warm introductions</strong> — combined, the portfolio is <strong>$5,300+ MRR, one person, zero ad spend</strong>. One honesty flag: these are founder-reported figures from an MRR Story interview, not payment-verified numbers.</p>
+<p>The pattern across all four: nobody built for “everyone.” Each founder picked a group <strong>that already spends money</strong> — on desk decorations, on self-publishing tools, on AI coding subscriptions, on client marketing — and sold one narrow thing into it. Three of the four have domain ratings of 3 or 4; the traffic came from social video, communities, reviews and warm intros, not from Google.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Codex &#x2F; Claude Code &#x2F; Cursor</td>
+<td>Di Pietro built Remodex’s first version with Codex itself overnight; one agent subscription replaces an MVP dev team</td>
+<td>$20–$200&#x2F;mo</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>SwiftUI + Xcode (AI-assisted)</td>
+<td>CozyMac is a native Mac app — AI-assisted native development is now a solo-doable path, and native apps sell as $9.99 one-time buys</td>
+<td>Free tools; $99&#x2F;yr Apple Developer</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Instagram + TikTok demo clips</td>
+<td>CozyMac’s only named channels; a 15-second video of animated snow IS the product demo, the ad and the store listing</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Build in public on X + Product Hunt</td>
+<td>Remodex’s funnel: public midnight challenge → repo stars → launch → MacStories review; proof beats promotion</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Warm introductions for enterprise deals</td>
+<td>NoobBookLM’s $3.8K MRR came from warm intros, not cold outreach — enterprise deals travel through people</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>Local-first architecture</td>
+<td>CozyMac and Remodex run on the user’s machine — no server bill, no uptime duty, and “your data never leaves your Mac” becomes the trust pitch</td>
+<td>$0&#x2F;mo hosting</td>
+</tr>
+<tr>
+<td>Payments &amp; subscriptions</td>
+<td>Stripe</td>
+<td>Both verified cases (CozyMac, Low Content AI) run on Stripe; the same account feeds TrustMRR public verification</td>
+<td>2.9% + fixed fee</td>
+</tr>
+<tr>
+<td>Payments &amp; subscriptions</td>
+<td>Apple App Store</td>
+<td>Remodex’s freemium subscriptions ride App Store billing; the store takes a cut but handles discovery and trust</td>
+<td>15–30% commission</td>
+</tr>
+<tr>
+<td>Pricing lever</td>
+<td>Annual-only plans for B2B-ish tools</td>
+<td>Low Content AI sells €390–€990&#x2F;year with no monthly option — cash up front, churn decided once a year</td>
+<td>$0 to implement</td>
+</tr>
+<tr>
+<td>Pricing lever</td>
+<td>One-time $9.99 for impulse-buy utilities</td>
+<td>CozyMac proves the one-time price still converts when the demo video does the selling</td>
+<td>$0 to implement</td>
+</tr>
+</tbody></table>
+<p>The pattern: total cash outlay before first revenue was roughly one AI subscription plus an Apple developer account — under $300 for all four. What none of them bought was an audience; CozyMac and Remodex started from zero followers with demo-first content, and Seth’s agency customers came from being visibly useful in public.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before you start:</strong></p>
+<ol>
+<li>Which crowd do I already belong to or understand — and does it already spend money on this problem? (KDP self-publishers, cozy-desktop fans, AI-agent users, agencies all pay today.)</li>
+<li>Can I name the exact moment money changes hands — a $9.99 impulse buy, a €390 annual tool budget, a $49 agency line item?</li>
+<li>Can AI collapse the build cost? (An overnight first version with Codex; a native Mac app solo; generated journal interiors.)</li>
+<li>What do existing solutions get wrong — cloud-first where users want local-first, auto-post where trust demands human approval, monthly plans where buyers prefer annual?</li>
+<li>Can I ship an MVP in 3 months? Di Pietro shipped a working version in four hours; the others took weeks, not months.</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — Pick the paying crowd, not the product.</strong> Choose one group that demonstrably spends (browse what they buy: KDP tooling reviews, Mac App Store top charts, agency service menus). Interview 10 of them about the most annoying step in their routine. Cost: $0. Pitfall: picking a crowd that complains but never pays — free-tool audiences are not markets.</li>
+<li><strong>Week 2 — Build the narrowest version that does one job.</strong> One input, one output: photo-to-cozy-desktop, prompt-to-journal-interior, iPhone-to-agent steering. Stack: one AI coding subscription, free tiers, local-first where possible so there is no server bill. Budget: under $300. Pitfall: building the broad cloud version (Di Pietro’s Phodex detour) instead of the narrow wedge people can trust.</li>
+<li><strong>Week 3 — Charge from day one and demo where the crowd scrolls.</strong> CozyMac never had a free tier — $9.99, buy it, done. Publish short demo videos on Instagram&#x2F;TikTok for consumer apps, or build in public on X and launch on Product Hunt for dev tools, and get the product into the hands of one credible reviewer (one MacStories write-up outperformed any ad Remodex never ran). Pitfall: waiting for SEO — three of these four founders have domain ratings of 3 or 4 and it did not matter.</li>
+<li><strong>Week 4 — Collect the cash and pick your pricing shape.</strong> Consumer impulse utility: one-time. Professional tool with ongoing value: annual-only, €390-and-up. Agency-facing tool: $49&#x2F;mo with the human-in-the-loop trust design that makes agencies comfortable. Track collected cash, not signups. Pitfall: celebrating registrations — Seth measured 127 signups, but the real signal was the first $6,000 in 70 days.</li>
+</ol>
+<p><strong>Your first step this week:</strong> write down three communities you already belong to where members spend money on tools or services — the subreddits, Discord servers or niches you actually read. For each, name the one repetitive chore everyone grumbles about and the last thing they paid for. The community where both answers point at the same chore is your product.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Cozy&#x2F;seasonal one-time desktop apps.</strong> CozyMac collected ~$8K in a month from a $9.99 utility with 830-odd customers found entirely on Instagram and TikTok. The same shelf exists for Windows customization, iPad widgets, screensaver packs, seasonal wallpaper engines. Target: the cozy-aesthetic audience on short video. Startup cost: AI-assisted native development plus $99&#x2F;yr Apple Developer. Caveat: one-time revenue resets to zero every month — plan a small family of apps, not one.</li>
+<li><strong>Annual-only picks-and-shovels for self-publishing niches beyond journals.</strong> Low Content AI’s €390–€990 annual plans work because KDP sellers already budget for tools. Adjacent shelves: printables for Etsy sellers, puzzle-book generators, niche planner formats, KDP-compliance checkers that flag AI-disclosure requirements. Startup cost: one AI subscription plus API credits. Caveat: your customer’s platform policy is your business model — KDP’s AI rules are the named dependency here.</li>
+<li><strong>Companion remotes for AI coding agents before the official versions arrive.</strong> Remodex hit ~$10K in month one by shipping a local-first, open-source iPhone remote for Codex. The same wedge exists around other agents and workflows: Claude Code session monitors, Cursor team dashboards, voice steering for terminal agents. Target: developers already paying $20–$200&#x2F;mo for AI coding. Startup cost: one agent subscription. Caveat: platform risk is the whole story — the wedge exists only until the official app does, so price and plan for a short runway.</li>
+<li><strong>Human-in-the-loop co-pilots for one marketing channel, sold to agencies.</strong> ReplyDaddy’s 60%-agency customer base came from one design choice: the AI drafts, the human clicks. The same trust-first shape works for LinkedIn comments, Product Hunt launches, Hacker News monitoring, newsletter curation. Target: small agencies at $49&#x2F;mo per seat. Startup cost: API costs plus a week of reading the platform’s rules — Seth read subreddit rules programmatically before drafting a single reply.</li>
+<li><strong>Retrofit annual-first pricing onto an existing subscription product.</strong> The cheapest experiment in this report: if you already run a monthly SaaS, add €390–€990 annual tiers and de-emphasize monthly, the Low Content AI way — cash arrives early, churn decisions compress to once a year. Target: your own pricing page. Startup cost: an afternoon.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>Amazon is cracking down on batch low-quality AI books — and hitting the payment rail, not just the listings.</strong> December coverage reports Amazon KDP stepping up enforcement against bulk low-quality AI-generated titles, with some violating sellers facing not just removals and account limits but <strong>restricted or paused royalty payout channels</strong>. The rule itself is stable: KDP distinguishes AI-generated content (text, images or translations made by an AI tool, “even if you applied substantial edits afterwards” — must be disclosed at publish or republish) from AI-assisted content (you created it, AI edited or error-checked — no disclosure required). What it means for you: the junk-book arbitrage window is closing, but that is good news for the Low Content AI shape — tooling that helps <em>serious</em> self-publishers produce compliant, disclosed, quality output becomes more valuable precisely as the volume sellers get squeezed; if you build for the KDP crowd, build for the disclosure rules, and never build a business whose customer’s platform can freeze your customer’s payouts without you having a second channel.</p>
+<p><strong>A December DEV Community post mapped a $0 production-capable stack for solo founders — with one warning most “free stack” lists skip.</strong> An indie developer assembled a $0 AI coding and hosting stack (one CLI quota plus one BYOK open-source agent) and pointed out the hidden trap: most free-stack guides mix personal hobby plans with commercial SaaS hosting, and deploying a paid product on a free tier that bans commercial apps — or a host that sleeps your backend after 15 idle minutes — can force a migration the same week your first users sign up. What it means for you: the build side of a one-person business is now effectively free, but read the terms before launch — the $0 stack is for development, and your first paying customer should land on infrastructure whose ToS explicitly allows commercial use.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CozyMac</td>
+<td>Sukhmanpreet Singh (US, solo, bootstrapped)</td>
+<td>Cozy seasonal Mac weather app, $9.99 one-time</td>
+<td>Stripe via TrustMRR, read Dec 13, 2026</td>
+<td>$8,304 all-time, ~all in last 30 days; $6,491 (Nov 30) → $8,083 (Dec 11)</td>
+<td>Founded Nov 2026; ~1 month to ~$8K; DR 3&#x2F;100</td>
+<td>Instagram + TikTok demo videos</td>
+<td>Not published; AI-assisted native dev + $99&#x2F;yr Apple Developer</td>
+</tr>
+<tr>
+<td>Low Content AI</td>
+<td>Brian Donatiello (UK, solo)</td>
+<td>AI text&#x2F;image generation for journals, planners, coloring books for Amazon KDP; €390–€990&#x2F;year, annual only</td>
+<td>Stripe via TrustMRR, Dec 13, 2026</td>
+<td>$14,900 MRR; 350 subs (~$43&#x2F;sub); $673,000 all-time; $13,300 last 30 days; flat $14–15K for 3 months</td>
+<td>Founded Aug 2024; ~1,000 users; DR 4&#x2F;100</td>
+<td>Not specified in listing — not SEO (DR 4); flagged honestly</td>
+<td>Not published; KDP AI policy named as dependency</td>
+</tr>
+<tr>
+<td>Remodex</td>
+<td>Emanuele Di Pietro (22, Naples, Italy; CS student, side project)</td>
+<td>Local-first iOS remote for Codex &amp; Mac coding agents; open-source bridge; freemium App Store subs</td>
+<td>Founder-reported (MRR Story), not payment-verified</td>
+<td>~$10,000 in ~30 days; first customer day 1</td>
+<td>Public challenge Mar 8, 2026 midnight → working version 4 AM; MacStories “best Codex remote” review</td>
+<td>Build-in-public X + Product Hunt + open-source repo + MacStories</td>
+<td>One AI agent subscription; local-first &#x3D; no hosting bill</td>
+</tr>
+<tr>
+<td>ReplyDaddy + NoobBookLM</td>
+<td>Neel Seth (Bengaluru, India; ex-Dukaan product lead, solo)</td>
+<td>Human-in-the-loop AI Reddit marketing co-pilot ($49&#x2F;mo, 60% agencies) + enterprise-custom AI tool</td>
+<td>Founder-reported (MRR Story interview), not payment-verified</td>
+<td>$5,300+ combined MRR; ReplyDaddy $6K first 70 days, $20K+ in 9 months; NoobBookLM ~$3,800 MRR</td>
+<td>Left Dukaan 2024; raw-script validation → 127 signups in a week</td>
+<td>Organic usefulness in public + warm intros for enterprise</td>
+<td>Zero ad spend</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: December’s verified solo revenue is coming from founders who stopped trying to find customers and instead stood where customers were already spending — a $9.99 snow app on cozy TikTok, an annual tool for self-publishers who already buy tooling, an iPhone remote for developers already paying for agents, a $49 agency tool for agencies already selling Reddit marketing. Your move this week: name the three spending habits you already belong to, and build the narrowest possible product for one of them.</p>
+<p>Sources: TrustMRR listing for CozyMac (Stripe-verified, read December 13, 2026) with VibeCrowd dated observations (November 30-December 11, 2026); TrustMRR and The AI Receipts case page for Low Content AI (Stripe-verified, December 13, 2026); MRR Story’s Remodex case study plus Startup Founder Stories profile, Remodex product site, App Store listing, GitHub repo and MacStories review (December 2026); MRR Story interview with Neel Seth and cross-checks on Starter Story and NeelSeth.com (2026); Amazon KDP Content Guidelines (checked December 8-9, 2026) and December 2026 coverage of KDP AI-content enforcement and royalty-channel restrictions (Cifnews); DEV Community’s December 12, 2026 analysis of $0 production stacks and commercial-use tier restrictions.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>TrustMRR</tag>
+        <tag>Copy-This</tag>
+        <tag>One-Time-Purchase</tag>
+        <tag>CozyMac</tag>
+        <tag>Low-Content-AI</tag>
+        <tag>Remodex</tag>
+        <tag>ReplyDaddy</tag>
+        <tag>Annual-Pricing</tag>
+        <tag>KDP</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>From $32 to $64K a Month: Slow-Burn Solo Founder Plays</title>
+    <url>/opc-report-2026-12-14-1205/</url>
+    <content><![CDATA[<h1 id="From-32-to-64K-a-Month-Slow-Burn-Solo-Founder-Plays"><a href="#From-32-to-64K-a-Month-Slow-Burn-Solo-Founder-Plays" class="headerlink" title="From $32 to $64K a Month: Slow-Burn Solo Founder Plays"></a>From $32 to $64K a Month: Slow-Burn Solo Founder Plays</h1><p><strong>OPC Report · December 14, 2026 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Most one-person business stories you see online are launch-day screenshots: the Product Hunt badge, the first-sale tweet, the champagne. What almost nobody shows is month three, when the dashboard reads $43 and you are still posting into a void. This week’s case collection is about that stretch. Four solo founders whose revenue curves looked dead for months before they moved — and one seasonal counter-example that moved in three weeks, so you can see both shapes of the curve side by side.</p>
+<h3 id="Zenframe-—-the-side-experiment-that-ate-the-product-32-in-April-64-497-in-November"><a href="#Zenframe-—-the-side-experiment-that-ate-the-product-32-in-April-64-497-in-November" class="headerlink" title="Zenframe — the side experiment that ate the product: $32 in April, $64,497 in November"></a>Zenframe — the side experiment that ate the product: $32 in April, $64,497 in November</h3><p>Anders Storebø runs Zenframe from Bergen, Norway. In April 2026 he introduced it on Indie Hackers as “a calm digital planning system for families” — a web app for calendars, chores and dinner menus. In the same post he mentioned, almost in passing, that he was “experimenting with a wall display version, so the family plan can live in the home.” That month Zenframe collected <strong>$31.55</strong> through Stripe.</p>
+<p>The month-by-month Stripe numbers (verified through his Indie Hackers revenue page, as of December 8): March $340, April $32, May $43, June $191, July $893, August $8,805, September $13,624, October $22,077, November <strong>$64,497</strong>. From March through November that is roughly <strong>$110K collected, with 58% of it landing in November alone</strong>. As of December 8 he was at <strong>$72.4K over the trailing 30 days</strong> — still above November’s total.</p>
+<p>The product itself changed shape along the way. The wall display is a 15.6-inch screen showing the family’s calendars, chores and dinner menu, priced at <strong>3,490 Norwegian kroner (about $354)</strong>, with a smaller 10.1-inch Display Mini at roughly $253. Every screen ships with a free first year of the Family subscription, so most of that November revenue is almost certainly people buying hardware, not subscriptions. At $354 a unit, November’s number works out to roughly 180 big screens — or about $2,150 a day, every day, for a month.</p>
+<p>How did people find it? Not ads. In a November reply he was asked directly how he found customers: “I actually spent most of my time building organic traction. I built a system for SEO, and for months it had little or no effect.” Then, in his words, the “flywheel started rolling” — more and more pages citing, testing and describing his product pages. He also did the unglamorous hardware work: a prototype within a week of that April post, early users testing the app against it, and finding suppliers when he “hadn’t managed to find a good EU product” for the display itself.</p>
+<p>Honest flags: revenue collected is not recurring revenue; hardware demand before Christmas is probably not hardware demand in March; his total invested capital (screens, manufacturing, shipping) is not public and almost certainly exceeds a software-only budget; and 58% of lifetime revenue in one month is a spike by definition. But the shape of the curve — eight months of near-zero, then a product-market-fit month — is the single most common shape in real bootstrapped businesses, and it is the one beginners abandon right before it bends.</p>
+<h3 id="Tarsi-—-a-Filipino-developer’s-offline-budget-app-20K-in-its-first-month-zero-paid-ads"><a href="#Tarsi-—-a-Filipino-developer’s-offline-budget-app-20K-in-its-first-month-zero-paid-ads" class="headerlink" title="Tarsi — a Filipino developer’s offline budget app: ~$20K in its first month, zero paid ads"></a>Tarsi — a Filipino developer’s offline budget app: ~$20K in its first month, zero paid ads</h3><p>Bryl Kezter Lim is a developer in the Philippines. In March 2026 he released Tarsi, a budget tracker for Apple devices with a deliberately old-fashioned design: you type “coffee 180 gcash” and it logs the entry. It works <strong>offline</strong>, needs <strong>no account</strong>, syncs through iCloud, and is a <strong>one-time purchase</strong> — no subscription, no bank connection, nothing reading your messages.</p>
+<p>The revenue claim, per the Shipped &amp; Paid directory (December 9 update): <strong>about $20,000 in its first month, backed by a revenue dashboard screenshot</strong> — founder-reported, not payment-provider-verified, so treat it as a strong claim with evidence, not an audited number. The App Store trail is real, though: the app passed 100 ratings on October 13, entered the Philippines Finance top-100 on November 16, and was <strong>featured by Apple on December 8 and 9</strong>. Estimated installs exceed 10,000 worldwide.</p>
+<p>Distribution was the opposite of paid: no ads at all, just store presence and communities. And Lim compounded the play by launching a second app, Zero — another one-time-purchase expense app, at ₱199 (about $3.40), which hit <strong>#1 overall in its category on day one</strong> — by first selling it to the audience he had already built: his own Tarsi user community and a developer group of tens of thousands.</p>
+<p>The honest flag that matters most: a teardown by stringers.io grades the copyable slot — one-time-purchase expense apps for the Philippines — a <strong>C</strong>, because the top of that paid chart is now crowded. Copy the method, not the exact product: find a country or category where the paid charts are still thin, build an offline one-time-purchase utility, and launch it to a community you control.</p>
+<h3 id="Harpagia-—-he-shipped-an-“unfinished”-game-waited-six-months-to-promote-it-then-DAU-went-80-→-600"><a href="#Harpagia-—-he-shipped-an-“unfinished”-game-waited-six-months-to-promote-it-then-DAU-went-80-→-600" class="headerlink" title="Harpagia — he shipped an “unfinished” game, waited six months to promote it, then DAU went 80 → 600"></a>Harpagia — he shipped an “unfinished” game, waited six months to promote it, then DAU went 80 → 600</h3><p>Ken Law is a software engineer who worked at Amazon and Meta before going independent — flag that up front, because his code shipped faster than a true beginner’s would. His product is Harpagia, an offline text-based idle RPG for iOS and Android: battles, leveling, equipment, trading, rendered almost entirely in text and numbers, built with Cursor and ChatGPT, free to play with ads and optional in-app purchases.</p>
+<p>The curve, from his May 2026 Starter Story interview and follow-up coverage: he spent around six months building and still felt it was incomplete — and shipped anyway. The first sale, <strong>$10, arrived within about three days at roughly 30 downloads</strong>. Early organic growth was so slow he did not post about the game anywhere until <strong>six months after launch</strong>, when he finally shared it in Reddit’s incremental-games community. The first Reddit post took daily active users <strong>from about 80 to about 600</strong>. At interview time the game was doing <strong>about $10K a month</strong>; over the past year it has collected <strong>about $155,000 total</strong> (founder-reported, not payment-verified).</p>
+<p>Two details in how he handled users are worth copying more than the game itself. First, when early players criticized the game’s aggressive monetization, he did not argue — he removed the energy limits, pulled the banner ads, and made core features free, trading short-term revenue for the goodwill that made the Reddit post land. Second, he did not try to find “gamers”; he found the one subreddit where idle-game obsessives live and went deep there.</p>
+<p>Honest flags: founder-reported numbers; an experienced engineer’s velocity; and idle RPGs are a taste-driven niche that rewards obsession over budget.</p>
+<h3 id="The-counter-example-Joshua’s-AI-Christmas-movies-—-94K-in-20-days-and-why-the-shape-of-that-curve-will-not-repeat"><a href="#The-counter-example-Joshua’s-AI-Christmas-movies-—-94K-in-20-days-and-why-the-shape-of-that-curve-will-not-repeat" class="headerlink" title="The counter-example: Joshua’s AI Christmas movies — $94K in 20 days, and why the shape of that curve will not repeat"></a>The counter-example: Joshua’s AI Christmas movies — $94K in 20 days, and why the shape of that curve will not repeat</h3><p>For contrast, the fastest curve of the season. Marc Lou’s $100K Hackathon leaderboard has been topped for weeks by a first name only: Joshua, 86 followers, Germany. This week another entrant, Jack Malinowski, published a seven-minute tracing video: he matched Joshua’s TrustMRR listing (started November 19) to <strong>Unser Weihnachtsfilm</strong>, a German site that turns your story and photos into a personalized film for Christmas Eve — about <strong>$43 for 90 seconds, $65 for three minutes</strong>, with paid extras pushing the average order to <strong>roughly $70</strong>. By December 8 the listing showed <strong>about $94,000 from 1,335 charges</strong>; the leaderboard read <strong>$114,177</strong> by December 9. Behind the site: roughly <strong>610 Meta ads</strong>, most of the live batch launched December 5, after which revenue “went vertical.” An English version launched December 6; orders close December 22.</p>
+<p>Read this one carefully before you feel inspired. First, Joshua has not confirmed the match — it is Malinowski’s reconstruction, and the ad spend behind those 610 Meta ads is not public. Second, the contest ranks entries by revenue but awards prizes by profit, and its rules subtract ad spend while not subtracting AI costs — so the leaderboard number is not the founder’s take-home. Third, and most instructive: Malinowski built almost the same product at almost the same time — a $9-per-video Christmas generator — spent <strong>$1,215</strong> (about $695 on AI tokens, $340 on Meta ads) and <strong>made back about $16</strong>. Same idea, same week, same channel. The difference is price and framing: a $9 video is a toy; a $43–65 film for Christmas Eve is a <strong>gift</strong>, and gifts tolerate premium prices. That is the transferable lesson, not “run Meta ads.”</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The two most copyable plays here are Tarsi (a thin-chart utility sold to a community) and Zenframe’s SEO flywheel (the slow channel that pays the rent). Steps, costs and traps below.</p>
+<p><strong>Play 1: the offline one-time-purchase utility (Tarsi method)</strong></p>
+<ol>
+<li><strong>Pick the slot before the product (cost: $0, one evening).</strong> Browse the App Store paid charts for 3–4 smaller countries and 2–3 utility categories. You are looking for a chart where the top 20 is old, ugly or absent. stringers.io graded the Philippines expense slot C precisely because it filled up — your edge is finding the slot that has not.</li>
+<li><strong>Ship a one-week offline MVP (cost: $0–25, Apple developer account).</strong> Use Cursor or Claude Code. Non-negotiables per the Tarsi pattern: works offline, no account, no subscription, one-time price, and a single core action that takes under five seconds. Cut everything else.</li>
+<li><strong>Seed it where you already have a voice (cost: $0).</strong> Lim sold his second app into his own user community. If you have no community yet, borrow one the way Ken Law did: one niche subreddit, read it for a week, then post something genuinely useful. Reddit gave Harpagia an 80 → 600 DAU jump from a single post.</li>
+<li><strong>Price like a gift, not a tool (cost: $0).</strong> The Joshua–TapClip contrast is the pricing lesson of the week: $9 got $16 back; $43–65 got $94K. When the buyer is buying it for someone else — a gift, a family, a milestone — price 3–5x higher than your instinct.</li>
+<li><strong>Compound with a second product (cost: $0, week 4+).</strong> Once app one has users, app two launches to a warm list. Lim’s Zero hit #1 on day one this way.</li>
+</ol>
+<p><strong>Play 2: the SEO system that looks broken for five months (Zenframe method)</strong></p>
+<ol>
+<li><strong>Build a system, not a blog (cost: $0–20&#x2F;mo hosting).</strong> Storebø “built a system for SEO” — programmatic or template-driven pages around one concrete problem space (family planning on a shared screen). Generic blogging does not compound; page systems do.</li>
+<li><strong>Expect $43-months and do not stop (cost: your patience).</strong> The receipts: $32, $43, $191, $893. Four months of noise before the first real signal. Most people quit inside month two — which is the moat.</li>
+<li><strong>Let a hardware or physical wedge upgrade your economics (cost: varies).</strong> Zenframe’s web app made $32 a month; a $354 screen made $64K. Ask what physical object your software audience would pay 30x for. Validate with a prototype week, like Storebø did, before ordering inventory.</li>
+<li><strong>Watch for the flywheel, then feed it (cost: $0).</strong> When third-party pages start citing and describing your pages, that is the moment to double content output, not relax.</li>
+</ol>
+<p><strong>Your first step this week:</strong> block two hours, open the paid charts of three App Store country storefronts, and write down ten thin-chart utility slots. That list costs nothing and is the exact input Play 1 needs.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Wall-display software for other rooms and rituals</strong> — Zenframe proved families pay $354 for a screen that ends scheduling arguments. Same pattern for small offices (task boards), classrooms (schedules), or elder-care households (medication reminders). Entry: an Android tablet + a $0–10&#x2F;month web app you already control. Start-up cost: under $150.</li>
+<li><strong>Offline one-time-purchase apps for thin-chart countries</strong> — the Tarsi slot is graded C, but the method scales to any underserved language or category: offline prayer&#x2F;worship logs, driver expense logs, market-stall bookkeeping. Entry: Cursor&#x2F;Claude Code + $25 Apple fee. Start-up cost: under $50.</li>
+<li><strong>Premium seasonal gift products (the Joshua lesson)</strong> — the Christmas window closes December 22, but the gift calendar repeats: Valentine’s Day, Mother’s Day, graduations. A personalized AI product priced at $40–70 as a <em>gift</em> (not a $9 toy) has proven unit economics. Entry: an AI video&#x2F;image pipeline + landing page; budget for tests only after one organic sale. Start-up cost: $100–300 in AI tokens.</li>
+<li><strong>Idle&#x2F;text games with community-first design</strong> — Harpagia shows a text-only game can clear $155K&#x2F;year on goodwill: remove energy walls, kill banner ads, go deep in one subreddit. Entry: Cursor + ChatGPT, weeks not months. Start-up cost: under $100.</li>
+<li><strong>Revenue-dashboards as trust assets</strong> — three of this week’s four cases got press coverage <em>because</em> their numbers were public (Stripe-verified pages, contest leaderboards). Publishing your own verified dashboard is free distribution for whatever you build next. Entry: Stripe&#x2F;RevenueCat + a public page. Start-up cost: $0.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Marc Lou’s $100K Hackathon ends December 16 — and its rules teach more than its leaderboard.</strong> Entries are ranked by revenue but prizes are awarded by profit; ad spend counts against you while AI&#x2F;API costs do not, as long as each sale covers its delivery cost. Contest co-runner Lou’s own verdict on the season: “now indie hacking is indie marketing.” What it means for you: public leaderboards are free distribution for whoever joins them — and when you read anyone’s revenue number this season, check whether ad spend was subtracted before you call it a win.</li>
+<li><strong>TrustMRR’s micro-SaaS census (updated December 13) puts the median exactly at this site’s bar.</strong> Of 492 small software businesses verified between $1K and $50K MRR, the <strong>median MRR is $2,800</strong>, and <strong>60% of those sharing team size are run by one person</strong>. What it means for you: $2,800 MRR is not an aspirational round number — it is the literal midpoint of the verified micro-SaaS population, which makes it a sane first target rather than a fantasy.</li>
+</ol>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; Base</th>
+<th>Product</th>
+<th>Revenue (proof)</th>
+<th>Invested &#x2F; Costs</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Zenframe</td>
+<td>Anders Storebø, Norway</td>
+<td>Family wall display + app</td>
+<td>$64,497 in Nov; ~$110K Mar–Nov; $72.4K last 30d (Stripe-verified)</td>
+<td>Hardware cost not public; software budget small</td>
+<td>SEO system + citations flywheel</td>
+<td>Apr 2026 $32 → Nov 2026 $64.5K</td>
+</tr>
+<tr>
+<td>Tarsi</td>
+<td>Bryl Kezter Lim, Philippines</td>
+<td>Offline budget tracker, one-time purchase</td>
+<td>~$20K first month (dashboard screenshot, founder-claimed); 10K+ installs</td>
+<td>~$0 ads; dev account $25</td>
+<td>Store charts + own community; Apple featured Dec 8–9</td>
+<td>Released Mar 12, 2026</td>
+</tr>
+<tr>
+<td>Harpagia</td>
+<td>Ken Law (ex-Amazon&#x2F;Meta)</td>
+<td>Offline text idle RPG, free + IAP</td>
+<td>~$155K past year, ~$10K&#x2F;mo at peak coverage (founder-reported)</td>
+<td>Cursor + ChatGPT tokens; ~$0 ads</td>
+<td>One niche subreddit, 6 months post-launch</td>
+<td>Shipped “incomplete”; DAU 80→600 on first post</td>
+</tr>
+<tr>
+<td>Unser Weihnachtsfilm (unconfirmed)</td>
+<td>“Joshua”, Germany</td>
+<td>Personalized AI Christmas movies</td>
+<td>~$94K from 1,335 orders by Dec 8; $114,177 on leaderboard (TrustMRR)</td>
+<td>610 Meta ads; spend not public</td>
+<td>Meta ads + gift pricing ($43–65, ~$70&#x2F;order)</td>
+<td>Nov 19 → Dec 22 seasonal window</td>
+</tr>
+</tbody></table>
+<p><strong>One-line takeaway:</strong> three of this week’s curves were flat for months before they bent, and the one that moved in three weeks was a gift-priced product running paid ads with unpublished spend — pick the curve you can survive.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>SEO</tag>
+        <tag>TrustMRR</tag>
+        <tag>One-Time-Purchase</tag>
+        <tag>Zenframe</tag>
+        <tag>Tarsi</tag>
+        <tag>Harpagia</tag>
+        <tag>ChristmasMovies</tag>
+        <tag>No-Ads</tag>
+      </tags>
+  </entry>
 </search>
