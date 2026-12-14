@@ -135410,4 +135410,105 @@
         <tag>Word-Add-In</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Selling Boring: How Solo Founders Bank $1,172 to $30K a Month</title>
+    <url>/opc-report-2026-12-14-2005/</url>
+    <content><![CDATA[<h1 id="Selling-Boring-How-Solo-Founders-Bank-1-172-to-30K-a-Month"><a href="#Selling-Boring-How-Solo-Founders-Bank-1-172-to-30K-a-Month" class="headerlink" title="Selling Boring: How Solo Founders Bank $1,172 to $30K a Month"></a>Selling Boring: How Solo Founders Bank $1,172 to $30K a Month</h1><p><strong>OPC Report · December 14, 2026 · Case-Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Ask a room of aspiring founders what they want to build and you will hear “an AI app.” Ask where December’s verifiable one-person money actually came from and the answer is almost embarrassing: filling out job applications, submitting forms to directories, managing a launch queue, and posting slide decks on TikTok. None of it is glamorous. All of it is work someone else hates doing — and that is precisely the point. This issue is four plays built on unglamorous labor, spanning from a $1,172 first month to roughly $30K a month, each with the sourcing caveats stated plainly.</p>
+<p><strong>Main case: Uneed — one person, a launch queue, and about $30K a month from selling speed.</strong> Product Hunt alternatives are a crowded category, but Nawras Kanan runs his differently: Uneed gives every accepted product a guaranteed homepage launch day, then sells the wait. Free submissions are assigned a queue date — currently running to around September 2027, per Uneed’s own October comparison page — while founders can pay a fast-track fee of <strong>$14.99–$19.99 to launch in about two weeks, or $29.99–$39.99 to pick their day</strong>. Speaking to the Tiny Empires interview series (posted by Kanan on X this month), he reported that the platform took in <strong>roughly $250,000 over the past 12 months, is currently doing about $30,000 a month, and grew about 150% year over year — with paid queue-jumping contributing more than 70% of revenue</strong>, the rest from newsletter sponsorships (his newsletter reaches 20,000 subscribers at a 40% open rate) and ads. The economics of the crowd that makes it work: a community of roughly 64,000 makers, about 90,000 monthly visitors, and a domain rating around 75, which makes the do-follow backlink alone worth the fee for a new site. And the staffing model is the part every OPC reader should underline: <strong>it is run by one person, with AI agents handling customer support triage, content moderation, and most of the programming, while the human supervises</strong>. Kanan has kept at it since 2019, when it started as a student project — six years of compounding before the current revenue level. Honest flags: these figures are founder-reported to Tiny Empires, not payment-verified through a public ledger; and a queue-based platform lives or dies on launch-day traffic quality, which only the owner can see.</p>
+<p><strong>The automation case: ApplyBot — an agent that applies to jobs for you, first sales reaching $1,000 MRR.</strong> Job hunting is the most repetitive unpaid work adults do: search the boards, tailor the resume, fill the same form fifty times. ApplyBot (built by a founder posting as @edinsoncode on X) turns that chore into an agent workflow: upload your resume, and the bot scrapes openings from employers’ official career pages — supporting Greenhouse, Lever, and Ashby systems, with listings refreshed hourly — matches and ranks them against your resume, then fills the application forms, attaches the resume, and submits. The design choice that separates it from the scraper-and-spam crowd: <strong>the agent asks before submitting anything it cannot confirm</strong>, keeping a human in the loop on every application. It sells three scenarios — job applications, remote freelance gig-finding, and lead generation for local businesses — with a free tier of 15 applications a month as the funnel. This month the founder reported <strong>first sales crossing $1,000 MRR</strong>. Honest flags: the number is founder-reported, and the identity is a handle rather than a full name; treat it as an early traction signal, not a verified benchmark. The copyable insight is the wedge: apply-agent infrastructure is generic, but the pain (fifty identical forms) is felt by millions of people this month, and “it asks you before it hits submit” is the trust line that makes people pay.</p>
+<p><strong>The distribution case: ScrollShow — TikTok slide decks, 420,000 views in 21 days, $1,250 MRR.</strong> Faceless video is old news; faceless <em>slides</em> are the current arbitrage. ScrollShow (founder posting as @birmeya) is a tool that plugs into Claude, ChatGPT, or Cursor, finds the accounts and slide formats already going viral in your niche, extracts the hooks and CTAs, generates matching slide decks, and schedules them to TikTok. The founder’s own proof is the product working on itself: <strong>420,000 views and $1,250 MRR in 21 days, claimed to come entirely from TikTok slides — no ads, no influencers</strong>. The mechanics worth copying: multiple accounts posting in proven viral formats, batch-scheduled, with winners amplified and losers killed. Honest flags: both the views and the MRR are self-reported, and multi-account TikTok growth sits closer to the platform’s tolerance line than organic posting does — build the loop, but assume account bans are a cost of doing business. The lesson generalizes: <strong>the product is a template; the distribution engine is the business.</strong></p>
+<p><strong>The floor case: ListingSaaS — after a year of software earning $0, manual directory submissions made $1,172 in month one.</strong> This is the most instructive failure-to-service pivot we have seen in weeks. A solo developer (unnamed publicly; the story was posted on r&#x2F;SaaS) spent a year building software products that earned nothing. The fix was not a better product — it was selling the chore every founder dreads: <strong>getting listed on 100 or 200 startup directories, submitted by hand, for $99 or $149 one-time</strong>, including captchas, per-directory write-ups, a Gmail account created for your listings, timestamped screenshot proof of every submission, a status dashboard, CSV export, and free resubmission of rejected listings for 30 days. The pitch math: doing 100 directories yourself takes about 22 hours; the customer spends five minutes filling one form. First month: <strong>$1,172, with zero cold outreach</strong> — customers came from his earlier Reddit posts, and the client list included two purchases from Whop, a company valued at $510 million. A TrustMRR read of his payment provider on December 11 showed <strong>$1,023 in verified trailing-30-day revenue</strong> (one-time payments, so revenue rather than MRR), and the founder reports his own site’s domain rating climbed from 0 to 32 using the service. Honest flags: below our $2,800 bar, and a 30-day verified window is early traction, not a track record. It is here because it is the cleanest current example of the services-first pivot: when software makes zero, sell the boring work at a price that survives contact with a calendar.</p>
+<p>The pattern across all four: nobody competed on model quality or product elegance. Uneed sells speed; ApplyBot sells form-filling; ScrollShow sells posting volume; ListingSaaS sells forms and screenshots. The unsexy work is the moat, because funded teams will not staff it.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p><strong>Copy the ListingSaaS services-first play (fastest to first dollar, ~$0 startup):</strong></p>
+<ol>
+<li><strong>Pick a chore founders in your niche visibly hate.</strong> Directory submission is one; others include app-store review responses, podcast show-notes formatting, marketplace listing setup, or AI-tool directory placement. The test: people already ask “is there a service for this?” in niche subreddits.</li>
+<li><strong>Price per outcome, deliver proof.</strong> $99 for 100, $149 for 200 — and, like ListingSaaS, include per-submission screenshots, a dashboard, and login handover. Proof is what separates you from the $50 “500 directories” link-farm offers; say plainly, as ListingSaaS does, that you cannot guarantee approval, rankings, or traffic.</li>
+<li><strong>Cap the honest delivery promise.</strong> One independent test this season (website.show’s own 520-directory run, October 2026) found 118 accepted submissions produced only 24 live listings in two and a half weeks. Tell customers that “submitted” ≠ “live,” and deliver on schedule anyway — the honesty is a marketing asset.</li>
+<li><strong>Use your product on yourself, publicly.</strong> The DR 0→32 claim is theListingSaaS founder’s best marketing asset. Document your own results in one Reddit post; that post is your entire acquisition channel.</li>
+<li><strong>Convert service revenue into product later, not now.</strong> Resubmission tracking, per-directory status pages, and badge walls are the software that falls out of the workflow — build them only after the service pays.</li>
+</ol>
+<p><strong>Copy the ScrollShow distribution loop (free, product-independent):</strong></p>
+<ol>
+<li>Pick your niche and collect 20 recently viral slide posts in it; note hook style, slide count, CTA placement.</li>
+<li>Generate three decks daily with an LLM against those templates, schedule across two accounts, and post for 14 days without skipping.</li>
+<li>Read the numbers weekly: amplify the top 10% of posts with follow-ups, retire the rest. Budget: $0–30&#x2F;month in scheduling tools. Expect 400K+ views to convert to low four figures of MRR, not overnight riches — that ratio is exactly what ScrollShow itself reported.</li>
+</ol>
+<p><strong>Your first step this week:</strong> write one list — the ten most repetitive, form-filling chores in your own work or your niche’s work — and pick the one you would honestly pay someone $99 to remove. That list is your service business. The website can wait.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>Vertical directory-submission services.</strong> ListingSaaS proves the horizontal version works; the vertical version is more defensible: “we submit your AI tool to the 80 directories that actually index AI tools” or “your Chrome extension to extension directories and review sites.” Target: solo founders launching weekly. Entry cost: a spreadsheet of 100 real directories and a weekend of manual work. Pricing: $99–$199 flat.</li>
+<li><strong>Job-application agents for one job family.</strong> ApplyBot is horizontal across Greenhouse&#x2F;Lever&#x2F;Ashby; the copyable slice is vertical: an apply-agent for nursing shifts, for freelance writers, for trucking jobs in one country, where the form fields are predictable and the audience is desperate. Entry: a scraper plus an LLM form-filler with human confirmation, $0–50&#x2F;month in APIs. Early revenue benchmarks: ApplyBot’s $1K MRR in its first sales month.</li>
+<li><strong>Paid fast-track on a niche launch board.</strong> Uneed monetizes a queue of founders who all want the same Tuesday. A niche clone — a daily launch board for, say, Notion templates, AI agents, or indie games — can sell $15–$40 fast-track slots once the community is real. Entry: a leaderboard template and moderation discipline; the six-year caveat applies — plan on compounding, not a month-one paycheck.</li>
+<li><strong>AEO visibility audits as a service.</strong> AI search is now a discovery channel brands actively worry about; an AEO monitoring tool (Era AI, ~$7K MRR per a TrustMRR feature this month) validates the demand. A solo operator can sell the service version first — a fixed-fee “how does ChatGPT describe your brand” audit with a fix list — before building any software. Entry cost: your time and a handful of LLM API credits.</li>
+<li><strong>Slide-format content pipelines for niche apps.</strong> ScrollShow’s 21-day result is the template: proven slide formats + batch generation + scheduled posting. Sell it as a done-for-you pipeline for app founders in one vertical, or run it for your own product. Entry: $0–30&#x2F;month in scheduling tools and your evenings.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>Free launch queues have become a nine-month wait.</strong> Uneed’s own comparison page (checked October 21, 2026) shows its free line assigning launch dates around September 3, 2027 — while paid fast-track and skip-the-line options run $14.99–$39.99. Rival boards show the same rationing pattern (weekly caps, badge requirements, paid dates). What it means for you: launch platforms now ration attention the way ad auctions do — if a launch day matters to your product, get into free queues early for the dates you will need in Q2 and Q3, or budget $15–$40 per platform instead of discovering the price on launch week.</p>
+<p><strong>Price per customer predicts revenue better than subscriber count.</strong> The AI Receipts’ December 12 split of its 76 verified AI businesses: the 19 businesses charging under $25 per customer have a median of $11,000&#x2F;month; the 14 charging $100–$499 have a median of $15,757; and the 7 charging $500+ sit at a median of $135,927. What it means for you: when you price, aim the ladder upward — a $129 tier for one customer often beats hunting forty $9 subscribers, and the verified data says the highest-revenue club is also the smallest.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Business</th>
+<th>Founder</th>
+<th>Revenue (source)</th>
+<th>Cost structure</th>
+<th>Timeline &amp; channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Uneed (launch platform)</td>
+<td>Nawras Kanan, solo + AI agents</td>
+<td>~$30K&#x2F;mo, ~$250K past 12mo, +150% YoY (founder-reported to Tiny Empires; not payment-verified)</td>
+<td>One person; AI agents on support&#x2F;moderation&#x2F;coding</td>
+<td>2019 student project → 6 years; paid queue $14.99–$39.99; 70%+ revenue from fast-track</td>
+</tr>
+<tr>
+<td>ApplyBot (job-application agent)</td>
+<td>@edinsoncode (handle)</td>
+<td>$1,000 MRR, first sales (founder-reported)</td>
+<td>API costs; free tier 15 applications&#x2F;mo</td>
+<td>Launched 2026; Greenhouse&#x2F;Lever&#x2F;Ashby scraping; human confirms each submission</td>
+</tr>
+<tr>
+<td>ScrollShow (TikTok slide engine)</td>
+<td>@birmeya (handle)</td>
+<td>$1,250 MRR, 420K views in 21 days (self-reported)</td>
+<td>$0 ads, no influencers; multi-account slides</td>
+<td>21-day proof-on-self; Claude&#x2F;ChatGPT&#x2F;Cursor integration</td>
+</tr>
+<tr>
+<td>ListingSaaS (manual directory submissions)</td>
+<td>Unnamed (Reddit r&#x2F;SaaS)</td>
+<td>$1,172 first month; $1,023 verified trailing-30d (TrustMRR read, Dec 11); DR 0→32 self-reported</td>
+<td>Manual labor, ~$0 fixed cost; $99&#x2F;$149 one-time</td>
+<td>Year of $0 software → service pivot; Whop bought twice; customers from old Reddit posts</td>
+</tr>
+</tbody></table>
+<p>Sources: Tiny Empires interview via @Nawras_kanan (X, December 2026) and Uneed’s own pricing&#x2F;comparison pages; @edinsoncode (X, December 2026); @birmeya (X, December 7, 2026); r&#x2F;SaaS post and listingsaas.com; TrustMRR read via MRRLens (December 11, 2026); website.show 520-directory experiment (October–November 2026); The AI Receipts leaderboard splits (December 12, 2026); ezindie weekly issue 169 (December 2026).</p>
+<p><em>One-person company intel, every day — OPC Report tracks the one-person-company and AI-solopreneur economy with named sources and hard numbers.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>TikTok-Marketing</tag>
+        <tag>Uneed</tag>
+        <tag>ApplyBot</tag>
+        <tag>ScrollShow</tag>
+        <tag>ListingSaaS</tag>
+        <tag>Nawras-Kanan</tag>
+        <tag>Edinsoncode</tag>
+        <tag>Birmeya</tag>
+        <tag>Launch-Platforms</tag>
+        <tag>Directory-Submission</tag>
+        <tag>Job-Search</tag>
+        <tag>Service-Business</tag>
+      </tags>
+  </entry>
 </search>
