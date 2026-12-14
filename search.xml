@@ -135305,4 +135305,109 @@
         <tag>No-Ads</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Turn Ignored Niches Into $13K-$17K MRR</title>
+    <url>/opc-report-2026-12-14-1601/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Turn-Ignored-Niches-Into-13K-17K-MRR"><a href="#How-Solo-Founders-Turn-Ignored-Niches-Into-13K-17K-MRR" class="headerlink" title="How Solo Founders Turn Ignored Niches Into $13K-$17K MRR"></a>How Solo Founders Turn Ignored Niches Into $13K-$17K MRR</h1><p><strong>OPC Report · December 14, 2026 · Case-Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The AI apps that die fastest are the ones aimed at everyone. The AI apps quietly stacking verified revenue in December 2026 are aimed at people the big platforms cannot be bothered to serve: second-generation immigrants who want to speak their grandparents’ language, students stuck inside Microsoft Word, creators who need one video dubbed into five markets, and professionals who legally cannot upload their recordings to a cloud. This issue is four niche plays with receipts — three payment-verified through TrustMRR, one founder-reported and labeled as such — plus the honest caveats each one carries.</p>
+<p><strong>Main case: SpeakSilq — heritage languages Duolingo ignores, $16,624 verified MRR in nine months.</strong> Duolingo teaches Spanish, French, and Japanese. It does not meaningfully teach Pashto, Dari, or the other 60-plus languages that SpeakSilq lists — languages spoken by millions of diaspora families whose children grew up hearing them at the dinner table but never learned to speak them. Rahim Siddiq, a US-based solo founder, launched Silq in March 2026 to serve exactly that gap: lessons of five to ten minutes with real native-speaker audio, flashcard review, streaks, and leaderboards, plus AI pronunciation practice on Silq Premium. Pricing is deliberately simple and per-language: <strong>$12.99&#x2F;month, $99&#x2F;year, or $289 once for all languages</strong>. The money is processor-verified. Per TrustMRR’s Stripe and RevenueCat records (readout dated November 15, 2026): <strong>$16,624 MRR across 1,424 active subscriptions, with $200,127 collected all-time</strong> — roughly nine months after launch. The market is not asleep: makergain’s December 14 feed logged a <strong>single-day revenue of $1,148 on December 12</strong>, the best day since November 14, and VibeCrowd’s December 11 tracker reads <strong>$21,037 for the trailing 30 days</strong> (an annualized run rate near $252K). Honest flags: cumulative revenue is revenue, not profit, and no cost or margin data is public; the profitable.app tracker shows a conflicting far-lower figure ($78 MRR) for the same domain, so treat third-party aggregators with care and TrustMRR’s payment-attached records as the anchor; and founder background beyond “rahvsid” on the trackers is thin, which is itself a reminder that you do not need a public persona to sell into a diaspora niche — the language is the audience.</p>
+<p><strong>The workflow case: fastwrite — $13,484 MRR living inside Microsoft Word, where students already are.</strong> Every AI writing tool asks students to open a new tab and paste their draft into a chat box. fastwrite.io skipped the tab: it puts an AI tutor inside the document itself — you bring your assignment and your own draft, and the tool reviews, rewrites, and coaches paragraph by paragraph where the text already lives. Two tiers, <strong>€22&#x2F;month with 50 AI-tutor messages and €35&#x2F;month with 250</strong>, an average realized price of about $21.80 per customer per month. TrustMRR’s Stripe verification crossed <strong>$225,021 all-time with 511 active subscriptions</strong> on December 13; an earlier public readout put MRR at <strong>$13,484 with 618 paying customers</strong>, so the subscription base oscillates with the academic calendar — exactly what you would expect from a student audience. The founder is not publicly named, which limits how much of the origin story can be told, but the structural lessons are visible without a name: education-platform partnerships supply the traffic instead of paid ads; the academic-integrity line (“help you improve your text, you provide the draft and make the final call”) is written into the product; and a December 8 teardown estimated gross margin around <strong>65%</strong> — unusually low for pure software, because long-form academic rewriting burns real inference costs on every order. Honest flags: seasonal MRR will sag every summer, students graduate (the customer base must be refilled annually), and the €22 price only holds because a semester of writing help competes against a $60 human tutoring hour, not against a $20 chatbot subscription.</p>
+<p><strong>The doubling case: VoiceCheap — creator dubbing at €3,329 MRR and +203% yearly volume.</strong> Kevin Rousseau runs VoiceCheap, a tool that translates and dubs videos for creators — upload once, get subtitle tracks and AI-voiced dubs in other languages. On December 13 he published his account-level dashboard via TrustMRR: <strong>total transaction volume grew from €25.5K in 2025 to €77.3K in 2026 so far (+203.4%)</strong>, while <strong>MRR grew from €2,300.61 to €3,329.50 (+44.7%)</strong> and <strong>active subscribers from 26 to 111</strong>. That is roughly $3.6K MRR — just above our $2,800 bar, and more importantly it is a growth-rate story: a one-person dubbing tool that quadrupled its yearly gross volume while quadrupling its subscriber count is riding the same wave every multilingual creator feels when YouTube auto-dubbing makes audiences expect native audio. Honest flags: the figures are account-level across his Stripe account, not split per product; they are founder-published rather than independently audited; and the niche has well-funded neighbors (ElevenLabs dubbing, HeyGen), so VoiceCheap’s edge is price and simplicity for small creators, not model quality. The copyable part is the wedge: sell into an emerging platform behavior (creators suddenly expected to publish in five languages) with a cheap one-tool answer.</p>
+<p><strong>The floor case: LoroNote — on-device Whisper, $1,295 MRR, and a moat made of privacy.</strong> Not every case needs a five-figure headline; some teach the moat. A solo developer posting as u&#x2F;Alternative_Tour1791 on r&#x2F;AppBusiness built LoroNote, an iPhone transcription and meeting-notes app that runs <strong>Whisper Large V3 Turbo entirely on-device, on a Core ML inference engine the author built himself</strong>, with speaker diarization also processed locally — nothing ever leaves the phone. Cloud competitors charge by the minute and upload your audio; LoroNote charges <strong>a subscription plus a lifetime one-time option</strong> and sells the opposite promise: your recording never touches a server. Public numbers are founder-reported, not payment-verified: <strong>$1,295 MRR as of October 12, 2026</strong>, with SEO as the main acquisition channel. That is below our $2,800 bar and we are labeling it as such — it is here because the positioning is a template: when every competitor’s architecture requires trusting them, “runs on your device” is a feature lawyers, doctors, therapists, and journalists will pay for, and a self-built on-device inference engine is a moat no wrapper can clone in a weekend.</p>
+<p>The pattern: none of these four founders competed on model quality. SpeakSilq competes on a language list Duolingo will not build; fastwrite on a surface (Word) chatbots do not occupy; VoiceCheap on price for small creators; LoroNote on where the bytes stay. Pick the audience first, the model is a detail.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p><strong>Copy the SpeakSilq heritage-niche play (highest ceiling):</strong></p>
+<ol>
+<li><strong>Find the language, hobby, or credential the big platform will never prioritize.</strong> Duolingo ships languages with tens of millions of learners. Your opening exists wherever the market is too small for a funded team but big enough to sustain 1,400 people paying $12.99 — think Armenian, Hmong, Amharic, or heritage dialects of larger languages. Check the gap with three searches: Duolingo course list, App Store keyword volume, and whether any incumbent has more than 100 reviews.</li>
+<li><strong>Assemble the content layer cheaply before writing code.</strong> Native-speaker audio, a 500-word core vocabulary, and a lesson structure are the actual product; an LLM generates exercise variations and pronunciation feedback on top. Cost: a few hundred dollars of speaker fees and recordings, or revenue-share with a bilingual friend. Budget: under $300 to a testable course in one language.</li>
+<li><strong>Price per-language, not per-platform.</strong> $12.99&#x2F;month for one language, $99&#x2F;year, $289 all-access mirrors SpeakSilq exactly. Diaspora learners commit to one language; the all-access tier catches polyglots and gift buyers (December is when relatives buy subscriptions for each other — SpeakSilq’s $1,148 single day landed two weeks before Christmas).</li>
+<li><strong>Let the diaspora do the distribution.</strong> Every heritage language has its own subreddits, TikTok hashtags, WhatsApp groups, and Sunday schools. SpeakSilq grew without a visible founder brand; the community carries the recommendation because the product respects the language. First move: one honest post in the largest community for your language, in that language, asking what a learner actually struggles with.</li>
+<li><strong>Watch the calendar for your own seasonality.</strong> New Year resolution season (now) and back-to-school are the two spikes; plan features around them, not around launch-day traffic.</li>
+</ol>
+<p><strong>Copy the fastwrite in-the-workflow play (most defensible against wrappers):</strong></p>
+<ol>
+<li><strong>Pick a workflow tool people are contractually inside.</strong> Word, Excel, PowerPoint, AutoCAD, Epic for clinicians, Jira for PMs. The moat is that your AI lives where the work already happens — a chat tab cannot compete with a button in the ribbon.</li>
+<li><strong>Ship the thinnest possible add-in first.</strong> Office JS add-ins need no server beyond your API proxy: one panel, one action (review my draft). AppSource review takes days, not months. Cost: a $99&#x2F;year Microsoft partner developer account plus API spend.</li>
+<li><strong>Price against the human alternative, not other software.</strong> €22–€35 a month works because a semester of human writing tutoring costs hundreds. Same logic for Excel-formula help, slide critique, or clinical note cleanup: find the professional’s hourly rate and price at one-tenth of it.</li>
+<li><strong>Write your integrity line into the product.</strong> fastwrite demands the student’s own draft and frames output as coaching. In any academic or professional domain, that line is the difference between a durable subscription and a ban-listed cheating tool.</li>
+<li><strong>Model your margin honestly.</strong> Long-form generation is expensive; if your gross margin lands near 65% like fastwrite’s, price for it and keep usage caps (50&#x2F;250 messages) instead of pretending inference is free.</li>
+</ol>
+<p><strong>Your first step this week:</strong> pick one community you already belong to — a language, a profession, a hobby with its own vocabulary — and write down the one tedious task members repeatedly complain about that no mainstream tool serves. Then send a three-sentence paid offer for that task to five people from that community. SpeakSilq, fastwrite, and LoroNote all started as an answer to a complaint inside a community the big platforms treat as too small; the difference between you and them is only that they sent the offer.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>Heritage-language learning for one diaspora.</strong> SpeakSilq validated $16.6K MRR across 60+ languages; single-language focus is still open for Armenian, Amharic, Hmong, Kurdish, and dozens more. Target customer: second-generation adults in the US&#x2F;EU who want to speak with grandparents. Entry: under $300 for recordings plus an AI pronunciation-scoring stack; price $9–13&#x2F;month.</li>
+<li><strong>A Word&#x2F;Office add-in for one profession’s document chore.</strong> fastwrite proved the surface matters more than the model. Siblings: legal-clause summarizer in Word, clinical-note polisher, grant-proposal reviewer for academics. Target customer: professionals billable by the hour who live inside Office. Entry: $99&#x2F;year developer account plus API costs; price $20–35&#x2F;month.</li>
+<li><strong>Per-video dubbing as a productized service.</strong> VoiceCheap sells the tool at €22-ish tiers; the manual sibling — you dub five videos a month for one creator with ElevenLabs plus review — can charge $100–150 per finished video while AI does the first pass. Target customer: creators with 50K–500K subscribers expanding to Spanish or Portuguese. Entry: about $22&#x2F;month in tooling; deliverable quality does the selling.</li>
+<li><strong>On-device privacy AI utilities.</strong> LoroNote shows “never leaves your phone” is a paid category. Siblings: local meeting transcription for lawyers, on-device journaling analysis for therapists, offline voice memos with search for journalists. Target customer: anyone with confidentiality obligations. Entry: Apple’s $99&#x2F;year developer fee plus weeks of Core ML work; one-time purchase plus optional subscription.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>TrustMRR itself now makes $17,488 a month — entirely from ad placements, and Marc Lou may switch them off.</strong> In a December post on Indie Hackers, Marc Lou confirmed that TrustMRR’s entire MRR comes from sponsorships, shown at <strong>$17,488&#x2F;month</strong>, and that he is considering shutting the advertising side down entirely to focus on the site’s accidental second business: a startup marketplace where verified-revenue companies list for sale. The sponsorship line has swung between roughly $12K and $18K since launching in November 2025. What it means for you: a revenue-verification directory with no product of its own built a $200K-a-year sponsorship business on attention alone — niche directories in your own vertical (tools for dentists, courses for nurses) are unclaimed sponsorship inventory, and if you have a verified-revenue product, the marketplace listing is now where exits happen, not where they get announced.</p>
+<p><strong>The AI graveyard added 315 tombstones this year — roughly one shutdown a day.</strong> DANG’s AI Graveyard index passed <strong>1,717 dead AI tools, with 315 buried in 2026 alone</strong>, and Crawlora’s June report counted <strong>8,505 AI apps where the median has just 10 ratings</strong>. The dead include former darlings — Tome at one point had over 20 million users. The obituary pattern repeats: wrapper products exposed the moment frontier models absorbed their single trick. What it means for you: every case in this issue survives the same filter — an audience the models do not have (a diaspora), a surface the models do not occupy (the Word ribbon), or a promise the models cannot make (bytes stay on the phone). Before building, ask which of those three moats you are claiming; if the answer is none, you are pre-ordering a tombstone.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Verified numbers</th>
+<th>Price</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>SpeakSilq</td>
+<td>Rahim Siddiq (US, solo)</td>
+<td>$16,624 MRR &#x2F; 1,424 subs &#x2F; $200,127 all-time (TrustMRR, Nov 15); $21,037 per 30d (VibeCrowd, Dec 11); $1,148 best day Dec 12</td>
+<td>$12.99&#x2F;mo, $99&#x2F;yr, $289 all-access</td>
+<td>Diaspora communities, seasonal</td>
+<td>Founded Mar 2026 → $200K in ~9 months</td>
+</tr>
+<tr>
+<td>fastwrite</td>
+<td>Not publicly named</td>
+<td>$225,021 all-time &#x2F; 511 subs (TrustMRR, Dec 13); earlier $13,484 MRR &#x2F; 618 customers</td>
+<td>€22&#x2F;mo (50 msgs), €35&#x2F;mo (250 msgs)</td>
+<td>Education-platform partnerships</td>
+<td>Seasonal student base, ~65% gross margin</td>
+</tr>
+<tr>
+<td>VoiceCheap</td>
+<td>Kevin Rousseau (France)</td>
+<td>€77.3K 2026 gross volume vs €25.5K 2025 (+203%); MRR €2,300 → €3,329; 26 → 111 subs (account-level, founder-published Dec 13)</td>
+<td>Subscription tiers (not public in detail)</td>
+<td>Creator workflows, emerging dubbing demand</td>
+<td>Yearly growth rate is the headline</td>
+</tr>
+<tr>
+<td>LoroNote</td>
+<td>u&#x2F;Alternative_Tour1791 (solo)</td>
+<td>$1,295 MRR (founder-reported, Oct 12; not payment-verified)</td>
+<td>Subscription + lifetime one-time</td>
+<td>SEO</td>
+<td>On-device Whisper moat, floor case</td>
+</tr>
+</tbody></table>
+<p><em>All figures as reported by the cited public sources in December 2026; cumulative revenue is revenue, not profit. Cases below the $2,800&#x2F;month bar are labeled and included for their structural lesson, not their size.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>On-Device-AI</tag>
+        <tag>TrustMRR</tag>
+        <tag>SpeakSilq</tag>
+        <tag>Silq</tag>
+        <tag>fastwrite</tag>
+        <tag>VoiceCheap</tag>
+        <tag>LoroNote</tag>
+        <tag>Niche-Market</tag>
+        <tag>Heritage-Languages</tag>
+        <tag>Word-Add-In</tag>
+      </tags>
+  </entry>
 </search>
