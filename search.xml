@@ -135817,4 +135817,103 @@
         <tag>Churn</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Turned Price Raises Into $5K-$45K Months</title>
+    <url>/opc-report-2026-12-15-1601/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Turned-Price-Raises-Into-5K-45K-Months"><a href="#How-Solo-Founders-Turned-Price-Raises-Into-5K-45K-Months" class="headerlink" title="How Solo Founders Turned Price Raises Into $5K-$45K Months"></a>How Solo Founders Turned Price Raises Into $5K-$45K Months</h1><p><strong>OPC Report · December 15, 2026 · Case-Collection Edition</strong></p>
+<p>Most one-person business advice starts with “get more customers.” This week’s three named cases all made more money without getting many more customers at all. A solo founder changed his price from $4 to $5 and banked an extra ~$5,000 a month. A five-person shop in India sold one 150-seat order that equaled a full month of revenue in a single day. A solo founder doubled his price at $10K MRR and watched revenue keep climbing to ~$45K. The lever was the price tag, the billing structure, and the page next to the price — not a new product, not a new audience, and not a single dollar of venture capital.</p>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p><strong>Main case: Liinks — one dollar, five thousand dollars.</strong> Charlie Clark is a solo founder with a graphic-design degree who taught himself enough code to work as a web developer at an ad agency, then at Squarespace. In 2019 he quit to build Visual, a print-on-demand marketplace for artists. It failed. But while talking to artists he noticed every one of them had a Linktree in their Instagram bio — a real need, in a market where the leader had raised $110M at a $1.3B valuation. Instead of walking away, he built Liinks, a cleaner and cheaper link-in-bio tool, in about two weeks in 2020. He launched it free, hand-built nicer profile pages for potential users and sent them over, and pulled 300+ upvotes on Product Hunt. His first revenue came about two months later at $3&#x2F;month. The numbers now, per TrustMRR’s Paddle-verified ledger and a Starter Story interview: <strong>~$31,500&#x2F;month as of October 2026, $32K MRR on TrustMRR, 80-90% gross margin, one person</strong>. Three decisions did most of the work. First, he <strong>deleted the free plan entirely</strong> — link-in-bio pages are a spam and phishing magnet, and free signups were abuse, not funnel. Paid users went up while total users went down. Second, when Instagram ads died with iOS14, he switched to <strong>Google Search ads at ~$100&#x2F;day — and ran that for four straight years</strong>, roughly $146K of total ad spend buying search intent for a $5 product. This is the number most “zero-cost growth” stories hide: the investment here was not $300, it was about $146K over four years, and it bought a durable 80-90% margin machine. Third, in late June 2026 he <strong>raised the starter plan from $4 to $5</strong>. With roughly 5,000 customers already paying the low tier, that single dollar converted into <strong>almost $5,000 of additional monthly revenue</strong> — the raise worked precisely because it sat on top of volume he had spent years accumulating. Honest flags: growth is stable, not explosive — about 11% year over year at the August 2024 mark, mid-teens since; he only quit his job in August 2024 when revenue matched his salary, and a child born in October 2023 cut his working hours and the growth rate with it. If you want a hockey stick, this is not your case. If you want a business that pays one person comfortably forever, it is.</p>
+<p><strong>The annual-order case: SyncSignature — $2,592 in one day from 150 seats.</strong> Neel Patel runs SyncSignature from Surat, India with a small team of about five (his about-page lists family members on design, tech, and sales). The product is deliberately boring: email signature management. A free generator pulls in search traffic; the paid product is an admin panel that pushes one branded signature to every mailbox in a company through Google Workspace or Microsoft 365. Per TrustMRR’s Paddle-verified page: <strong>$2,833-$2,854 MRR, 137 active subscriptions, ~$44,200 all-time revenue, best month June 2026 at $5,997</strong> — right in the $2,800&#x2F;month band that defines a sustainable one-person-scale business. The timeline is a masterclass in stacking cheap channels. Product Hunt launch November 2023: <strong>#2 of the day with ~795 votes</strong>. November 2024: a $39 lifetime deal on AppSumo with about 150 paying customers at that point. August 2025: back to AppSumo with $49-$1,259 tiers — <strong>808 copies sold out across two rounds</strong>. October 2026: published transparent tiered pricing and built <strong>18 competitor comparison pages</strong> (“SyncSignature vs Exclaimer,” etc.) that rank for high-intent searches the category leaders leave on the table. November 18, 2026: <strong>$2,592 collected in a single day — exactly 150 seats × $1.44&#x2F;month × 12 months</strong>, inferred to be one company buying a year of the Team plan upfront. The pricing edge is structural: Exclaimer requires a 10-seat minimum and gates analytics behind its top tier; WiseStamp charges a $9-$189&#x2F;month base fee. SyncSignature sells Teams at $15&#x2F;month for 5 seats then $2&#x2F;user, includes banners and click analytics, and bills annually only — which is also the honest flag: annual-only billing makes revenue look spiky ($92 one day, $2,592 weeks later, near-zero in between), and the moat is thin since every integration is copyable. The lifetime-deal customers it acquired cheaply are the goodwill that keeps it alive.</p>
+<p><strong>The doubling case: Bazzly — raise the price at $10K MRR, not at launch.</strong> Filip Panoski’s Bazzly is a $199&#x2F;month tool that comments on Reddit for founders hunting customers, and in early December he published two things worth combining. First, his full <strong>seven-channel distribution list, “in the order I added it”</strong> — and the striking part is that between $1K and $15K MRR he added <strong>no new channels at all</strong>: “All growth came from existing channels + improving funnel.” Second, on December 5: “cheaper doesn’t mean more people buy. <strong>I doubled my prices at $10k MRR. 2 months later: $45k.</strong>“ The Stripe record on his Indie Hackers page backs the shape: flat at $671-$992&#x2F;month through Q1 2026, $3.2K in April when he cut three plans ($19&#x2F;$39&#x2F;$99) down to a single $99 plan, a flat $7K-$8K summer, then $18.8K in September (the month he crossed $10K MRR and doubled to $199 with 170 credits instead of 100), <strong>$29.5K in October, $55.9K in November</strong>. He also credits doubling the credit cost per comment from 10 to 17 — buyers got fewer actions for twice the price, and churn did not spike. Honest flags: his channel list omits things he demonstrably did (an affiliate program offering 30% commission was live by August 2025, and the blog published Reddit guides months before his listed “SEO” rung), so treat the seven-step order as directional, not gospel. And note what the price double did <em>not</em> require: no rebrand, no pivot, no new market — he sold the same thing to the same people at twice the price and grew faster.</p>
+<p>The pattern across all three: each founder treated pricing as a product decision with its own build-measure-learn loop. Clark proved a $1 raise needs 5,000 payers underneath it. Patel proved annual billing converts one sale into twelve months of cash at once. Panoski proved the moment to raise is when the funnel is leaking revenue, not when signups stall — at $10K MRR, not at $100.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p><strong>Copy the Liinks price-raise play (works with any paid product, however small):</strong></p>
+<ol>
+<li><strong>Do the arithmetic across every tier before touching the price.</strong> The most common self-inflicted wound in this dataset is a pack or entry tier priced below the subscription it should feed. Compute revenue per customer per tier; if the cheap tier is a better deal than the upgrade, you have built a churn machine.</li>
+<li><strong>Raise on volume, not on hope.</strong> Clark’s $1 raise printed ~$5K&#x2F;month because ~5,000 customers were already paying. If you have 50 payers, a $1 raise prints $50 — raise bigger or add value first. Rule of thumb: a raise worth doing should move monthly revenue by at least 5%.</li>
+<li><strong>Delete the free plan if your product is publicly abusable.</strong> Link-in-bio, form endpoints, comment tools, and AI generators all attract free-tier abuse. Clark’s paid count went <em>up</em> after deleting free. Test it for two weeks before deciding your free tier is sacred.</li>
+<li><strong>Buy search intent for a cheap product, and commit.</strong> $100&#x2F;day on Google Search ads for four years is ~$146K — unglamorous, but it is what a $5 product with 80-90% margins can sustain. Do not start this unless your gross margin covers the ad spend with room to spare.</li>
+<li><strong>Build the comparison pages your competitors are embarrassed to build.</strong> Patel’s 18 “vs” pages target people already searching for Exclaimer and WiseStamp alternatives. Every category leader leaves these unclaimed. One page per competitor, honest feature tables, your price at the bottom.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open your payment dashboard (or, if pre-revenue, your pricing page) and answer one question in writing: what happens to monthly revenue if every current customer pays 10-25% more? If the answer is more than a few hundred dollars a month, draft the email announcing the change with a 30-day grandfather window — sending it to your existing payers is the single highest-conversion “launch” you will run this quarter, and it requires zero new customers.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>Link-in-bio for one vertical.</strong> Liinks won on design and price against a $1.3B incumbent; the open flanks are verticals — musicians linking Spotify and tour dates, real-estate agents linking listings, local food vendors linking menus and hours. Target customer: one profession with a bio link habit. Entry: a template site plus $5&#x2F;month hosting; price $5-9&#x2F;month, no free tier.</li>
+<li><strong>“Vs” comparison-page packs for niche SaaS.</strong> Most small SaaS founders never write a single comparison page; Patel’s 18 pages are his main SEO surface. Offer a packaged service: 10 honest competitor comparison pages, structured data included, $500-$1,000 flat per client. Target customer: bootstrapped SaaS founders stuck at $1K-$5K MRR. Entry: $0 beyond your time.</li>
+<li><strong>Annual-only billing setup for seat-based micro-tools.</strong> Patel’s 150-seat day shows annual billing turning one close into a month of revenue. Small SaaS founders default to monthly because Stripe’s default is monthly. Offer the pricing migration: annual-only plans, a grandfathering email sequence, and dashboard changes. Target customer: solo SaaS with 20-200 payers. Entry: $0; charge $300-800 per migration.</li>
+<li><strong>Email signature management for one non-English market.</strong> Exclaimer and WiseStamp barely localize; Patel’s edge was price and seat minimums, not language. A Japanese, German, or Arabic-first signature tool with local support could charge 2-3x Indian pricing for the same product. Target customer: 10-100-person companies on Google Workspace in that market. Entry: an existing open-source signature builder as the base.</li>
+<li><strong>Credit-based pricing audits.</strong> Panoski doubled credits-per-action and price simultaneously without a churn spike — because his users measured value in listings closed, not credits spent. Package that analysis: model a customer’s actual usage, find the tier where price and perceived value diverge, recommend the move. Target customer: usage-metered AI tools at $1K-$10K MRR. Entry: $0; deliver as a 5-page report for $250-500.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The TrustMRR micro-SaaS dataset now says $2,815 is the median — updated December 15, 2026.</strong> Across 486 payment-verified small software businesses in the $1K-$50K MRR band, the median MRR is <strong>$2,815&#x2F;month, and 59% of those disclosing team size are run by one person</strong>. That is not a coincidence: it is the revenue level where a solo operator’s costs (hosting, APIs, payment fees) stay small enough that the business supports a person without hiring. What it means for you: treat $2,800&#x2F;month as the realistic first summit for a one-person software business — everything in this week’s cases is machinery for reaching exactly that number, and the “big” cases here ($31K, $45K) are the same machinery run for years longer.</p>
+<p><strong>IndieMakerList’s State of Indie Makers 2026 (data as of December 12) quantifies the solo penalty — and the timeline.</strong> Across 910 hand-researched maker profiles: 36% are solo founders, whose median self-reported revenue is <strong>$15K&#x2F;month versus $84K for duos and couples</strong> — a 5.6x gap; the median time from start to $10K MRR is about <strong>5 years</strong> (upper bound; exact-year cases exist at 1 year); and 38% of products launched since 2023 are AI products, versus 8% in 2018-2022. What it means for you: a co-founder roughly sextuples the median outcome, and the honest median timeline to meaningful revenue is measured in years, not months — so pick a boring niche you can grind for five years, and treat every “I hit $10K MRR in 6 weeks” post as the outlier it is.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What &#x2F; price</th>
+<th>Money</th>
+<th>Investment &amp; timeline</th>
+<th>Main channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Liinks (Charlie Clark, solo)</td>
+<td>Link-in-bio tool; $5&#x2F;mo starter, Pro from $12</td>
+<td>~$31.5K&#x2F;mo Oct 2026; $32K MRR Paddle-verified; 80-90% margin; ~11-15% YoY growth</td>
+<td>2-week build in 2020; ~$100&#x2F;day Google ads × 4 years ≈ $146K; quit job Aug 2024 at $25K&#x2F;mo</td>
+<td>Google Search ads (4 yrs) + “Made with Liinks” badge + PH 300+</td>
+</tr>
+<tr>
+<td>SyncSignature (Neel Patel, ~5 people, Surat India)</td>
+<td>Email signature management; free generator, $6 Solo, $15&#x2F;5-seat Teams, annual-only</td>
+<td>$2,833-$2,854 MRR, 137 subs, $44.2K all-time, best month $5,997 (Jun 2026); $2,592 in one day (150 seats × $1.44 × 12)</td>
+<td>Founded Nov 2023; LTD $39 (Nov 2024, ~150 customers), 808 AppSumo copies (Aug 2025), comparison pages Oct 2026</td>
+<td>Product Hunt #2 of day → AppSumo LTD ×2 → 18 “vs” comparison SEO pages</td>
+</tr>
+<tr>
+<td>Bazzly (Filip Panoski, solo)</td>
+<td>Reddit comment tool for founders; single plan, $99 → $199&#x2F;mo</td>
+<td>$992 (Feb 2026) → $18.8K (Sep) → $29.5K (Oct) → $55.9K Nov Stripe; ~$45K MRR claimed Dec 5</td>
+<td>Started Jun 2025 at ~$15&#x2F;mo; doubled price at $10K MRR (Sep 2026)</td>
+<td>7 channels, none added between $1K-$15K MRR; affiliate + funnel work</td>
+</tr>
+<tr>
+<td>TrustMRR micro-SaaS dataset</td>
+<td>486 payment-verified businesses, $1K-$50K band</td>
+<td>Median MRR $2,815; 59% one-person (of team-size disclosers)</td>
+<td>Updated Dec 15, 2026</td>
+<td>—</td>
+</tr>
+<tr>
+<td>IndieMakerList 2026</td>
+<td>910 maker profiles, 2,840 products</td>
+<td>Solo median $15K&#x2F;mo vs duo $84K; median 5 yrs to $10K MRR</td>
+<td>Data as of Dec 12, 2026</td>
+<td>—</td>
+</tr>
+</tbody></table>
+<p><em>Processor-verified figures come from TrustMRR’s public Stripe&#x2F;Paddle ledgers as surfaced December 2026; Liinks revenue specifics and Bazzly MRR claims are founder-reported and flagged in the text. Revenue moves week to week — verify before deciding.</em></p>
+]]></content>
+      <categories>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+        <category>SaaS</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Product-Hunt</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>Pricing</tag>
+        <tag>SEO</tag>
+        <tag>TrustMRR</tag>
+        <tag>Bazzly</tag>
+        <tag>Lifetime-Deal</tag>
+        <tag>AppSumo</tag>
+        <tag>Liinks</tag>
+        <tag>SyncSignature</tag>
+        <tag>Price-Increase</tag>
+        <tag>Annual-Billing</tag>
+      </tags>
+  </entry>
 </search>
