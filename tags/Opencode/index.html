@@ -81,6 +81,8 @@
   </script>
   <!-- busuanzi visitor counter (self-hosted script; API call still goes to busuanzi.ibruce.info) -->
   <script async src="/js/busuanzi.pure.mini.js"></script>
+  <!-- Google AdSense (site authorization + auto ads) -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7539030953824295" crossorigin="anonymous"></script>
 <meta name="generator" content="Hexo 8.1.2"></head>
 
 <body class="">
@@ -170,8 +172,6 @@
               
                 <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/China-OPC/" rel="tag">China OPC</a></li>
               
-                <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Anthropic-IPO/" rel="tag">Anthropic IPO</a></li>
-              
                 <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/OpenCode/" rel="tag">OpenCode</a></li>
               
                 <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Replit/" rel="tag">Replit</a></li>
@@ -185,6 +185,8 @@
                 <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Polotno/" rel="tag">Polotno</a></li>
               
                 <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Yadaphone/" rel="tag">Yadaphone</a></li>
+              
+                <li class="article-tag-list-item"><a class="article-tag-list-link" href="/tags/Anthropic-IPO/" rel="tag">Anthropic IPO</a></li>
               
             </ul>
           
@@ -401,82 +403,6 @@ window.BSZ_FALLBACK_URL = '/bsz-snapshot.json';
     if (needsRetry) {
       showSnapshotFallback(); // build-time snapshot fallback
       setTimeout(bszRetry, 60000);
-    }
-  }, 8000);
-})();
-</script>
-
-    </div>
-        <nav id="mobile-nav">
-  
-    <a href="/" class="mobile-nav-link">Home</a>
-  
-    <a href="/start-here/" class="mobile-nav-link">Start Here</a>
-  
-    <a href="/dates/" class="mobile-nav-link">Browse</a>
-  
-    <a href="/archives" class="mobile-nav-link">Archives</a>
-  
-    <a href="/tags" class="mobile-nav-link">Tags</a>
-  
-    <a href="/about/" class="mobile-nav-link">About</a>
-  
-    <a href="/privacy/" class="mobile-nav-link">Privacy</a>
-  
-    <a href="/contact/" class="mobile-nav-link">Contact</a>
-  
-</nav>
-
-
-
-
-<script src="/js/jquery-3.6.4.min.js"></script>
-
-
-
-<script src="/fancybox/jquery.fancybox.min.js"></script>
-
-
-
-
-<script src="/js/script.js"></script>
-
-
-<script src="/js/qrcode.min.js"></script>
-
-
-<script src="/js/share-wechat.js"></script>
-
-
-
-
-
-
-
-
-<script>
-(function(){
-  var btn = document.getElementById('tagcloud-toggle-btn');
-  var cloud = document.getElementById('sidebar-tagcloud');
-  if (!btn || !cloud) return;
-  var textSpan = btn.querySelector('.toggle-text');
-  var totalLabel = textSpan ? textSpan.textContent.match(/\d+/) : null;
-  var total = totalLabel ? totalLabel[0] : '';
-  btn.addEventListener('click', function(){
-    var expanded = cloud.classList.toggle('tagcloud-expanded');
-    var collapsed = cloud.classList.toggle('tagcloud-collapsed');
-    btn.classList.toggle('is-expanded', expanded);
-    if (textSpan) {
-      textSpan.textContent = expanded ? '收起' : '展开看全部 (' + total + ')';
-    }
-  });
-})();
-</script>
-
-  </div>
-</body>
-</html>
-setTimeout(bszRetry, 60000);
     }
   }, 8000);
 })();
