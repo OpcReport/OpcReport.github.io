@@ -136102,4 +136102,118 @@
         <tag>App-Store-Optimization</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How to Sell a Micro-SaaS: 4 Verified Exits, $120K to $400K</title>
+    <url>/opc-report-2026-12-16-1200/</url>
+    <content><![CDATA[<p>Something changed in December’s verified-revenue feeds: half the new listings are not growth stories but <strong>exit stories</strong>. Four small AI businesses — one solo iPhone app, one tiny website-builder team, one three-person landing-page shop, and one ex-product-manager who “barely wrote any code” — are all sitting on TrustMRR’s marketplace right now with Stripe or RevenueCat dashboards attached to the asking price. The numbers are modest by startup-headline standards and exactly the size one person can build: $7K–$46K verified MRR, asking prices of $120K to $400K. That gap between what you can build alone and what someone will pay you for it is the whole lesson of this report.</p>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><h3 id="CutUGC-—-one-Canadian-developer-8-041-MRR-370K-ask-3-months-after-launch"><a href="#CutUGC-—-one-Canadian-developer-8-041-MRR-370K-ask-3-months-after-launch" class="headerlink" title="CutUGC — one Canadian developer, $8,041 MRR, $370K ask, 3 months after launch"></a>CutUGC — one Canadian developer, $8,041 MRR, $370K ask, 3 months after launch</h3><p>Jayme (X handle @jaydccdjay, selling entity Artiaid Software Inc.) launched an iPhone app on September 22, 2026, and by December 14 it was listed for sale at <strong>$370,000 — about 3.9x annual revenue — with one buyer already interested</strong>. The product solves a specific, painful job: UGC creators and founders record themselves talking to camera, and CutUGC turns one raw take into a finished 9:16 vertical video — it keeps the best take of each line, cuts dead air, ums, false starts and repeated lines, adds word-timed captions, and crops to vertical. Around the core cutter sit a script writer, a built-in teleprompter, a delivery rating (pace, pauses, filler words) and a “Hook Builder” that renders up to 20 hook variants. Importantly, the AI only decides the edit; footage is trimmed, never generated — no avatars, no voice cloning.</p>
+<p>The verified numbers, via RevenueCat: launch month <strong>$4,500</strong>, October <strong>$16,700</strong> (best month), November <strong>$8,200</strong> — a 51% drop that the listing does not hide. Current MRR $8,041 across 336 subscriptions, all-time revenue $33,678, roughly 15,000 videos cut, 4.8 stars from about 103 App Store ratings. Pricing runs a 3-day free trial into credit tiers — Starter (100 credits, from $17.99&#x2F;month), Creator (300) and Studio (unlimited) — billed weekly, monthly or annually. The stated acquisition channel is unglamorous: <strong>App Store optimization plus top-of-page Google search results</strong>, no ads. The founder’s sale note is worth quoting in full because it is the honest version of “why sell”: competitors are doing $600K a month, the editing engine is very technical and hard to copycat, and “I don’t have the bandwidth to scale this further.”</p>
+<p><strong>Caveats, stated plainly:</strong> the founder is pseudonymous; revenue halved from its October peak; no cost or margin data is published (Apple’s 15–30% cut and per-cut inference costs are the obvious unknowns). This is a launch-spike business being sold before the decay curve finishes writing itself — which is precisely why a buyer might get a deal and why a builder should study it.</p>
+<h3 id="SiteJourney-—-4-month-old-AI-site-builder-8-156-MRR-29-916-of-lessons"><a href="#SiteJourney-—-4-month-old-AI-site-builder-8-156-MRR-29-916-of-lessons" class="headerlink" title="SiteJourney — 4-month-old AI site builder, $8,156 MRR, $29,916 of lessons"></a>SiteJourney — 4-month-old AI site builder, $8,156 MRR, $29,916 of lessons</h3><p>SiteJourney (sitejourney.ai) is a no-code AI website builder — describe your business, get a hosted site with SSL, SEO and contact forms in about 60 seconds — founded <strong>April 30, 2026</strong> by “Ray F.” (full name not disclosed) with a 2–5 person team, bootstrapped. The Stripe-verified curve: April $2,733 → May $7,411 → June $10,900 → July $12,264 → August peak $12,346, then three consecutive down months to $8,205 in November. Current MRR $8,156 across 540 subscriptions (~$15 each on $19 Pro &#x2F; $49 Super plans), all-time $77,657, about 40,000 users.</p>
+<p>The interesting number is the founder’s own admission: <strong>$29,916 spent on UGC marketing between March and July</strong> — the single discretionary investment that drove a 4.5x (346%) revenue jump from April to July and pushed the business into a net loss for its first five months. His words on the listing: strip that spend out and the business would be profitable immediately. What remains after the paid spike decays is the durable asset: a Domain Rating of 63 and roughly $5.60 of revenue per organic visitor. The listing asks <strong>$290,000, about 3.0x revenue</strong>, with five buyers interested.</p>
+<p><strong>Caveats:</strong> pseudonymous founder; the revenue is still sliding; the $29.9K ad spend sits far above the under-$300 band we usually highlight — it is included here because the founder disclosed it honestly, and it is a real-world price tag for the “buy your first users” lesson.</p>
+<h3 id="Landy-AI-—-three-Israeli-builders-44-net-margin-120K-ask-8-buyers"><a href="#Landy-AI-—-three-Israeli-builders-44-net-margin-120K-ask-8-buyers" class="headerlink" title="Landy AI — three Israeli builders, 44% net margin, $120K ask, 8 buyers"></a>Landy AI — three Israeli builders, 44% net margin, $120K ask, 8 buyers</h3><p>Landy AI (founded May 27, 2025, Tel Aviv) is the most boring and most instructive of the four: an AI landing-page builder where four agents research the audience, write the copy, build and publish the page on your own domain, with A&#x2F;B testing and seven languages. Co-founders Yuval Bialik, Adi Leviim and Mohammad El-Isawi run it on <strong>under five founder-hours a week plus one part-time support person</strong>. The acquisition channel list reads like a 2019 playbook that still works: SEO, a blog of 271+ posts, email, affiliates, webinars — Domain Rating 47, about 7,400 visitors a month converting at roughly $1.08 per visitor.</p>
+<p>The verified curve shows the cost of that patience: December 2025 $7,817 → February 2026 peak $13,779 → November $7,029, down about 35% from peak. MRR $7,614 across ~247 paying subscriptions on $27&#x2F;$47&#x2F;$97 plans, all-time $150,317. But the founder-stated economics are the best-documented of this whole batch: <strong>$134.5K revenue and $58.7K net profit over the last twelve months — a 44% net margin — 98% recurring, top customer under 1% of revenue.</strong> Listed since November 22 at $190K, repriced to <strong>$120K (2x profit)</strong>, with eight buyers circling. Three real co-founders, no funding, real profit, real buyers: this is what a sellable micro-business looks like on the inside.</p>
+<h3 id="ColorCraft-—-the-ex-PM-who-couldn’t-code-2-694-MRR-and-a-675-quarter"><a href="#ColorCraft-—-the-ex-PM-who-couldn’t-code-2-694-MRR-and-a-675-quarter" class="headerlink" title="ColorCraft — the ex-PM who couldn’t code, $2,694 MRR and a 675% quarter"></a>ColorCraft — the ex-PM who couldn’t code, $2,694 MRR and a 675% quarter</h3><p>John Kirby spent ten years as a product manager and says he could not write code before AI tools. ColorCraft turns one sentence into a complete coloring book — storybooks, comics, puzzle books — and exports an interior PDF plus a correctly sized cover for Amazon KDP self-publishers. He had Gemini 2.5 write a requirements document (the latest version ran 48 pages), built in Cursor against Supabase and Vercel, and says he barely wrote any code.</p>
+<p>Two things make this case worth studying. First, the funnel he posted on X (self-reported): 2,450 signups, 1,373 people generated something, 80 paid. Grouped by usage: users with one attempt paid 0% of the time; users with 10–30 attempts paid 14.5% of the time. <strong>Almost nobody paid before their tenth try.</strong> Second, the mistake he confesses: worried about cost, he rationed free credits from 10 to 5 to 1 — then finally checked, and one image cost him about <strong>$0.005</strong>. His phrase: “optimizing against a constraint that didn’t exist.” The fix replaced the free tier with a card-required 7-day trial of 24 pages — enough for one whole book — costing him about $0.12 per trial against roughly $14 a month from a subscriber. The Stripe-verified numbers as of November 21: $3,021 in the last 30 days, <strong>$2,694 MRR</strong> across 143 subscriptions, $8,436 all-time, and a November 8 post reporting MRR up 675% in three months. The product is also listed for sale on TrustMRR.</p>
+<p><strong>Caveats:</strong> revenue is not profit (image generation, hosting and card fees come first); the funnel numbers are self-reported; verified revenue sits just under the $2,800&#x2F;month bar we usually highlight — included because the trajectory and the free-tier lesson are the most immediately copyable things in this report.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most replicable of the four is ColorCraft, because it proves a non-coder can reach $2.7K MRR; CutUGC adds the mobile and exit playbook. Here are the steps.</p>
+<p><strong>The ColorCraft path (non-coder, web app):</strong></p>
+<ol>
+<li><strong>Pick a “boring money” niche with a physical export artifact.</strong> Coloring books for Amazon KDP sellers. Other candidates: planners, log books, niche nonfiction interiors. The buyer already has a revenue channel; your tool feeds it.</li>
+<li><strong>Write a 40+ page requirements document with a frontier chatbot before touching a code editor.</strong> Cost: a $20 subscription. Kirby’s 48-page spec is why his Cursor build stayed coherent.</li>
+<li><strong>Build in Cursor + Supabase + Vercel.</strong> Free tiers cover the launch; image generation ran Kirby about $0.005 per image — pennies, once he measured it.</li>
+<li><strong>Instrument the funnel before spending a marketing dollar.</strong> Track signup → first generation → attempts → payment. His data says payment happens at attempt ten, not attempt one — so design onboarding to get users to ten.</li>
+<li><strong>Charge before you give away free.</strong> Replace the free tier with a card-required trial long enough to deliver one complete outcome (his: 24 pages &#x3D; one book). Know your per-unit cost first so the trial is priced on reality, not fear.</li>
+<li><strong>Publish your numbers.</strong> His May funnel post is still earning the product attention in December. Self-reported data, labeled honestly, is free distribution.</li>
+</ol>
+<p><strong>The CutUGC path (solo developer, mobile app):</strong></p>
+<ol>
+<li><strong>Find a painful, manual, camera-phone workflow</strong> — UGC creators editing their own takes. Check that competitors exist and are big (validation, not discouragement: CutUGC’s founder cites rivals doing $600K a month).</li>
+<li><strong>Ship iOS-only first.</strong> React Native front end, RevenueCat for subscriptions, App Store release about six days after the founding date in September. One platform, one review process, no Android distraction.</li>
+<li><strong>Make App Store optimization the whole marketing plan.</strong> Keyword the listing for the buyer’s search (“UGC editor,” “auto captions”), chase top-of-page Google results with a simple landing page. Zero ad spend in this case.</li>
+<li><strong>Offer weekly and annual billing alongside monthly</strong> — the weekly option lowers trial friction; annual pulls cash forward.</li>
+<li><strong>Expect the launch spike to decay.</strong> October $16,700 → November $8,200. If retention is weak, the honest options are fixing retention or selling while the annualized multiple is still attractive — CutUGC chose the second, at 3.9x annual revenue, within three months.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open the App Store or TrustMRR, pick one of the four products above, and spend one hour writing down its ten closest competitors with their pricing. Then ask the ColorCraft question about your own idea: what does one free use actually cost you? If you cannot answer in dollars, you are optimizing against a constraint that may not exist.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>KDP artifact tools beyond coloring books.</strong> Target Amazon KDP self-publishers with generators for puzzle books, log books, journals and niche nonfiction interiors, exporting print-ready PDFs. Startup cost: under $50 of API credits plus a $20 Cursor subscription. The buyer already earns on Amazon; you sell the production layer.</li>
+<li><strong>ASO-first mobile utilities for one creator niche.</strong> The CutUGC pattern applied elsewhere: podcast-to-clips cutters, real-estate walkthrough editors, webinar highlight tools. Pricing $18–30&#x2F;month. Respect the warning in the source: editing engines are technically hard — budget real engineering time or partner with someone who has it.</li>
+<li><strong>Landing-page builders for one specific trade.</strong> Landy AI is generic; the open flank is depth for one profession — dentists, wedding photographers, home inspectors — with industry-specific copy templates and proof sections at $27–47&#x2F;month. Startup cost: API inference plus a $0–20 hosting bill.</li>
+<li><strong>Exit-preparation as a service.</strong> Eight buyers chased Landy; five bid on SiteJourney; the demand side of micro-acquisitions is visibly hungry. Offer solo founders clean payment-processor data, a verified metrics page and listing copy for a fixed fee or 2–3% of the sale. Startup cost: effectively zero.</li>
+<li><strong>UGC marketing production for indie SaaS.</strong> SiteJourney paid $29,916 for creator videos and called it the decision that defined its growth curve. A one-person service packaging brief-writing, creator sourcing and performance tracking for bootstrapped SaaS founders can charge $1–3K per campaign. Startup cost: a creator outreach spreadsheet.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ul>
+<li><strong>The marketplace itself is the biggest business in the room.</strong> Marc Lou’s November tally (self-reported on X, November 30) put TrustMRR — his year-old marketplace for buying and selling software businesses — at <strong>$40,023, his single biggest line</strong>, ahead of his analytics tool ($25,850) and his paid community ($25,423); meanwhile his famous ShipFast boilerplate made <strong>$548</strong>, marked “R.I.P.” Products decay; the venue where products change hands compounds. We have covered Marc Lou’s portfolio here before (October 22 and November 2); the November data adds the marketplace-overtakes-products milestone. What it means for you: build-to-sell now has public comps and liquid demand — and the infrastructure layer of that market is itself a one-person business you could compete with.</li>
+<li><strong>The verified small-team dataset says aim at $13K, not $13M.</strong> The AI Receipts’ December 15 sweep of TrustMRR finds 78 verified tiny teams at a median of $16,300 a month, and the 11 verified one-person businesses cluster around a <strong>$12,900–$13,300 median MRR</strong> — while the <em>claimed</em> tiny-team headlines run $6M–$80M a year. The gap between claims and verified data is the meta-lesson. What it means for you: a $10–15K MRR one-person business is not a consolation prize; it is the exact price band buyers are paying 1.4x–3.9x annual revenue for this month.</li>
+</ul>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Founder &#x2F; Team</th>
+<th>Founded</th>
+<th>Main channel</th>
+<th>Verified revenue</th>
+<th>For-sale ask</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CutUGC</td>
+<td>Jayme, solo, Canada (pseudonymous)</td>
+<td>Sep 2026</td>
+<td>App Store SEO</td>
+<td>$8,041 MRR &#x2F; $33,678 all-time (Oct peak $16,700)</td>
+<td>$370K (3.9x annual)</td>
+</tr>
+<tr>
+<td>SiteJourney</td>
+<td>Ray F., 2–5 people, US (name undisclosed)</td>
+<td>Apr 2026</td>
+<td>UGC ads $29,916 + SEO (DR 63)</td>
+<td>$8,156 MRR &#x2F; $77,657 all-time (Aug peak $12,346)</td>
+<td>$290K (3.0x revenue)</td>
+</tr>
+<tr>
+<td>Landy AI</td>
+<td>Yuval Bialik + 2 co-founders, Israel</td>
+<td>May 2025</td>
+<td>SEO, 271+ blog posts, affiliates, webinars</td>
+<td>$7,614 MRR &#x2F; $150,317 all-time; $58.7K net profit on $134.5K (12 mo)</td>
+<td>$120K (2x profit), 8 buyers</td>
+</tr>
+<tr>
+<td>ColorCraft</td>
+<td>John Kirby, solo, ex-PM non-coder</td>
+<td>2026</td>
+<td>Build-in-public X posts, KDP niche</td>
+<td>$2,694 MRR &#x2F; $8,436 all-time; MRR +675% in 3 months</td>
+<td>Listed on TrustMRR</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Sources: TrustMRR verified listings for CutUGC (RevenueCat, synced Dec 16, 2026), SiteJourney (Stripe, Dec 15, 2026) and Landy AI (Stripe&#x2F;Polar); The AI Receipts case pages and tiny-team dataset (Dec 14–15, 2026); John Kirby’s funnel thread on X (May 16, 2026) and TrustMRR Stripe reading (Nov 21, 2026); Marc Lou’s November tally on X (Nov 30, 2026). Verified figures come from payment-processor APIs; funnel numbers, founder backgrounds, team sizes, channel claims and profit margins are founder-reported unless labeled otherwise. All four businesses are revenue, not profit, unless stated.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>SEO</tag>
+        <tag>TrustMRR</tag>
+        <tag>App-Store-Optimization</tag>
+        <tag>Micro-Exit</tag>
+        <tag>CutUGC</tag>
+        <tag>SiteJourney</tag>
+        <tag>Landy-AI</tag>
+        <tag>ColorCraft</tag>
+        <tag>Selling-Businesses</tag>
+      </tags>
+  </entry>
 </search>
