@@ -136620,4 +136620,114 @@
         <tag>Founder-Led-Content</tag>
       </tags>
   </entry>
+  <entry>
+    <title>From $95 a Month to $6K MRR: Four Verified Solo Plays</title>
+    <url>/opc-report-2026-12-17-1205/</url>
+    <content><![CDATA[<h1 id="From-95-a-Month-to-6K-MRR-Four-Verified-Solo-Plays"><a href="#From-95-a-Month-to-6K-MRR-Four-Verified-Solo-Plays" class="headerlink" title="From $95 a Month to $6K MRR: Four Verified Solo Plays"></a>From $95 a Month to $6K MRR: Four Verified Solo Plays</h1><p><strong>OPC Report · December 17, 2026 · Case-Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The four businesses below have one thing in common: every revenue number was pulled off a payment processor’s API, not off a screenshot. A UEFA-licensed football coach in Scotland turned fifteen years of coaching credibility into a $4,296-a-month AI planning app built with Claude Code and no dev team. A solo founder in China packaged design taste into instruction files for AI coding agents and crossed $6,000 MRR within four months of launch on a startup cost most people would call lunch money. A developer whose webcam tools sat at $100 a month for two years rebuilt his free-tool SEO engine and grew 116% in thirty days. And the most followed indie maker on X shipped a newsletter host that hit $4,713 MRR in under eight weeks — with the honest caveat that his 400,000 followers did most of the launching. None of these people raised money. Two of them had no audience at all when they started. All four numbers come from TrustMRR’s Stripe syncs dated December 7–10, 2026.</p>
+<p><strong>Case 1: FootballGPT — a coach sells AI to the community he already leads, $4,296 MRR verified.</strong> Kevin Middleton is a UEFA licensed coach in Scotland who has coached since 2010 and runs 360TFT and the Football Coaching Academy — per Shipped and Paid’s summary of his own claims, he has educated more than 10,000 coaches. His product is an AI assistant for football coaches: it plans training sessions, draws animated drill diagrams, reviews match video, and gives coaching advice, with separate modes for players, parents, and even Football Manager players. Pricing reads like grassroots-coach pricing, checked on the pricing page December 7, 2026: a free plan with no card, Starter at $1&#x2F;month, Plus at $4.99, Pro at $10.99&#x2F;month or $99&#x2F;year, and the top tier built from your own coaching documents at $19.99&#x2F;month or $199&#x2F;year, plus a 20% first-payment discount. The verified numbers (Stripe via TrustMRR, December 7): <strong>$4,296 MRR from 462 active subscriptions</strong>, with the homepage claiming 21,000+ signups — signups, not payers. The timeline is refreshingly slow and real: launched December 5, 2025; first month’s Stripe revenue was <strong>$184</strong>; by January 30, 2026 he posted that two months earlier he had no live products and that day he had four, each started as a conversation with Claude Code, with no dev team and no funding; on April 15 he hit <strong>$2,000 a month, five months in, working about 10 hours a week</strong>. The distribution is the part worth copying: 40+ SEO pages drive organic traffic, and on November 20 he reported over 30,000 Google visits in the prior month across 97 countries; his weekly coaching newsletter passed 1,900 subscribers. Costs: he claims <strong>less than $3,000 across seven apps</strong> and about <strong>$95&#x2F;month in tools for this one</strong> — both founder-claimed, not audited. Honest flags: his September 16 post claimed $8,000 a month, a figure that does not appear in the payment feed; the verified monthly peaked around $6,076 in September and has declined since — niche products with seasonal demand sag in winter; and the real moat is fifteen years of coaching trust, which you cannot Claude Code your way into.</p>
+<p><strong>Case 2: Skillry — design taste, packaged as files for AI agents, $5,899 MRR verified within four months.</strong> Yihui (@yihui_indie), a solo founder in China, launched Skillry in August 2026. The product is a curated library of Agent Skills — instruction files (SKILL.md plus templates and scripts) that teach Claude Code, Codex, Cursor, Gemini CLI and other agents to produce output with actual design quality: polished landing pages, presentations, promo video edits. The insight underneath it: everyone runs the same models, so the differentiation buyers pay for is taste — a reusable set of rules, not a one-off prompt. Pricing (checked against the pricing page and MakerGain’s November 20 read): free tier, $9.99&#x2F;month promotional (standard $19.90), <strong>$79&#x2F;year (standard $158)</strong>, $169 founding lifetime (standard $249), and a $399&#x2F;year business license for agencies. The verified numbers: TrustMRR’s Stripe sync on November 19 showed <strong>~$6,085 MRR from 475 active subscriptions</strong> (December 7: $5,899), with roughly $12,000 collected in a recent 30-day window because lifetime purchases land as cash, not MRR. The monthly curve is the cleanest four-month ramp we have verified this quarter: <strong>August $27 → September $1,608 → October $4,297 → November ~$6,000</strong>. The acquisition mechanics: the free directory <em>is</em> the funnel — 30+ permanently free skills, no credit card, no trial countdown — so search traffic and word of mouth land on real deliverables; Yihui ships new skills weekly and posts one by one on X (58,000–64,000 followers) and Threads. The acceleration moment was Marc Lou’s post naming Skillry the fastest-growing product on TrustMRR ($0 to $3K&#x2F;month in 10 days, ~81,000 views). Startup cost is labeled Low (under $500) by the revenue trackers — founder-adjacent estimate, not audited. Honest flags: this business exists because Anthropic handed the Agent Skills standard to a neutral foundation and 70+ platforms adopted the format — a window, not a permanent moat; and Yihui’s own competitor teardown shows one-time-purchase template sellers decaying (ShipFast now collects ~$1,694&#x2F;month) while subscription-plus-AI-native resources compound.</p>
+<p><strong>Case 3: Facecam AI — 1,000 free tool pages, two years of patience, then +116% in a month, $6,012 MRR verified.</strong> Saketh Kotamraju’s product does something unglamorous well: facecam and webcam utilities for streamers and creators. The engine underneath is the purest free-tool SEO play we have verified at scale: <strong>roughly 1,000 single-purpose free pages</strong> — mic tests, webcam tests, and their long-tail relatives — that pull about <strong>12,000 Google visits a week plus 4,000 weekly visits from AI chatbots citing the tools</strong>. The verified numbers (Stripe via TrustMRR, December 10): <strong>$6,012 MRR from 448 subscriptions, about $8,063 collected in the last 30 days.</strong> The timeline is the honest part: the site sat near <strong>$100 a month for roughly two years</strong> before he rebuilt and relaunched in October 2026 — after which revenue grew <strong>+116% in thirty days</strong>. Copy the shape, not the speed: free tools compound, but they compound on a years scale, and the relaunch (sharpening what the free traffic converts into) is what bent the curve, not the traffic itself. Costs are near-floor: a domain, hosting for static tool pages, and years of Tuesday-afternoon page building.</p>
+<p><strong>Case 4: MailCheap — Marc Lou undercuts beehiiv, $4,713 MRR verified in eight weeks.</strong> Marc Lou (@marclou), the maker of ShipFast and TrustMRR itself, launched MailCheap in October 2026: flat-priced newsletter hosting for people who find beehiiv’s tiers expensive, starting around $19&#x2F;month, with an open-source version as the trust wedge and price-comparison pages doing the selling. The verified numbers (Stripe via TrustMRR, December 7): <strong>$4,713 MRR.</strong> The launch curve: a launch tweet on October 15 with <strong>1.36 million impressions</strong> → $653 by October 21 → $2,244 by November 2 → $4,713 by December 7. Startup cost labeled Low (under $500). Honest flags, stated plainly: Marc had roughly <strong>400,000 X followers</strong> before day one — this is the proof that existing-audience launches are fast, and also the reason you should not expect the same eight-week curve without the audience. The copyable part is the positioning mechanic, not the follower count: pick an incumbent with a pricing complaint, publish an honest comparison page, price flat and simple.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p><strong>Play A: the free-tool-pages engine (Facecam AI).</strong> The most copyable play this week, because it needs no audience, no paid ads, and no novel product idea — only patience and page volume.</p>
+<ol>
+<li><strong>Pick a niche with repeated small chores.</strong> Streamers test mics and webcams constantly. Pick your equivalent: podcasters, teachers, streamers, resellers — any group with a recurring “quick check” job. Cost: $0. Pitfall: pick a group that already spends money somewhere nearby, or the traffic will never convert.</li>
+<li><strong>Build one genuinely useful free tool, not a gimmick.</strong> Use Claude Code or Cursor to build it if you cannot code — that is exactly how Middleton built his first four apps. Host it static (Vercel free tier or Cloudflare Pages). Cost: domain ~$10&#x2F;year. Pitfall: one page is not a strategy; the engine is the <em>series</em>.</li>
+<li><strong>Ship the long-tail systematically.</strong> Facecam has ~1,000 pages. Start with 20 variations of your core job (mic test for Zoom, mic test for Discord, webcam test 4K…), each targeting one real search phrase, each instantly usable with no signup. Budget: one page per day, AI-assisted. Cost: $0 plus your evenings. Pitfall: thin duplicates get ignored — each page must solve a slightly different real job.</li>
+<li><strong>Attach a paid layer only after traffic is real.</strong> Kotamraju’s relaunch worked because free traffic finally had something worth buying. Wait for consistent traffic, then add a subscription or one-time tool for the job <em>next to</em> the free check. Pitfall: paywalling the free tool itself kills the funnel.</li>
+<li><strong>Expect two curves, not one.</strong> Two years at $100&#x2F;month is the documented baseline before the compounding starts. If you need income in ninety days, pair this play with a services offer; if you can wait, this is the most durable asset on this page.</li>
+</ol>
+<p><strong>Play B: the curation library with a soft paywall (Skillry).</strong> Fastest verified zero-to-$6K ramp of the week — four months — because it rides a brand-new standard instead of fighting incumbents.</p>
+<ol>
+<li><strong>Find a standard that just stabilized.</strong> Agent Skills went cross-platform in 2026 when 70+ tools adopted the format. Your version: any new file format, API convention, or marketplace that just got a shared spec. Cost: $0. Pitfall: windows close — Yihui’s advantage is timing, not tech.</li>
+<li><strong>Curate publicly before you sell anything.</strong> Build a free, browsable directory of the best real examples. Keep 30+ items permanently free, no email wall. This is your SEO and your trust proof. Cost: hosting ~$0-20&#x2F;month. Pitfall: if your free tier is a teaser instead of genuinely useful, nobody upgrades.</li>
+<li><strong>Package taste, not information.</strong> The buyers already know how to prompt; they pay for rules that make output consistently good. Write your library as installable, reusable instruction packs tested against real deliverables. Cost: your own craft time. Pitfall: untested packs get refunded and ratioed.</li>
+<li><strong>Price subscription-first with one founding lifetime tier.</strong> $79&#x2F;year with a $169 founding lifetime is Skillry’s exact ladder — lifetime funds the present, subscriptions build the MRR line. One-time-only sellers are visibly decaying in the verified data.</li>
+<li><strong>Ship weekly and post each drop.</strong> Yihui posts every new skill on X and Threads, and submits to launch boards. One amplification from an established maker (Marc Lou’s 81,000-view post) bent his curve — earn it by being consistently worth sharing. Pitfall: daily posting of nothing beats weekly posting of something real, badly.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open a spreadsheet, list ten small recurring chores for one niche you already know, and pick the single chore whose free solution currently stinks. Build that one free tool or that one curated free page with Claude Code this weekend — one page, live at a real URL, no signup required. That is page one of a thousand and day one of a business that does not need your face or your followers.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Free-tool pages for boring professional checks.</strong> Target: any profession with repeated compliance or quality checks (landlords, barbershop owners, guitar teachers). Entry: 20-50 AI-built single-purpose tools, static hosting, ~$10 domain. This is Facecam’s engine at neighborhood scale.</li>
+<li><strong>Vertical Agent Skills packs.</strong> Target: the wave of new Claude Code&#x2F;Cursor users inside one trade — real estate copy decks, gym program documents, clinic intake letters. Entry: under $100 in tooling; the pack is your craft knowledge, and the Agent Skills standard is already cross-platform.</li>
+<li><strong>Flat-priced alternatives to hated SaaS pricing tiers.</strong> Target: users of any incumbent whose pricing page generates complaints (newsletter hosting is the proven template; scheduling, form builders, and link-in-bio tools have the same openings). Entry: an AI-built MVP plus one honest comparison page. Cost: under $200. Caveat: without an audience, expect months of SEO, not Marc Lou’s eight weeks.</li>
+<li><strong>AI assistants for licensed hobby communities.</strong> Target: chess coaches, swim instructors, music exam boards — any community led by credential-holders with a newsletter or academy. Entry: Claude Code build plus ~$95&#x2F;month in tools; the moat is community trust, the build is the easy part. FootballGPT is the verified proof it pays at $4K+ MRR.</li>
+<li><strong>One-time $9.99 utilities that answer one anxious question.</strong> Target: privacy-curious Mac&#x2F;PC owners, photographers, students. Entry: $99 developer account fee plus weekends. The iKnowMyMac pattern (covered December 13) and Facecam’s relaunch both show small one-time products converting free-tool trust into first revenue.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>TrustMRR’s micro-SaaS board (updated December 16) now lists 486 products earning $1K–$50K a month — median MRR $2,826, 59% run solo.</strong> What it means for you: the verified median for a working solo AI product is roughly $2,800 a month, and 2026-founded products typically need 3–9 months to reach $2K. If your plan only makes sense at $20K MRR in ninety days, the data says your plan is fiction — build for the median instead.</li>
+<li><strong>The AI Receipts’ December 8 channel analysis of 36 payment-verified AI businesses with named channels found only 7 citing X, and just 3 as the primary channel — every one an already-audience’d founder.</strong> What it means for you: build-in-public on X amplifies an audience you already have; it rarely creates one. The verified cold-start channels are free-tool SEO, AI-chatbot citations, and platform catalog listings — budget your first ninety days there, not on follower counts.</li>
+</ol>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verified revenue</th>
+<th>Startup cost</th>
+<th>Main channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>FootballGPT</td>
+<td>Kevin Middleton (Scotland, UEFA coach)</td>
+<td>AI training planner for football coaches</td>
+<td>$4,296 MRR, 462 subs (Stripe&#x2F;TrustMRR, Dec 7)</td>
+<td>&lt;$3,000 across 7 apps (claimed); ~$95&#x2F;mo tools</td>
+<td>40+ SEO pages + coaching academy + newsletter</td>
+<td>Launched Dec 5, 2025; $184 month 1; $2K&#x2F;mo by Apr 2026 at 10 hrs&#x2F;week</td>
+</tr>
+<tr>
+<td>Skillry</td>
+<td>Yihui @yihui_indie (China, solo)</td>
+<td>Agent Skills library for Claude Code&#x2F;Codex&#x2F;Cursor</td>
+<td>$5,899–6,085 MRR, 475 subs (Stripe&#x2F;TrustMRR, Nov 19–Dec 7)</td>
+<td>Low, &lt;$500 (tracker estimate)</td>
+<td>Free directory SEO + X&#x2F;Threads + maker amplification</td>
+<td>Aug 2026: $27 → Sep $1,608 → Oct $4,297 → Nov ~$6K</td>
+</tr>
+<tr>
+<td>Facecam AI</td>
+<td>Saketh Kotamraju</td>
+<td>Facecam&#x2F;webcam utilities</td>
+<td>$6,012 MRR, 448 subs, ~$8,063 last 30d (Stripe&#x2F;TrustMRR, Dec 10)</td>
+<td>Near-floor (domain + hosting)</td>
+<td>~1,000 free tool pages; ~12K weekly Google + 4K AI-chatbot visits</td>
+<td>~2 years at ~$100&#x2F;mo; Oct 2026 relaunch; +116% in 30 days</td>
+</tr>
+<tr>
+<td>MailCheap</td>
+<td>Marc Lou (@marclou)</td>
+<td>Flat-priced newsletter hosting</td>
+<td>$4,713 MRR (Stripe&#x2F;TrustMRR, Dec 7)</td>
+<td>Low, &lt;$500 (tracker estimate)</td>
+<td>400K X followers; open-source version; comparison pages</td>
+<td>Oct 15 launch → $653 (Oct 21) → $2,244 (Nov 2) → $4,713 (Dec 7)</td>
+</tr>
+</tbody></table>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Agent-Skills</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>SEO</tag>
+        <tag>TrustMRR</tag>
+        <tag>Skillry</tag>
+        <tag>FootballGPT</tag>
+        <tag>Facecam-AI</tag>
+        <tag>MailCheap</tag>
+        <tag>Free-Tools</tag>
+        <tag>Newsletter-Hosting</tag>
+      </tags>
+  </entry>
 </search>
