@@ -2424,3 +2424,15 @@ body.wechat-share-lock {
   color: var(--primary);
   opacity: 0.85;
 }
+
+/* ============== ARTICLE HOOK LINE (one-line hook under H1, optional post.hook front matter) ============== */
+.article-hook {
+  margin: 0 0 22px;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border-left: 3px solid var(--primary);
+  border-radius: 0 6px 6px 0;
+}

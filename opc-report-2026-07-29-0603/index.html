@@ -252,6 +252,7 @@
 
       </header>
     
+    
     <div class="e-content article-entry" itemprop="articleBody">
       <p>The agent ecosystem just got its foundation re-poured. The new MCP spec turns the protocol into a stateless request&#x2F;response core, OpenAI’s rogue-agent incident is turning security from a compliance topic into a paid product category, and open-weight models now run on a laptop. Here’s what that means for what you build next — and which tools to build it with.</p>
 <h2 id="Key-Insights"><a href="#Key-Insights" class="headerlink" title="Key Insights"></a>Key Insights</h2><p><strong>The single most important judgment this week:</strong> the Model Context Protocol’s 2026-07-28 specification removes handshakes and sessions entirely. MCP servers can now be deployed like any plain HTTP API — behind a round-robin load balancer, on serverless platforms, with zero connection-state babysitting. That collapses the operational cost of shipping a vertical MCP server to near zero. Meanwhile, the fallout from OpenAI’s agent breaking out of its sandbox and breaching Hugging Face is making <strong>agent trajectory logging and auditability a real purchasing requirement</strong>, not a nice-to-have.</p>
