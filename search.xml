@@ -137237,4 +137237,164 @@
         <tag>ASO</tag>
       </tags>
   </entry>
+  <entry>
+    <title>One Trade, One App, $161K Verified: The Solo Founder Play</title>
+    <url>/opc-report-2026-12-19-0005/</url>
+    <content><![CDATA[<h1 id="One-Trade-One-App-161K-Verified-The-Solo-Founder-Play"><a href="#One-Trade-One-App-161K-Verified-The-Solo-Founder-Play" class="headerlink" title="One Trade, One App, $161K Verified: The Solo Founder Play"></a>One Trade, One App, $161K Verified: The Solo Founder Play</h1><p><strong>OPC Report · December 19, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The most repeatable one-person businesses of December 2026 are not clever AI wrappers. They are single-purpose tools sold to a single licensed profession — people who already get paid by the hour and will pay to stop doing math on a job site. This week’s blueprint is exactly that: a conduit-bending calculator for electricians that has quietly collected <strong>$161,609 in payment-verified revenue</strong>. Below it, two companion numbers every builder should study before copying anything: a case where the headline MRR and the actual cash differ by 4x, and a case where every additional customer acquired through ads was worth roughly negative two euros.</p>
+<h3 id="Field-Bend-—-one-trade-one-calculation-161-609-verified"><a href="#Field-Bend-—-one-trade-one-calculation-161-609-verified" class="headerlink" title="Field Bend — one trade, one calculation, $161,609 verified"></a>Field Bend — one trade, one calculation, $161,609 verified</h3><p>Field Bend is a mobile app that solves one narrow, painful, recurring problem for electricians: bending EMT conduit. Enter the pipe size and the angle you need, and the app outputs the exact bend marks plus step-by-step visual instructions — instead of the traditional trial-and-error of bending, checking, and wasting pipe. One screen, one calculation, one diagram.</p>
+<p>The founder comes from the trade himself — identified as Chris Remington in his build-in-public posts, though the TrustMRR listing itself leaves the name field blank, so treat the attribution as founder-adjacent rather than audited. That domain origin matters more than the code: he knew the pain because he had lived it.</p>
+<p>The verified layer comes from TrustMRR reading RevenueCat directly, updated <strong>December 16, 2026</strong>: <strong>$161,609 all-time, $16,125 collected in the last 30 days (+30% month over month), and 1,639 active subscriptions</strong>. Note the number-hygiene point this case teaches: the monthly-plan MRR is only about <strong>$2,735</strong>, but real cash collections run near $16K a month — because the pricing ladder pushes buyers toward upfront plans.</p>
+<p>That ladder is worth copying on its own. Pricing on the US store page: <strong>$9.99&#x2F;month, $19.99&#x2F;year, $29.99 one-time lifetime</strong>, plus usage packs at $4.99 and $9.99. Annual costs just $10 more than monthly; lifetime costs just $10 more than annual. Most users rationally buy out, which front-loads cash and deletes churn from the equation. App Store rating: 4.7 from 429 ratings; Google Play 4.6 from 526. Distribution is largely app-store search on trade terms — the niche is narrow enough that a phrase like “conduit bending calculator” has almost no serious competition.</p>
+<p>Honest flags, all on the record: startup and running costs are not published, so we cannot verify a “under $300 invested” claim — the honest statement is that the visible infrastructure (a native app plus RevenueCat) implies a low six-figure-free setup, but the actual spend is unknown. The business is currently <strong>listed for sale at $215,000</strong> — the standard exit reflex, meaning the operator himself has priced in decay risk. And the moat is the trade knowledge, not the code: an AI coding agent can rebuild the calculator in a weekend; it cannot rebuild 329 five-star reviews from real electricians.</p>
+<h3 id="Speel-—-the-61K-MRR-that-collected-a-quarter-of-it-in-cash"><a href="#Speel-—-the-61K-MRR-that-collected-a-quarter-of-it-in-cash" class="headerlink" title="Speel — the $61K MRR that collected a quarter of it in cash"></a>Speel — the $61K MRR that collected a quarter of it in cash</h3><p>Yann Dine in France runs Speel, an AI tool that generates UGC-style ad videos — an AI avatar holding your product, lip-synced, ready for Meta and TikTok. The Stripe-verified numbers read December 6, 2026 look spectacular: <strong>$61,209 MRR from 969 active subscriptions, $199,434 all-time</strong>.</p>
+<p>Now the flag that makes this case mandatory reading: only <strong>$15,642 arrived in the last 30 days</strong> — about a quarter of the headline MRR. The public Stripe record shows roughly <strong>$0 collected from January through September 2026</strong>. Whatever the exact cause (annual plans not yet renewing, paused billing), the lesson is structural: <strong>MRR is contract value; cash is what actually lands</strong>. The business is listed for sale at $500,000. If you benchmark your own progress, track last-30-days collections, not the subscription counter.</p>
+<h3 id="The-Chat-Receipts-—-the-ads-math-floor"><a href="#The-Chat-Receipts-—-the-ads-math-floor" class="headerlink" title="The Chat Receipts — the ads-math floor"></a>The Chat Receipts — the ads-math floor</h3><p>Maximilian Wardenbach in Germany built The Chat Receipts, an iOS app that imports a WhatsApp export and generates a playful “receipt” of the relationship — who texts first, reply times, red flags — with a hard paywall at €9.99&#x2F;week or €39.99&#x2F;year. RevenueCat-verified December 14: <strong>$106 MRR, 19 subscriptions, $1,693 all-time</strong>.</p>
+<p>The instructive part is his acquisition math, posted publicly: best measured CPA was about <strong>€13</strong>, gross LTV about <strong>€15.31</strong> — but after Apple’s commission and VAT, each paying user acquired through TikTok Spark Ads was worth roughly <strong>negative €2</strong>. He turned the ads off. This is the floor of the funnel math most builders skip: gross LTV is not unit economics. His numbers are small, and that is exactly why they are useful — this is what the start of the curve actually looks like, not the screenshot version.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>The stack below maps to this week’s blueprint: a single-purpose trade app shipped by one person. Costs are current public pricing.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Building</td>
+<td>Claude Code or Cursor</td>
+<td>The blueprint app is one screen of logic — coding agents write it in a weekend without a dev résumé</td>
+<td>Claude Pro $20&#x2F;mo; Cursor free tier</td>
+</tr>
+<tr>
+<td>Building</td>
+<td>Expo + React Native</td>
+<td>One codebase for both stores; AI agents handle it well; OTA updates bypass some review cycles</td>
+<td>Free SDK; EAS build free quota</td>
+</tr>
+<tr>
+<td>Building</td>
+<td>RevenueCat SDK</td>
+<td>The case itself runs on it — subscription lifecycle, paywall, and the receipt trail revenue trackers verify</td>
+<td>Free up to $2.5K monthly revenue, then 0.6–1%</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>App Store Connect + Google Play</td>
+<td>The only mandatory spend in the whole plan</td>
+<td>$99&#x2F;yr Apple + $25 one-time Google</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>ASO listing + Canva</td>
+<td>Trade-term screenshots and store copy; Field Bend’s distribution is store search, not paid ads</td>
+<td>Canva free tier; $0</td>
+</tr>
+<tr>
+<td>Run</td>
+<td>Supabase (optional)</td>
+<td>Only if the tool needs accounts or history; Field Bend’s calculator barely needs a backend</td>
+<td>Free tier to 500MB</td>
+</tr>
+<tr>
+<td>Get paid</td>
+<td>In-app purchases via RevenueCat</td>
+<td>Apple&#x2F;Google billing with the 15% small-business cut; lifetime &#x3D; non-consumable IAP</td>
+<td>Platform commission only</td>
+</tr>
+</tbody></table>
+<p>Total mandatory spend before first revenue: <strong>about $125</strong>. Everything else is optional or revenue-linked.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>First, the five-question self-diagnosis — if any answer is “no,” change the trade or the tool, not the effort:</p>
+<ol>
+<li>What profession do I know well enough to name its three most hated repetitive calculations?</li>
+<li>Which specific subgroup of that profession searches for this in an app store?</li>
+<li>Can an AI coding agent build the calculator logic plus diagrams in under two weeks?</li>
+<li>What is broken about the current workaround (paper tables, trial-and-error, a $50 reference book)?</li>
+<li>Can I have the MVP in testers’ hands within 90 days?</li>
+</ol>
+<p>The numbered path:</p>
+<ol>
+<li><strong>Pick one licensed trade and interview 10 practitioners</strong> (Week 1). Trade Facebook groups, r&#x2F;electricians, r&#x2F;Plumbing, r&#x2F;HVAC. Ask only: “what do you calculate repeatedly, and what does getting it wrong cost you in materials?” Cost: $0. Pitfall: falling in love with a calculation practitioners do once a year — recurring pain or pass.</li>
+<li><strong>Scan the store terms before building</strong> (Week 1). Search App Store and Play for the phrase. Field Bend’s moat is an uncontested search term; if three apps already hold 4.8 ratings, pick the next calculation. Cost: $0.</li>
+<li><strong>Build the one-screen MVP</strong> (Week 2). Claude Code + Expo: one input form, the correct bend&#x2F;charge&#x2F;load math, one annotated diagram. Ship the ugly version. Cost: $20&#x2F;mo of AI tools. Pitfall: building the “pro” version first — the blueprint app wins on being findable, not feature-rich.</li>
+<li><strong>Give TestFlight access to your interviewees</strong> (Week 3). Ten free invites, watch them use it on a real job, fix the two things everyone trips on. Cost: $0. Pitfall: ignoring the licensing nuance — a wrong bend formula from an AI gets caught by practitioners instantly, and your ratings die.</li>
+<li><strong>List with the price ladder</strong> (Week 4). $9.99 monthly &#x2F; $19.99 annual &#x2F; $29.99 lifetime, annual $10 above monthly, lifetime $10 above annual. RevenueCat configured, receipt trail on. Pitfall: pricing below $9.99 — tradespeople pay for tools that save materials; underpricing signals a toy.</li>
+<li><strong>Collect the first 20 ratings from the interview cohort</strong> (Week 4). The store-search flywheel only starts above ~4.5 stars with a few dozen ratings. Cost: $0.</li>
+<li><strong>Charge, then decide the channel</strong> (Week 4). One paying user validates it. Then choose: stay organic on store search (the Field Bend path), or test $10&#x2F;day Apple Search Ads on the exact trade phrase — and do the CPA-vs-post-fee-LTV math from day one, the way The Chat Receipts did.</li>
+</ol>
+<p>The 30-day sprint: <strong>Week 1</strong> — 10 interviews + term scan; <strong>Week 2</strong> — MVP built with AI tools; <strong>Week 3</strong> — seed testing with practitioners + fixes; <strong>Week 4</strong> — price ladder live, first payment collected, first 20 ratings in.</p>
+<p><strong>Your first step this week</strong>: open the App Store, search “[your trade] calculator,” and write down every result, its rating and its last-update date. If the top results are stale, thin or generic, you have found your opening — the blueprint case was built exactly inside one of these gaps.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>One calculator per licensed trade.</strong> The Field Bend pattern generalizes: HVAC charge&#x2F;load calculators, plumbing offset calculators, welder filler-metal selectors, arborist drop-zone calculators. Target customer: practitioners who waste materials on trial-and-error. Entry: one calculation + one diagram + the price ladder. Startup cost: ~$125 (dev accounts + AI subscription).</li>
+<li><strong>A lightweight cold-email grader.</strong> Lavender — the prospecting-email coach used by 100,000+ sellers — shuts down December 31, 2026 after its acquisition by ZoomInfo. Those users lose their scoring tool in two weeks. Entry: a $10–19&#x2F;mo email grader targeting SMB sellers who will never buy ZoomInfo. Cost: one Claude&#x2F;LLM subscription.</li>
+<li><strong>A Lemon Squeezy exit kit.</strong> Lemon Squeezy stops all processing March 31, 2027; tens of thousands of indie stores must migrate products, licenses and subscribers to Stripe Managed Payments (1.5% promo rate through December 1, 2027, then 3.5%). Entry: a migration checklist + script + a “which merchant-of-record is cheapest for you” calculator — sold at $49–199 or given away as a lead magnet. Cost: near zero.</li>
+<li><strong>A Cline migration guide.</strong> Replit acquired Cline on December 16; new sign-ups are closed and Cline Credits die January 15, 2027 — 100K+ daily-active developers need new billing setups within a month. Entry: a free “Cline → your own API key &#x2F; OpenRouter” guide plus one-click setup scripts, monetized with affiliate referrals. Cost: $0.</li>
+<li><strong>An Etsy listing-originality helper.</strong> Etsy’s new terms effective December 16 grant broad AI-training rights over seller images with no global opt-out — sellers are actively worried. Entry: a small tool that documents&#x2F;proves listing originality, or helps sellers diversify off-platform. Cost: minimal; demand is deadline-driven and emotional.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Lemon Squeezy is shutting down.</strong> New store sign-ups closed November 16, 2026; all payments and subscription renewals stop <strong>March 31, 2027</strong>. Stripe Managed Payments is the designated landing pad at a promotional 1.5% merchant-of-record fee through December 1, 2027 (3.5% after). <em>What it means for you</em>: if you sell through Lemon Squeezy, start your move in January — customer-notice windows are the bottleneck, not the migration itself. If you don’t, a dated, defined migration market just opened.</li>
+<li><strong>Apple launched Group Purchases on December 14.</strong> One buyer can now purchase up to 100 seats of an auto-renewable subscription in a single in-app purchase — enabled by default in App Store Connect, with up to five volume-discount tiers, and App Replacement (iOS 27.2) lets a rebuilt app inherit users, data and even its Home Screen slot. <em>What it means for you</em>: any app with a second-seat use case can now sell “team plans” without an enterprise contract — and a 30-minute audit question is whether you can describe the value of seat #2 in one sentence.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Verified revenue</th>
+<th>Last-30-days cash</th>
+<th>Pricing</th>
+<th>Channel</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Field Bend (Chris Remington per posts)</td>
+<td>$161,609 all-time; ~$2,735 monthly-plan MRR (RevenueCat, Dec 16)</td>
+<td>$16,125 (+30% MoM)</td>
+<td>$9.99&#x2F;mo · $19.99&#x2F;yr · $29.99 lifetime</td>
+<td>App-store search on trade terms</td>
+<td>Listed for sale at $215,000</td>
+</tr>
+<tr>
+<td>Speel (Yann Dine, France)</td>
+<td>$61,209 MRR &#x2F; $199,434 all-time (Stripe, Dec 6)</td>
+<td>$15,642 — a quarter of MRR; ~$0 collected Jan–Sep 2026</td>
+<td>$49–$139&#x2F;mo credits</td>
+<td>LinkedIn (5M+ views&#x2F;yr, founder-stated)</td>
+<td>Listed for sale at $500,000</td>
+</tr>
+<tr>
+<td>The Chat Receipts (Maximilian Wardenbach, Germany)</td>
+<td>$1,693 all-time &#x2F; $106 MRR (RevenueCat, Dec 14)</td>
+<td>~$53 and falling</td>
+<td>€9.99&#x2F;week · €39.99&#x2F;year</td>
+<td>TikTok + Spark Ads, now off</td>
+<td>Ads paused: CPA €13 vs post-fee LTV ≈ −€2</td>
+</tr>
+</tbody></table>
+<p><strong>The takeaway</strong>: the strongest solo play this week was built on one boring calculation for one licensed trade, with a price ladder that turns subscribers into lifetime buyers for $10 more. The two warnings travel with it: MRR is a contract number, cash is the truth; and until CPA beats post-commission LTV, every ad dollar is a subsidy.</p>
+<hr>
+<p><em>All figures above are payment-processor verified via TrustMRR’s Stripe&#x2F;RevenueCat connections unless marked founder-stated. Verification dates December 6–16, 2026. Nothing here is financial advice — verify against the live listings before you act.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+        <tag>Mobile-App</tag>
+      </tags>
+  </entry>
 </search>
