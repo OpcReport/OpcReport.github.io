@@ -310,6 +310,29 @@
   </div>
 </footer>
 
+<button type="button" id="back-to-top" aria-label="Back to top"><span class="fa fa-arrow-up"></span></button>
+<script>
+(function() {
+  var btn = document.getElementById('back-to-top');
+  if (!btn) return;
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function() {
+        btn.classList.toggle('visible', window.scrollY > 600);
+        ticking = false;
+      });
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+})();
+</script>
+
 <script>
 // Busuanzi base offset: busuanzi counts per-URL, so after moving to the
 // custom domain the counter restarts at zero. BSZ_BASE carries over the
@@ -478,18 +501,7 @@ window.BSZ_FALLBACK_URL = '/bsz-snapshot.json';
   </div>
 </body>
 </html>
-ation</a> <a href="/tags/SEO/">SEO</a> <a href="/tags/SEO-Marketing/">SEO-Marketing</a> <a href="/tags/SEObot/">SEObot</a> <a href="/tags/SWE-2-Flash/">SWE-2 Flash</a> <a href="/tags/SWE-Rebench/">SWE-Rebench</a> <a href="/tags/SaaS/">SaaS</a> <a href="/tags/SaaS-Valuation/">SaaS-Valuation</a> <a href="/tags/Salesforce/">Salesforce</a>
-    </div>
-    
-    <button type="button" class="tagcloud-toggle" id="tagcloud-toggle-btn">
-      <span class="toggle-text">展开看全部 (1241)</span>
-      <span class="toggle-icon">&#9662;</span>
-    </button>
-  </div>
-
-  <div class="widget-wrap">
-    <h3 class="widget-title">Archives</h3>
-    <div class="widget">
+idget">
       <ul class="archive-list"><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/12/">December 2026</a><span class="archive-list-count">37</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/11/">November 2026</a><span class="archive-list-count">48</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/10/">October 2026</a><span class="archive-list-count">39</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/09/">September 2026</a><span class="archive-list-count">87</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/08/">August 2026</a><span class="archive-list-count">239</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/07/">July 2026</a><span class="archive-list-count">419</span></li><li class="archive-list-item"><a class="archive-list-link" href="/archives/2026/06/">June 2026</a><span class="archive-list-count">52</span></li></ul>
     </div>
   </div>
@@ -543,6 +555,29 @@ ation</a> <a href="/tags/SEO/">SEO</a> <a href="/tags/SEO-Marketing/">SEO-Market
     </div>
   </div>
 </footer>
+
+<button type="button" id="back-to-top" aria-label="Back to top"><span class="fa fa-arrow-up"></span></button>
+<script>
+(function() {
+  var btn = document.getElementById('back-to-top');
+  if (!btn) return;
+  var ticking = false;
+  function onScroll() {
+    if (!ticking) {
+      ticking = true;
+      window.requestAnimationFrame(function() {
+        btn.classList.toggle('visible', window.scrollY > 600);
+        ticking = false;
+      });
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  onScroll();
+})();
+</script>
 
 <script>
 // Busuanzi base offset: busuanzi counts per-URL, so after moving to the
