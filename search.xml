@@ -136843,4 +136843,181 @@
         <tag>Android-First</tag>
       </tags>
   </entry>
+  <entry>
+    <title>From $250 to $13K a Month: Three Solo Plays You Can Copy</title>
+    <url>/opc-report-2026-12-18-1200/</url>
+    <content><![CDATA[<h1 id="From-250-to-13K-a-Month-Three-Solo-Plays-You-Can-Copy"><a href="#From-250-to-13K-a-Month-Three-Solo-Plays-You-Can-Copy" class="headerlink" title="From $250 to $13K a Month: Three Solo Plays You Can Copy"></a>From $250 to $13K a Month: Three Solo Plays You Can Copy</h1><p><strong>OPC Report · December 18, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The expensive myth in solo entrepreneurship is that you need either a software product or a warehouse. This week’s blueprint is three named (or honestly anonymous) counterexamples built in the last six weeks of 2026. A Paris-based indie furniture seller launched a store with <strong>exactly five products, no inventory, and supplier-fulfilled shipping</strong> — and crossed <strong>$13,751 in Stripe-verified orders inside five weeks</strong>, at a disclosed 29% margin. A self-described non-coder who spent nine years fighting Dragon NaturallySpeaking built its AI replacement with a vibe-coding tool, outsourced only the payments and auth wiring for <strong>about $250</strong>, and now runs a TrustMRR-listed business valued around <strong>$72,000</strong> — with revenue honestly reported at roughly $1,426 a month and declining. And a solo founder in architecture rendering sells the <em>same kind</em> of AI image edits consumers pay $12 a month for to professional studios at an ARPU of <strong>$45.14 — 3.8 times higher — with a Stripe-verified $4,659 MRR</strong>. None of the three invented a model. Each picked a buyer whose job, home, or reputation makes the output expensive — and priced accordingly.</p>
+<p><strong>Main case: Bemoa Home — five SKUs, zero inventory, $13.8K in one verified month.</strong> The founder is unnamed — TrustMRR and Semrush-linked trackers list it as an “Indie Founder &#x2F; Indie Team” based in Paris — and that anonymity is worth stating up front rather than hiding. What is verified is the money: Stripe-verified through TrustMRR, the store’s last-30-day revenue hit <strong>$13,751</strong> as of the December 14, 2026 snapshot, with lifetime revenue nearly identical (<strong>$13,752</strong>) — meaning almost all of it happened in the last month. The ramp, from recorded observations: <strong>$1.12 on November 9, still $1.12 on November 30, $6,055 on December 7, $13,224 on December 14.</strong> Profit margin is disclosed at <strong>29%</strong>. The store itself is aggressively narrow: five modular sofa and armchair pieces inspired by 1970s design, priced <strong>€339 to €1,790</strong>, thirteen fabric colors, a foam-structure build with no wooden frame, and stain-resistant fabric. Everything operationally heavy is outsourced: <strong>orders are fulfilled by the supplier, so there is no inventory to hold</strong> — the classic dropship shape, executed on Shopify in six languages with <strong>Klarna pay-in-3</strong> to soften the price points. Distribution is paid and social, not SEO: the founder tags <strong>Facebook, Instagram, Meta Ads, and Pinterest</strong> as channels, and the site’s authority score is a comically low DR 2 — proof the ads carry the store, not search. Honest flags: five weeks of data is a spark, not a track record; the $13.8K is gross order revenue, not take-home (29% margin applies); ad spend is undisclosed, so true net profit is unknown; and VibeCrowd’s project page currently marks it <strong>“for sale”</strong> — which is either a fast flip or a warning sign, depending on how much you trust a one-month curve.</p>
+<p><strong>The no-code case: Dictation Daddy — a $250 outsourcing budget and a nine-year grudge.</strong> George Lampro is not a developer. He is, however, the perfect customer who became the builder: he used Dragon NaturallySpeaking professionally from <strong>2015 to 2024</strong>, and when he upgraded computers in 2024, facing weeks of voice retraining, he looked for alternatives — found modern AI dictation beat Dragon’s 95–97% trained accuracy at <strong>98–99% with zero training</strong> — and built Dictation Daddy himself. The build path is the part worth copying: he prototyped with <strong>Rork</strong> (an AI app builder), then deliberately shrank the outsourcing scope to just two concrete tasks — <strong>payment and authentication integration — for about $250</strong>. The product types wherever your cursor is: Word, Outlook, Gmail, Clio, any browser field, on Mac, Windows, Android and a Chrome extension, with medical and legal terminology working from day one. Pricing is <strong>$144&#x2F;year or $20&#x2F;month after the first 100 free dictations</strong> (no credit card), with HIPAA and SOC 2 options on request for enterprise. As of December 13, 2026, TrustMRR listed the business at roughly <strong>$72,000</strong> with payment-verified revenue. The honest flag comes first: TrustMRR’s verified monthly revenue <strong>declined from September to November, landing around $1,426</strong> — well below this publication’s $2,800 line. We include it for the distribution engine, not the revenue level: Lampro runs a genuinely disciplined <strong>SEO comparison-page machine</strong> — “best dictation software,” “Dragon Legal alternatives,” “Typeless alternatives,” a legal-specific page — with dated price rechecks (“prices rechecked on 12 December 2026”) and explicit “we’re biased, we built it” disclosures that read as trust-building rather than manipulation. The crowded category (Wispr Flow, Superwhisper, Aqua Voice all competing) explains the decline; the compounding content asset is what survives it.</p>
+<p><strong>The professional-pricing case: Archifruits — same AI images, 3.8x the ARPU.</strong> Fatih Ekşi, of Blick3d, Inc., comes from architecture rendering, and Archifruits.ai is built around how that profession actually works: a designer marks the surfaces on a rendering, uploads a sample photo (a façade brick, a finish), and the AI applies that material only where marked — with per-frame billing for batch revisions, because a client review round means looking at the same wall from three angles. The numbers, from a Stripe-connected TrustMRR snapshot on November 29, 2026: <strong>$4,659 MRR, 105 active subscriptions, $3,434 in the last 30 days, $76,908 cumulative.</strong> Pricing is credit-based at <strong>$19, $69, and $169 a month</strong> — and the resulting ARPU of <strong>$45.14 is 3.8x what consumer room-redesign apps charge</strong> (House Goals sits at $11.99 with a bigger subscriber count). The unit economics tell the story: Archifruits’ effective per-image cost inside its tiers runs as low as <strong>$0.065–$0.076</strong>, while the same broad capability, sold per-image to real-estate agents by Refined Listings, reaches <strong>$8.30–$16.00 per image</strong>. Honest flags: expenses are not disclosed, the snapshot doesn’t break out the architecture tool’s revenue from the platform’s other tools, and 105 subscribers is a small base where a few studio accounts moving would swing the numbers.</p>
+<p>The pattern across all three: nobody competed on raw capability. Bemoa sells a sofa decision people were already pricing against €1,790 showroom pieces — just cheaper to hold. Lampro sells escape from a $500 legacy tool he suffered with for nine years. Ekşi sells output that goes in front of a paying client. The buyer’s stakes set the price; the AI just collapsed the build cost.</p>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Rork (prototype) + targeted outsourcing</td>
+<td>Lampro built 90% himself with an AI app builder, then paid ~$250 once for Stripe&#x2F;auth wiring — the only two things he couldn’t afford to get wrong</td>
+<td>Free tier + ~$250 one-time</td>
+</tr>
+<tr>
+<td>Build &amp; generate (alt)</td>
+<td>Claude Code &#x2F; Cursor</td>
+<td>The agent-built route if you can read code at all; Hirsch-style solo app development</td>
+<td>$15–200&#x2F;mo</td>
+</tr>
+<tr>
+<td>Storefront</td>
+<td>Shopify, 6 languages</td>
+<td>Bemoa runs the entire store on it; multi-language checkout from day one for a European audience</td>
+<td>~$39&#x2F;mo</td>
+</tr>
+<tr>
+<td>Fulfillment</td>
+<td>Supplier dropship (no inventory)</td>
+<td>Five SKUs, supplier ships direct — the entire reason a one-person team can sell physical furniture</td>
+<td>$0 fixed; margin cost per order</td>
+</tr>
+<tr>
+<td>Payments (store)</td>
+<td>Stripe + Klarna pay-in-3</td>
+<td>Klarna splits €339–€1,790 into three no-fee installments — a conversion lever at these price points</td>
+<td>Per-transaction fees</td>
+</tr>
+<tr>
+<td>Payments (SaaS)</td>
+<td>Stripe + credits billing</td>
+<td>Archifruits meters by credits with per-frame billing; TrustMRR reads the same Stripe account for public verification</td>
+<td>Standard Stripe fees</td>
+</tr>
+<tr>
+<td>Verification &amp; exit</td>
+<td>TrustMRR (read-only Stripe key)</td>
+<td>Verifies revenue publicly, powers the ~$72K listing on Dictation Daddy — the payment history becomes an asset</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Comparison-page SEO engine</td>
+<td>Lampro’s dated, disclosed comparison pages target people actively searching to switch tools; compounds while ads don’t</td>
+<td>$0 + writing time</td>
+</tr>
+<tr>
+<td>Paid distribution</td>
+<td>Meta Ads + Pinterest</td>
+<td>Bemoa’s founder-tagged channels; Pinterest is intent-heavy for furniture; ads carry a DR-2 site with zero SEO</td>
+<td>Start $10–20&#x2F;day, scale on ROAS</td>
+</tr>
+<tr>
+<td>Compliance option</td>
+<td>HIPAA &#x2F; SOC 2 on request</td>
+<td>Dictation Daddy offers them for enterprise — a solo operator answering procurement questions doctors and lawyers actually ask</td>
+<td>Deferred until asked</td>
+</tr>
+</tbody></table>
+<p>The pattern: the fixed cost floor here is roughly <strong>$250 once plus under $100 a month</strong> — under the $300 bar this publication uses for “small and beautiful” — before any ad spend. Everything above it was revenue-funded or per-order.</p>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p><strong>The 5-question self-check before you start:</strong></p>
+<ol>
+<li>Which buyer’s job, home, or client relationship makes this output expensive — and are they a professional (4x ARPU) or a consumer? (Ekşi sells to studios; House Goals sells to homeowners; same capability, different price.)</li>
+<li>Am I — or can I become — the frustrated power user of a legacy tool with a $500+ price tag and a known pain story? (Nine years of Dragon became both the product spec and the credibility.)</li>
+<li>Can the physical version run with five SKUs and supplier-fulfilled shipping, so my only jobs are marketing and margins? (Bemoa’s entire ops layer is one Shopify store.)</li>
+<li>What is the single scope I can outsource for under $300 — and is it payments&#x2F;auth, the two things that must not break?</li>
+<li>Will my distribution still exist in six months — compounding comparison pages, or a paid channel I must feed weekly?</li>
+</ol>
+<p><strong>The 30-day sprint:</strong></p>
+<ol>
+<li><strong>Week 1 — Pick the buyer before the product, and interview 10 of them.</strong> If you’re going pro (Archifruits shape), find the profession whose deliverables go in front of clients: architects, real-estate agents, lawyers, clinicians. Learn their revision loops — that’s where per-frame billing came from. If physical (Bemoa shape), pick a design niche with showroom-level price anchors (€339+ modular furniture, custom storage, garden structures) and confirm a supplier who dropships. Cost: $0. Pitfall: picking “consumers who like pretty rooms” instead of “professionals whose client meetings depend on the image.”</li>
+<li><strong>Week 2 — Build the narrowest version: one job, done in the buyer’s workflow.</strong> Lampro’s app types <em>wherever the cursor already is</em> — no new destination to learn. Ekşi’s tool only edits marked surfaces. On the physical side, five products, not fifty. Prototype with Rork&#x2F;Claude Code; outsource only payments and auth (~$250). Budget: subscription ($15–200) + one-time outsourcing — under $300 total. Pitfall: building a platform. Every case here shipped a wedge.</li>
+<li><strong>Week 3 — Seed it where the buying decision already happens, and charge from day one.</strong> For pro tools: the niche’s own communities and a first comparison page (“X vs the legacy tool”) with dated prices and a bias disclosure. For physical: Meta&#x2F;Pinterest ads at $10–20&#x2F;day on the strongest single creative — Bemoa scaled from $1.12 to $6K in one week on this shape. Klarna-style installments soften anything over €300. Cost: $0 organic + $150–500 ads. Pitfall: launching on Product Hunt first — none of these three did.</li>
+<li><strong>Week 4 — Read the numbers, make the pricing call, and wire verification in.</strong> Connect your payment platform to TrustMRR with a read-only key from day one — Lampro’s $72K listing and the micro-exit market (see Signals) both price verified history. Decide buyer-type pricing: pro seats at 4x consumer, or credits for client-facing volume. Even one paying studio or one fulfilled sofa order validates the wedge. Pitfall: hiding your numbers — verification is now the asset, not the brag.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open TrustMRR, filter the verified list by category, and pick ten products selling to <em>professionals</em> — then find the one legacy tool their whole workflow still depends on. Write down its price, its loudest complaint, and the last time it failed them. That complaint is your product spec, and its price tag is your pricing ceiling.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Five-SKU no-inventory D2C in a design niche with showroom anchors.</strong> Target: EU&#x2F;US buyers of modular sofas, custom shelving, outdoor modules — anything retailing €339–€1,790. Entry: Shopify + supplier dropship + Meta&#x2F;Pinterest ads from $10&#x2F;day. Bemoa’s shape: $13.8K verified month one, 29% margin, DR 2 site.</li>
+<li><strong>The legacy-tool replacement app, built by its own victim.</strong> Target: users of aging $500–$800 professional tools (dictation, PDF workflows, CAD viewers, transcription) where AI now beats the incumbent on accuracy. Entry: Rork&#x2F;Claude Code + ~$250 outsourced Stripe&#x2F;auth. Dictation Daddy proves the credibility play; the honest flag is that crowded categories bleed — your comparison-page engine is the moat, not the app.</li>
+<li><strong>Pro-priced AI output tools (the 3.8x ARPU tier).</strong> Target: architects, agents, lawyers — buyers whose output faces clients. Entry: image&#x2F;vision API + workflow-specific controls (marked surfaces, per-frame billing). Archifruits’ $45.14 ARPU vs $11.99 consumer is the whole pitch.</li>
+<li><strong>Dated, disclosed comparison-page engine for a niche you know.</strong> Target: any software category with 5+ alternatives and switching intent. Entry: one site, ten pages, price-recheck dates and bias disclosures. Sell nothing at first; let it compound like Lampro’s, or run it as a service for vendors at $300–500&#x2F;page.</li>
+<li><strong>Verified-history housekeeping as an exit-prep discipline.</strong> Not a product — a habit: read-only Stripe keys connected publicly, ad spend and organic traffic tracked in separate ledgers so neither masks the other. The micro-exit market now checks both, and a clean history is worth a multiple of the effort.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>Verified revenue has become the currency of micro-exits — and diligence has caught up with fake growth.</strong> TrustMRR now tracks roughly <strong>$2 billion</strong> in payment-provider-verified revenue across 15,000+ founders, 3,000+ listed businesses and 10,000+ registered acquirers; ExitBid has integrated TrustMRR verification directly into its listing form, and Acquire.com’s CEO says pre-revenue products have gotten “less interesting” to buyers precisely because software is now easy to rebuild. The cautionary detail matters more: in one 2026 deal, <strong>rising ad spend hid a 50% drop in organic traffic</strong>, and Flippa content-site deals fell 39% in H1 2026 as buyers wised up. What it means for you: your Stripe history is no longer a brag, it’s a balance-sheet asset — connect verification early, keep acquisition costs and organic traffic in separate records, and remember that a business that runs without you (Bemoa’s supplier-fulfilled ops, Lampro’s compounding pages) is the thing buyers actually pay for.</p>
+<p><strong>The same AI output sells for a 246x price spread depending on who’s buying it.</strong> A December 2 analysis of six payment-verified space-editing products on TrustMRR found per-image prices from <strong>$0.065</strong> (Archifruits’ Pro tier, architects in volume) to <strong>$16.00</strong> (Refined Listings’ pay-as-you-go, real-estate agents unlocking a single staged photo) — a 246.2x spread on essentially the same underlying generation capability, with professional ARPU (Archifruits $45.14, OmniRoom $40.09) running about 4x consumer (House Goals $11.99). What it means for you: the model is a commodity; the buyer’s purpose is the pricing power. Before building anything generative, decide whether you’re selling it to someone batching 1,000 renders or someone closing a €300,000 listing — and price that decision, not the compute.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product &amp; pricing</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Fixed cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Bemoa Home</td>
+<td>Unnamed indie founder&#x2F;team (Paris)</td>
+<td>70s modular sofas, 5 SKUs, €339–€1,790, Klarna pay-in-3, supplier dropship, 6 languages</td>
+<td>Stripe-verified via TrustMRR (Dec 14, 2026); margin disclosed</td>
+<td>$13,751 last 30 days; 29% margin; lifetime ≈ $13.8K; ramp $1.12 → $6,055 → $13,224 in 5 weeks</td>
+<td>Launched Nov 2026; $13K month by Dec 14</td>
+<td>Meta Ads + Facebook, Instagram, Pinterest (founder-tagged); DR 2, no SEO</td>
+<td>Shopify ~$39&#x2F;mo; ad spend undisclosed; listed for sale</td>
+</tr>
+<tr>
+<td>Dictation Daddy</td>
+<td>George Lampro (solo, self-described non-coder)</td>
+<td>AI dictation into any cursor field, Mac&#x2F;Win&#x2F;Android&#x2F;Chrome; $144&#x2F;yr or $20&#x2F;mo after 100 free dictations; HIPAA&#x2F;SOC2 on request</td>
+<td>TrustMRR-verified listing ~$72K (Dec 13, 2026); monthly revenue public</td>
+<td>~$1,426&#x2F;mo Nov 2026, declining Sep→Nov — below $2.8K line, included for the engine, not the level</td>
+<td>Dragon user 2015–2024; Rork prototype + ~$250 outsourced Stripe&#x2F;auth; shipping 2026</td>
+<td>SEO comparison pages (“best dictation software”, Dragon&#x2F;Typeless alternatives) with dated price rechecks</td>
+<td>~$250 one-time + subscription tooling</td>
+</tr>
+<tr>
+<td>Archifruits.ai</td>
+<td>Fatih Ekşi (Blick3d, Inc., solo-registered)</td>
+<td>AI material application on marked rendering surfaces; per-frame billing; credits at $19&#x2F;$69&#x2F;$169 monthly</td>
+<td>Stripe-connected TrustMRR snapshot (Nov 29, 2026)</td>
+<td>$4,659 MRR; 105 subs; $3,434 last 30 days; $76,908 cumulative; ARPU $45.14 (3.8x consumer)</td>
+<td>Listed on TrustMRR since at least mid-2026; platform includes image&#x2F;video tools</td>
+<td>Professional niche: architects’ revision workflows; 4x consumer ARPU positioning</td>
+<td>Credit&#x2F;subscription infra; expenses not disclosed</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: a five-product store with no warehouse out-earned most software in one verified month; a non-coder with a $250 budget and a nine-year grudge built an asset a marketplace prices at $72K; and the same AI image sells for sixteen dollars or seven cents depending on whose client is waiting. Your move this week: pick the buyer with expensive stakes, then price their stakes — not your compute.</p>
+<p>Sources: NeewP growth leaderboard and Bemoa Home product dossier (TrustMRR-verified $13,751&#x2F;30d, founder-tagged channels, DR 2; synced December 16–17, 2026); VibeCrowd Bemoa Home project page (December 15, 2026 — revenue observation history $1.12 → $13,224, 29% margin, Paris base, supplier fulfillment, “for sale” flag); Dictation Daddy official blog pages (“What Dictation Daddy Actually Is,” “Best Dictation Software 2026,” legal-dictation comparison — vendor pages checked December 6 and prices rechecked December 12, 2026); MakerGain entry on Dictation Daddy (December 11, 2026 — Rork prototype and ~$250 outsourced payment&#x2F;auth integration); MakerGain TrustMRR listing note for Dictation Daddy (December 13, 2026, ~US$72,000 listing, Sep→Nov revenue decline to ~US$1,426); MakerGain Archifruits profile (TrustMRR Stripe snapshot November 29, 2026 — $4,659 MRR, 105 subs, $76,908 cumulative; Blick3d, Inc. &#x2F; Fatih Ekşi attribution); NeoDrop analysis “the same AI image sold at a 246x price spread” (December 2, 2026 — six TrustMRR-verified space-editing products, ARPU and per-image calculations); wqu.guru micro-PE briefing (TrustMRR $2B tracked, ExitBid integration, Acquire.com CEO quote, ad-spend-masking-organic-drop deal, Flippa content-site deals −39% H1 2026).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>No-Code</tag>
+        <tag>Vibe-Coding</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>SEO</tag>
+        <tag>TrustMRR</tag>
+        <tag>Copy-This</tag>
+        <tag>Bemoa-Home</tag>
+        <tag>Dictation-Daddy</tag>
+        <tag>Archifruits</tag>
+        <tag>Ecommerce</tag>
+        <tag>Comparison-Pages</tag>
+        <tag>Professional-Pricing</tag>
+      </tags>
+  </entry>
 </search>
