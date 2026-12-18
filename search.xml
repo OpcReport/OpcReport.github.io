@@ -137126,4 +137126,115 @@
         <tag>Anxiety-App</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Earn $3K-$13K MRR From Tiny Audiences</title>
+    <url>/opc-report-2026-12-18-2000/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Earn-3K-13K-MRR-From-Tiny-Audiences"><a href="#How-Solo-Founders-Earn-3K-13K-MRR-From-Tiny-Audiences" class="headerlink" title="How Solo Founders Earn $3K-$13K MRR From Tiny Audiences"></a>How Solo Founders Earn $3K-$13K MRR From Tiny Audiences</h1><p><strong>OPC Report · December 18, 2026 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The internet keeps telling you that you need a big audience before anything you sell will move. December’s verified ledgers say the opposite. A sprint-training app run by two college athletes monetizes roughly <strong>50,000 users into $144,149 in nine months</strong> — RevenueCat-verified — on a search term almost no competitor bothered to claim. A caption tool built for one language niche crossed <strong>$3,033 in Stripe-verified MRR</strong> serving about <strong>260 users</strong>, because its founder already owned the tiny audience that needed it. And a laid-off marketing executive in Japan publishes ¥1.2 million a month — about <strong>$8,000</strong> — where the twist is that her nine shipped apps have earned just ¥500,000 <em>cumulative</em>; the content about building them is the actual business. None of these founders raised money. Two of the three had audiences you could fit in a single lecture hall. Every number below carries its proof level and its caveats.</p>
+<h3 id="3AK-Sprinting-—-two-college-athletes-one-search-term-13-347-verified-MRR"><a href="#3AK-Sprinting-—-two-college-athletes-one-search-term-13-347-verified-MRR" class="headerlink" title="3AK Sprinting — two college athletes, one search term, $13,347 verified MRR"></a>3AK Sprinting — two college athletes, one search term, $13,347 verified MRR</h3><p>Christian Rac and Braylin Byrd are college sprinters in Texas with about 150,000 Instagram followers between them. When they searched the App Store for a track-and-field training app — the sport they lived every day — they found nothing. Strava and Nike Run Club are built for joggers; sprinters, hurdlers and jumpers train differently. They built 3AK Sprinting with a no-code AI app builder and launched it on <strong>December 15, 2025</strong>.</p>
+<p>The verified layer, from TrustMRR’s RevenueCat connection, read <strong>September 27, 2026</strong>: <strong>$13,347 MRR, $20,958 in the last 30 days, $144,149 all-time, 3,756 paid subscriptions, roughly 50,000 users</strong>. An October 12 re-read put lifetime sales at $162,777 with $14,367 MRR from 4,283 subscriptions before the public listing came down. The App Store shows a 4.8&#x2F;5 rating from 1,917 ratings as of late September.</p>
+<p>The economics are worth studying as much as the headline. Divide MRR by subscriptions and you get about <strong>$3.55 per subscriber per month</strong> — deliberately cheap: $10&#x2F;month or <strong>$30&#x2F;year, roughly half</strong> what fitness apps typically charge. That low price only works because paid acquisition is modest — <strong>$50 to $100 a day on Meta ads, about 11-22% of MRR</strong> — and the App Store search term “sprint training plan” faces almost no competition. The listing itself tells you who is really buying: not competitive athletes, but time-poor people who want fitness fast — “never sprinted? perfect.” The narrow phrase is the distribution; the broad demand behind it is the money.</p>
+<p>Honest flags, all on the record. The “almost entirely organic” framing sits next to $1,500-$3,000 a month of ad spend. Gross margin of ~80% is founder-stated, not audited. The founders listed the app for sale in June 2026 at <strong>$350,000</strong> — for an app nine months old, that is the exit reflex this publication keeps flagging, and it means the operators themselves priced in decay risk. Most instructive: the sequel, <strong>3AK Football (launched February 18, 2026), has 13 App Store ratings</strong> — orders of magnitude below the first app. Whatever made 3AK work, the second attempt did not automatically inherit it. The first app picked a search term; the second picked a sport. Terms convert; sports do not, by themselves.</p>
+<h3 id="Harmar-AI-—-260-users-one-failure-mode-3-033-Stripe-verified-MRR"><a href="#Harmar-AI-—-260-users-one-failure-mode-3-033-Stripe-verified-MRR" class="headerlink" title="Harmar AI — 260 users, one failure mode, $3,033 Stripe-verified MRR"></a>Harmar AI — 260 users, one failure mode, $3,033 Stripe-verified MRR</h3><p>Aram is a solo founder in Yerevan, Armenia, with seven years of Upwork freelancing and an Amazon FBA brand behind him. He had spent years publishing AI lessons <strong>in Armenian</strong> on YouTube and Instagram, plus an Armenian-language AI newsletter. When his audience kept hitting the same wall — caption tools garble speech that switches language mid-sentence — he built the fix. Harmar AI, founded <strong>June 2026</strong>, turns a video into subtitles in 55+ languages, and its wedge is the exact moment every rival fails: a speaker code-switching mid-sentence, with each word captioned in its own alphabet. No outbound sales; the audience asked for the tool.</p>
+<p>The verified numbers, Stripe via TrustMRR, <strong>December 7, 2026</strong>: <strong>$3,033 MRR from 232 active subscriptions</strong> (about $13 ARPU), <strong>$27,724 all-time</strong>. The ramp is refreshingly ordinary: <strong>$789 the first month, $1,413 in July, $1,638 in August</strong>, a record $3,546 in October, a dip to ~$3,145 in November, and roughly flat since. Pricing is minute-metered — free 5 minutes monthly, then $8.99, $16.99 and $27.99 — so heavy posters pay overage at $0.14 a minute without a tier jump.</p>
+<p>ProofOfIncomeAI’s repeat-difficulty score is <strong>4&#x2F;10</strong>, and that is the honest part: the AI plumbing is table stakes. The un-copied asset is the audience in a language the big tools ignore. The wedge — own one failure mode completely rather than match everyone feature-for-feature — cost nothing but attention to what a specific community complains about.</p>
+<h3 id="Lily-—-the-apps-earn-¥500K-total-the-teaching-earns-¥1-2M-a-month"><a href="#Lily-—-the-apps-earn-¥500K-total-the-teaching-earns-¥1-2M-a-month" class="headerlink" title="Lily — the apps earn ¥500K total; the teaching earns ¥1.2M a month"></a>Lily — the apps earn ¥500K total; the teaching earns ¥1.2M a month</h3><p>Lily (@bokuwalily) is a former CMO in Japan who led a 50-person marketing organization before being laid off in January 2026. She had never written code. Eighteen days after leaving, her first iOS app — a household-budget logger she built by instructing Claude and pasting SwiftUI code into Xcode — was live. Her first-day downloads: <strong>3, friends and family</strong>. For three months, sales were zero while she posted daily to X chasing impressions.</p>
+<p>What she changed is the most transferable part of this story. She dropped the three metrics she tracked as a CMO — impressions, follower count, engagement rate — because none of them are levers she can pull. She replaced them with three she controls: <strong>App Store search rank</strong> (rewriting an app’s name and description moves it within a day; CTR differs several-fold between rank 1 and rank 10), <strong>paid-post conversion rate</strong> on note (restructure the free preview and it moves), and <strong>revenue concentration</strong> (if two of ten products earn most of the money, deepen those instead of shipping new ones).</p>
+<p>The results, self-reported on note — label this B-grade honestly: <strong>¥1.2 million a month (about $8,000) in June 2026, six months after the layoff, zero ad spend</strong>; total sales passed ¥1.4 million in July. The composition is the lesson: nine iOS apps built with Claude Code have earned <strong>¥500,000 cumulative</strong> — a small fraction of one month’s revenue. The real earners are a <strong>¥3,980 paid article</strong> on her Claude Code autonomous setup and a membership ladder at <strong>¥980, ¥2,980 and ¥9,800 a month</strong> (the top tier, capped at 10 people, adds a weekly one-hour session). Her apps are simultaneously the product and the track record that makes the teaching sellable — and she now runs a 90%-AI &#x2F; 10%-human operation where article drafts and App Store keyword rewrites execute overnight while she sleeps.</p>
+<p>The pattern across all three: nobody needed a big audience, and nobody invented a category. The sprinters owned a search term; Aram owned a language community; Lily owned a marketing skillset. The asset came first, the product second.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The two most copyable paths here are Harmar’s (serve an audience you already belong to, one failure mode at a time) and Lily’s (sell the process, not just the artifact).</p>
+<p><strong>Path 1: The audience-wedge play (Aram’s route)</strong></p>
+<ol>
+<li><strong>List the communities you already belong to.</strong> Language, profession, hobby, city. Aram did not choose the Armenian creator niche from a spreadsheet — he had published to it for years. Your list is free to write and worth more than any market research. Cost: $0. Time: one evening.</li>
+<li><strong>Collect the failure mode, not the feature request.</strong> Spend a week noting what your community complains about that mainstream tools handle badly — captions that garble bilingual speech, invoicing that ignores your tax rules, training plans built for joggers. One failure mode, owned completely, is a wedge; ten features is nothing.</li>
+<li><strong>Build the narrow version with AI tools.</strong> Harmar is a web tool wrapping speech-to-text with custom post-processing; your equivalent is an AI-builder MVP. Budget <strong>$20-100&#x2F;month</strong> in AI subscriptions and API credits. Ship in weeks, price metered so heavy users self-select.</li>
+<li><strong>Announce to the audience you already have.</strong> Aram’s zero-outbound-sales model only worked because the newsletter and channel existed first. If yours is tiny, that is fine — 260 users was enough for $3K MRR. Conversion math, not follower math.</li>
+<li><strong>Your first step this week:</strong> write down three communities you genuinely belong to, then find one thread where people describe a tool failing them. Post the question “what do you wish existed?” — the replies are your roadmap.</li>
+</ol>
+<p><strong>Path 2: Sell the process (Lily’s route)</strong></p>
+<ol>
+<li><strong>Document what you are already learning to build.</strong> Lily’s nine apps were simultaneously products and content assets. If you are going to spend 80 hours building something with AI anyway, the build log is merchandise.</li>
+<li><strong>Swap vanity metrics for lever metrics.</strong> Her three: search rank you can rewrite your way into, conversion rate you can restructure a page to move, and revenue concentration you can act on today. Each gives a verdict within 24 hours — which is why she out-shipped her own earlier posting-every-day self.</li>
+<li><strong>Price a ladder, cap the top.</strong> ¥980 &#x2F; ¥2,980 &#x2F; ¥9,800 with the top tier limited to 10 people is a structure anyone can copy: cheap broad tier, mid tier with assets, scarce high-touch tier. The scarcity does the selling.</li>
+<li><strong>Automate the repetitive 90%.</strong> Overnight AI drafts and store-page rewrites mean the business runs while the founder sleeps — but note what stays human: pricing, positioning, what to teach next.</li>
+<li><strong>Your first step this week:</strong> open your App Store listing, Etsy shop or course page and rewrite the title and first two lines against the exact phrase a buyer would search. It costs nothing and, per Lily’s own numbers, can move results within a day.</li>
+</ol>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Language-niche captioning and localization.</strong> Target: diaspora and bilingual creators in underserved language communities (Armenia worked; the same gap exists across dozens of language pairs). Entry: wrap an open speech-to-text model with community-specific post-processing, launch via the community’s own newsletters. Startup cost: <strong>under $100</strong> plus API credits.</li>
+<li><strong>ASO rewrites as a service.</strong> Target: indie app developers with downloads but no sales — the exact failure Lily diagnosed in herself. Entry: a fixed-price ($99-$299) store-page rewrite with before&#x2F;after rank tracking; your portfolio is your own rewritten listing. Cost: <strong>$0</strong>.</li>
+<li><strong>Underserved-sport or underserved-task mobile apps.</strong> Target: App Store search terms with demand but no dedicated app — track and field was empty in 2025; lacrosse, climbing training, and trade-skill practice may not be. Entry: no-code AI builder plus RevenueCat, validate with $10&#x2F;day ads before scaling. Cost: <strong>$99 Apple developer fee + ~$300 ad test</strong>.</li>
+<li><strong>Membership ladder around any documented build.</strong> Target: your own project, whatever it is. Entry: free build-log posts, ¥&#x2F;$9-29 mid tier with templates and prompts, capped high-touch tier. Cost: <strong>$0</strong> — the material is the work you were doing anyway.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>AI app directories are the new app stores, and most products are not in them yet.</strong> Postiz founder Nevo David told Indie Hackers (December 3) that getting listed inside AI apps like ChatGPT and Perplexity helped carry his scheduling tool to a $6M-ARR pace — and his advice is to prioritize directories that have <em>just announced</em> they are opening, ask connector docs what is missing, and treat “two directories list you in two weeks; first installs from that channel in four” as the pass&#x2F;fail test. A bare landing page does not qualify; most directories want an OAuth flow, webhook or working manifest. <em>What it means for you:</em> submitting your tool to AI app directories is a weekend of work for a channel your competitors have not staffed yet — and the window closes once the directories fill up.</li>
+<li><strong>One niche YouTube feature beat seven weeks of posting into your own timeline.</strong> Beckon, a solo-built $24 Mac utility, reported (December 14) that X posting produced <strong>13 downloads and zero sales</strong> in four weeks, while a single video from the DailyTekk channel delivered <strong>506 downloads the next day</strong> and about 780 in total — with 48 of 107 purchases happening inside the app after people had already tried it. <em>What it means for you:</em> cold-start effort belongs where an existing audience aggregates (niche reviewers, community newsletters), not on your own empty profile; one well-chosen outreach email out-pulled a month of self-promotion.</li>
+</ol>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verified revenue</th>
+<th>Investment &#x2F; cost</th>
+<th>Main channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3AK Sprinting</td>
+<td>Christian Rac &amp; Braylin Byrd (Texas college sprinters, ~150K IG followers)</td>
+<td>AI sprint-training iOS app; $10&#x2F;mo, $30&#x2F;yr</td>
+<td>$13,347 MRR, 3,756 subs, $144,149 all-time (RevenueCat&#x2F;TrustMRR, Sep 27, 2026); Oct 12 re-read $162,777 lifetime; ~50K users, ~7.5% conversion</td>
+<td>No-code AI builder + RevenueCat; Meta ads $50-100&#x2F;day (11-22% of MRR); ~80% margin founder-claimed</td>
+<td>App Store search term “sprint training plan” + own Instagram audience</td>
+<td>Launched Dec 15, 2025; $100K in &lt;6 months; listed for sale Jun 2026 at $350K; sequel app flopped (13 ratings)</td>
+</tr>
+<tr>
+<td>Harmar AI</td>
+<td>Aram (Yerevan, Armenia; ex-Upwork&#x2F;FBA)</td>
+<td>Code-switching video captions, 55+ languages, Armenian-first</td>
+<td>$3,033 MRR, 232 subs, $27,724 all-time (Stripe&#x2F;TrustMRR, Dec 7, 2026); first month $789; record $3,546 (Oct)</td>
+<td>AI API costs + existing content channels; no outbound sales budget</td>
+<td>Own Armenian AI newsletter, YouTube and Instagram</td>
+<td>Founded Jun 2026; $3K MRR in six months; Nov-Dec flat ~$3.1K</td>
+</tr>
+<tr>
+<td>Lily (@bokuwalily)</td>
+<td>Lily (Japan, ex-CMO of 50-person team, zero code)</td>
+<td>9 iOS apps + paid note article + membership ladder ¥980&#x2F;2,980&#x2F;9,800</td>
+<td>¥1.2M&#x2F;mo ≈ $8,000 (self-reported on note, Jun 2026 — B-grade); July total ¥1.4M; apps only ¥500K cumulative</td>
+<td>Claude Code subscription; ¥0 ad spend</td>
+<td>note platform + App Store search optimization</td>
+<td>Laid off Jan 2026; first app in 18 days; 3 months at zero sales; ¥1.2M&#x2F;mo by Jun 2026</td>
+</tr>
+</tbody></table>
+<p>The one-line takeaway: a tiny audience you already own beats a big one you are still renting. December’s ledgers show 260 users paying $3K a month for one fixed failure mode, a search term worth $13K MRR to two athletes who simply noticed it was empty, and a teaching ladder out-earning the nine apps it documents. Your move this week: name the room you are already in — the language, profession or search term you belong to — and find the one complaint inside it that no mainstream tool bothers to fix.</p>
+<p>Sources: TrustMRR payment-verified readouts for 3AK Sprinting via RevenueCat (September 27, 2026) with the October 12 re-read documented by PrintCash with AI and StartupsIntel, plus Small Start’s case analysis (November 20, 2026) and BigGo Finance’s Starter Story coverage; ProofOfIncomeAI’s Harmar AI case (Stripe via TrustMRR, checked December 7, 2026) with TrustMRR profile and ODDIG revenue teardown; Lily’s self-reported figures via her note.com posts as compiled by Small Start (November 24, 2026) — labeled B-grade&#x2F;self-reported and not independently verified; Nevo David’s Indie Hackers interview on AI app directory listings (December 3, 2026); the Beckon Mac app launch retrospective on Indie Hackers (December 14, 2026). One-person company intel, every day — OPC Report tracks the one-person-company and AI-solopreneur economy with named sources and hard numbers.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solopreneur</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Verified-Revenue</tag>
+        <tag>TrustMRR</tag>
+        <tag>Mobile-App</tag>
+        <tag>RevenueCat</tag>
+        <tag>3AK-Sprinting</tag>
+        <tag>Harmar-AI</tag>
+        <tag>Captioning</tag>
+        <tag>Content-Business</tag>
+        <tag>Membership</tag>
+        <tag>Japan</tag>
+        <tag>Audience-First</tag>
+        <tag>ASO</tag>
+      </tags>
+  </entry>
 </search>
