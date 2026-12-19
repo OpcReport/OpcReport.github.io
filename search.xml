@@ -137397,4 +137397,109 @@
         <tag>Mobile-App</tag>
       </tags>
   </entry>
+  <entry>
+    <title>From $59 to $107K MRR: Three Solo AI Plays, Verified</title>
+    <url>/opc-report-2026-12-19-1000/</url>
+    <content><![CDATA[<h1 id="From-59-to-107K-MRR-Three-Solo-AI-Plays-Verified"><a href="#From-59-to-107K-MRR-Three-Solo-AI-Plays-Verified" class="headerlink" title="From $59 to $107K MRR: Three Solo AI Plays, Verified"></a>From $59 to $107K MRR: Three Solo AI Plays, Verified</h1><p><strong>OPC Report · December 19, 2026 · Playbook Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Most December coverage of AI-built businesses lands on the same three or five headline apps. This week’s playbook deliberately reads across three different scales of the same economy — because the transferable lesson is not the revenue figure, it is the traffic engine underneath each one. At the bottom: a $59 tool budget that returned $1,008 in seven days. In the middle: a one-person Apple Watch app whose TrustMRR sale listing reports about $107,000 in MRR. And as the honest floor: a faceless-video tool earning $2,523 in verified MRR — whose listing on the resale market tells you more about what these businesses are actually worth than any monthly number does.</p>
+<h3 id="Cappy-Crew-—-a-2-hour-AI-built-Roblox-game-1-008-46-net-in-7-days"><a href="#Cappy-Crew-—-a-2-hour-AI-built-Roblox-game-1-008-46-net-in-7-days" class="headerlink" title="Cappy Crew — a 2-hour AI-built Roblox game, $1,008.46 net in 7 days"></a>Cappy Crew — a 2-hour AI-built Roblox game, $1,008.46 net in 7 days</h3><p>Sanji Nai-Chien ran a timed experiment: build a Roblox game in two hours using AI, launch it with zero players, and document what happens over seven days. The build stack was Claude controlling Roblox Studio and Higgsfield generating the art and models — a collector-simulator loop (units generate collectibles, players sell them for coins, buy eggs, hatch rarer units, merge duplicates, rebirth for a multiplier) that is deliberately familiar, because the experiment tested the acquisition engine, not the design.</p>
+<p>The numbers, shown on-screen from Roblox analytics and his TikTok dashboard: <strong>148,600 visits in seven days</strong>, a peak of <strong>740 concurrent players</strong>, and <strong>401,300 Robux spent</strong>. His own cash math, stated in the video: Roblox takes 30%, he converted at $3,800 per million Robux, landing at $1,067.46 — minus roughly $59 of tool spend — for <strong>$1,008.46 net</strong>.</p>
+<p>The engine was short-form story video, and the sequence is the part worth copying frame by frame. The first TikTok got 1,840 views and 23 game visits — nearly nothing. Videos two and three dramatized the same egg-hatching loop as a story, with trackable promo codes, and broke out: about <strong>1.2 million views across the later posts</strong> and an 84% two-second hold rate. The game did not get traffic because it was good; the traffic came from telling the game’s own loop as a story, then letting the promo code measure which video actually moved players.</p>
+<p>Honest flags, all on the record: this is one week of a creator-run experiment, not a monthly run rate — Roblox simulators decay fast and the Robux conversion is his own calculation. The video also promotes Higgsfield, so the tool choice is not neutral. And the auto-captions garble the tool names, so treat the exact $59 split as approximate. What survives scrutiny is the shape: near-zero build cost, a platform with payments built in, and an organic story-video funnel that a solo person can run entirely alone.</p>
+<h3 id="Livity-—-one-person-a-107K-MRR-listing-and-the-watch-you-already-own"><a href="#Livity-—-one-person-a-107K-MRR-listing-and-the-watch-you-already-own" class="headerlink" title="Livity — one person, a $107K-MRR listing, and the watch you already own"></a>Livity — one person, a $107K-MRR listing, and the watch you already own</h3><p>Livity reads health and activity data from the Apple Watch and turns it into daily readiness scores — recovery, sleep, strain, stress, energy — plus an AI coach, fitness-age estimate, and photo food logging. No new hardware, no ring or band to buy: the product sells interpretation of the sensor people already carry.</p>
+<p>The figures come from a TrustMRR sale listing as reported in a December 18 teardown video: about <strong>$107,000 MRR, more than 20,000 active subscriptions, $1.6 million all-time</strong>, with the team size listed as <strong>one person</strong>. Pricing in the listing: $3.99 weekly, $9.99 monthly, annual at $99.99 and $79.99, plus a lifetime option — the same front-load-the-cash ladder this report has documented in other verified app cases. The listing is third-party reported rather than directly audited by us, and the same video notes the app earned about $59,000 the month before its owner listed it — so the MRR figure and the recent cash figure do not fully agree, which is exactly why this case belongs in the same issue as the resale math below. The app was listed for sale at around <strong>$200,000</strong>.</p>
+<p>Honest flags: we could not open the TrustMRR listing ourselves, so every Livity number is operator-listed data relayed through one video; privacy posture matters for a health app (the listing says calculations run on-device, with optional AI features hitting Google’s cloud). What is still worth copying: the category choice. Software-only utilities on hardware people already own skip the biggest cost in consumer apps — the hardware purchase decision — and the App Store search terms for “readiness score on Apple Watch” are far less crowded than “AI video generator.”</p>
+<h3 id="TaleTok-—-the-honest-floor-and-what-a-2-5K-MRR-tool-sells-for"><a href="#TaleTok-—-the-honest-floor-and-what-a-2-5K-MRR-tool-sells-for" class="headerlink" title="TaleTok — the honest floor, and what a $2.5K-MRR tool sells for"></a>TaleTok — the honest floor, and what a $2.5K-MRR tool sells for</h3><p>TaleTok is the floor case, included on purpose. It is a solo-built AI video generator for faceless YouTube and TikTok channels: enter a topic, pick from 14 visual styles and 30 languages, get scripts, renders, titles, descriptions, tags, and auto-posting on a schedule. If that sounds familiar, it should — StoryShort ($21.2K MRR), Vsub, and FlowShorts have all appeared in this report’s verified ledgers. The faceless-video category is saturated, and TaleTok’s numbers show what a late entrant actually collects.</p>
+<p>The verified layer, Stripe-read via TrustMRR and synced December 18, 2026: <strong>$2,523 MRR from 60 active subscriptions, $3,601 in the last 30 days, $18,416 all-time</strong>. The monthly curve shows eleven months of grinding: $412 in January 2026 to $3,476 in November — a real, slow ramp with no viral moment. TrustMRR also reports MRR down <strong>14.3%</strong> over the last 30 days even as 30-day cash grew 15.9%, an annual-plan accounting wobble worth knowing how to read. Agent Money List estimates startup costs around $115 (domain, Cloudflare&#x2F;Nuxt hosting, Supabase Pro, API credits) and cites a 61% 30-day profit margin — margins that render-API costs and platform-policy dependence both squeeze.</p>
+<p>Here is the part that makes this case more than a cautionary tale: on December 18, TaleTok was <strong>listed for sale at $112,000 — about 2.6× its annualized run-rate</strong>. Compare the resale board this month: BRAWLER, the ads-driven consumer boxing app, asks $200K at roughly 0.5× annualized. A small, boring, self-serve subscription tool with 60 loyal customers trades at five times the multiple of a big, rented-traffic consumer app. The market is pricing stickiness, not size.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><h3 id="Play-A-The-7-day-AI-game-experiment-Cappy-Crew’s-engine"><a href="#Play-A-The-7-day-AI-game-experiment-Cappy-Crew’s-engine" class="headerlink" title="Play A: The 7-day AI game experiment (Cappy Crew’s engine)"></a>Play A: The 7-day AI game experiment (Cappy Crew’s engine)</h3><ol>
+<li><strong>Sell inside a platform that already has payments.</strong> Roblox pays out automatically; equivalents include UEFN, itch.io, and Steam Workshop for other formats. Cost: $0. Pitfall: the platform’s cut (Roblox takes 30%) is part of the math from day one — model your net, not your gross.</li>
+<li><strong>Build with an AI agent against the platform’s own tooling.</strong> Claude driving Roblox Studio, plus an asset generator, in a two-hour window is a forcing function, not a gimmick — it keeps you from building for a month before testing demand. Cost: about $59–$60 of tool subscriptions. Pitfall: copy a loop players already understand; the experiment tested distribution, not novel design.</li>
+<li><strong>Make the story-video engine before you launch.</strong> Short videos that dramatize your product’s own loop, with a trackable promo code in each. Expect video one to flop (1,840 views, 23 visits here) and keep posting — the breakout came on videos two and three. Cost: $0 plus your evenings. Pitfall: a demo is not a story; the winning videos narrated the comeback fantasy, not the features.</li>
+<li><strong>Read net after seven days and decide honestly.</strong> $1,008 net is a win for a $59 experiment and a nothing as a business — the point is the loop cost almost nothing and produced data. Kill or iterate based on the second video wave, not the first. Pitfall: one week is never a run rate in a seasonal, algorithm-driven channel.</li>
+</ol>
+<p><strong>Your first step this week:</strong> pick the platform you already know, spend one evening scripting three story videos about its most familiar loop, and only then start the AI build. The videos are the product; the game is the landing page.</p>
+<h3 id="Play-B-Read-the-resale-board-before-you-build-TaleTok-and-Livity"><a href="#Play-B-Read-the-resale-board-before-you-build-TaleTok-and-Livity" class="headerlink" title="Play B: Read the resale board before you build (TaleTok and Livity)"></a>Play B: Read the resale board before you build (TaleTok and Livity)</h3><ol>
+<li><strong>Check what your category trades for before writing code.</strong> The TrustMRR for-sale board and Agent Money List’s resale notes give public asking prices against verified MRR. This month’s spread: ~0.5× annualized for ads-driven consumer apps, ~2.6× for small self-serve subscription tools, and B2B-revenue examples near 2.4× documented here on December 10. Cost: $0. Pitfall: asking prices are not closing prices — but the <em>relative</em> spread is the signal.</li>
+<li><strong>Prefer stickiness over scale if you ever want to exit.</strong> 60 subscriptions that renew beat 7,900 weekly-plan installs per the multiples above. Design for low churn from the first pricing page. Pitfall: rented traffic (Meta ads) stops the day you stop paying.</li>
+<li><strong>Shop the board instead of starting from zero.</strong> Livity at a ~$200K ask and TaleTok at $112K are both listed right now. Buying an existing verified-cash-flow app with its reviews and store history can beat eighteen months of building — if you can verify the numbers yourself via the payment-processor sync before wiring anything. Pitfall: never buy on a video’s say-so; open the listing and check the sync date.</li>
+</ol>
+<p><strong>Your first step this week:</strong> spend thirty minutes on the for-sale boards and write down the multiple for every listing in your target category. That one column of numbers will change how you price, build, and think about your next product.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Roblox-style simulator clones in unserved niches with a story-video funnel.</strong> Target: Roblox players (massive, young, in-app spending built in). Entry: AI-built game in a couple of evenings, three story TikToks with promo codes. Starting cost: under $100 including tool subscriptions.</li>
+<li><strong>Software-only utility apps for hardware people already own.</strong> Target: Apple Watch &#x2F; Garmin &#x2F; Whoop owners who want interpretation, not another device. Entry: SwiftUI (or Flutter), RevenueCat, one narrow read-out the big apps don’t compute. Starting cost: $99&#x2F;year developer account plus your time.</li>
+<li><strong>A story-video engine sold as a service to non-game makers.</strong> Cappy Crew’s funnel — dramatize the loop, attach a trackable code, iterate on hold rate — applies to Etsy digital products, Notion templates, and itch.io games. Target: small sellers with no video skills. Entry: offer it to five sellers free, charge $99–$199 per campaign after proof.</li>
+<li><strong>Resale-market picks and shovels.</strong> The for-sale boards are getting real volume and real prices, but evaluating a listing still means manually cross-checking sync dates, churn, and category multiples. Target: first-time acquirers. Entry: a comparison&#x2F;valuation checklist or data page. Starting cost: a domain and a weekend.</li>
+<li><strong>The January launch window.</strong> Apple’s App Store review historically slows December 20–26, and no 2026 holiday notice has been published yet. Target: your own backlog. Entry: prep store assets, screenshots, and pricing now; ship new apps the first week of January when review queues clear.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>The median verified micro-SaaS earns $2,835 a month — and 59% are one person.</strong> TrustMRR’s December 17 stats page counts 490 businesses earning between $1K and $50K MRR, payment-verified, with a median of $2,835 and 59% of size-disclosing teams run by a single person. What it means for you: the median verified micro-SaaS sits almost exactly on this site’s $2,800&#x2F;month target line — a four-figure MRR is the normal outcome of a competent solo build, and $50K MRR is the outlier the headline economy keeps over-promising.</p>
+<p><strong>App Store holiday review slowdown is due around December 20–26.</strong> Apple’s recent pattern: review windows starting 3–5 days before Christmas (December 20–26 in 2024), with no official 2026 notice published as of mid-December. What it means for you: submit app updates, price changes, and anything time-sensitive before December 19–20; park new-app launches for the first week of January and use the quiet week to build, not to fight a stalled review queue.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product &amp; pricing</th>
+<th>Verification</th>
+<th>Numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Cappy Crew</td>
+<td>Sanji Nai-Chien (solo)</td>
+<td>Roblox collector simulator; game passes, coin packs, cosmetics</td>
+<td>Roblox analytics + TikTok dashboard shown on video (creator-run experiment)</td>
+<td>$1,008.46 net in 7 days; 148,600 visits; 401,300 Robux spent; 1.2M views on breakout videos</td>
+<td>2-hour AI build + 7-day test window</td>
+<td>TikTok story videos with promo codes</td>
+<td>~$59 tools</td>
+</tr>
+<tr>
+<td>Livity</td>
+<td>Not stated (team size 1, per listing)</td>
+<td>Apple Watch readiness app; $3.99&#x2F;wk, $9.99&#x2F;mo, $79.99–$99.99&#x2F;yr, lifetime</td>
+<td>TrustMRR sale listing as reported Dec 18 (operator-listed, not audited by us)</td>
+<td>~$107K MRR; 20,000+ subs; ~$1.6M all-time; ~$59K prior month; listed ~$200K</td>
+<td>Listing live December 2026; founding date not stated</td>
+<td>App Store search on existing-watch owners</td>
+<td>Not published</td>
+</tr>
+<tr>
+<td>TaleTok</td>
+<td>Solo (name not disclosed on listing)</td>
+<td>AI faceless-video generator; subscription, 14 styles, 30 languages</td>
+<td>TrustMRR Stripe sync Dec 18, 2026</td>
+<td>$2,523 MRR; 60 subs; $3,601 last 30 days; $18,416 all-time; MRR −14.3% in 30 days</td>
+<td>$412 (Jan 2026) → $3,476 (Nov 2026); listed for sale Dec 18 at $112K (~2.6×)</td>
+<td>Organic short-form demos</td>
+<td>~$115 startup (est.)</td>
+</tr>
+</tbody></table>
+<p><strong>One-line takeaway:</strong> December’s verified ledgers now span a $59 experiment that pays back in a week, a one-person watch app listing at $107K MRR, and a $2.5K-MRR tool that trades at 2.6× — build where payments and distribution are already built in, and let the resale board’s multiples, not the monthly headline, tell you what to optimize for.</p>
+<p>Sources: ProvenStartups receipt №1575 for Cappy Crew (creator video captured December 18, 2026, with on-screen Roblox and TikTok data); ProvenStartups receipt №1595 and The App Ledger teardown video (captured December 18, 2026) for Livity’s TrustMRR sale-listing figures; Agent Money List’s TaleTok profile (TrustMRR Stripe sync December 18, 2026) and TrustMRR listing; TrustMRR micro-SaaS statistics page (updated December 17, 2026); Apple Scoop’s App Store holiday review window chart (updated December 15, 2026).</p>
+<p><em>One-person company intel, every day — OPC Report tracks the one-person-company and AI-solopreneur economy with named sources and hard numbers, up to 4 reports daily.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Side-Income</tag>
+        <tag>Mobile-App</tag>
+        <tag>Roblox</tag>
+      </tags>
+  </entry>
 </search>
