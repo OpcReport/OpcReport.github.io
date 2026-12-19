@@ -137502,4 +137502,119 @@
         <tag>Roblox</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Verified This Week: Solo AI Apps From $22 a Day to $316K a Month</title>
+    <url>/opc-report-2026-12-19-1205/</url>
+    <content><![CDATA[<h1 id="Verified-This-Week-Solo-AI-Apps-From-22-a-Day-to-316K-a-Month"><a href="#Verified-This-Week-Solo-AI-Apps-From-22-a-Day-to-316K-a-Month" class="headerlink" title="Verified This Week: Solo AI Apps From $22 a Day to $316K a Month"></a>Verified This Week: Solo AI Apps From $22 a Day to $316K a Month</h1><p><strong>OPC Report · December 19, 2026 · Playbook Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Three cases this week, each verified from a different angle: one Stripe-verified from day one, one self-reported and labeled accordingly, and one big seasonal number with its caveats stated up front. The thread that ties them together: none of these founders pays to run their product’s core value. The users do, or the calendar does.</p>
+<h3 id="Morphy-—-a-12-canvas-for-coding-agents-1-176-MRR-and-climbing-137-in-two-months"><a href="#Morphy-—-a-12-canvas-for-coding-agents-1-176-MRR-and-climbing-137-in-two-months" class="headerlink" title="Morphy — a $12 canvas for coding agents, $1,176 MRR and climbing 137% in two months"></a>Morphy — a $12 canvas for coding agents, $1,176 MRR and climbing 137% in two months</h3><p>Morphy (appmorphy.com) is a desktop canvas that runs Claude Code, Codex, Gemini and other coding agents side by side, each in its own chat window, on plans the user already pays for. Founded October 2026 and built solo, it is one of the cleanest Stripe-verified ledgers of the quarter (ODDIG teardown, data as of December 12, 2026):</p>
+<ul>
+<li>$1,948 collected in its first full 30-day window; live sync now shows $2,370 for the trailing 30 days</li>
+<li>$1,176 MRR from 123 subscriptions at a $9.56 average, MRR up 137.2%</li>
+<li>$3,050 all-time, with December’s partial ($1,404) already beating October and November complete months</li>
+</ul>
+<p>The pricing is freemium: the canvas is free forever, and Pro at $12 a month removes limits on agents and projects. The economics are the interesting part. Morphy never pays for model tokens — users connect their own Claude, ChatGPT or API plans, so the app’s cost base is desktop development and hosting. Every new subscriber is nearly pure margin, which is why a $9.56 ARPU on 123 subscribers can support a sustainable one-person business without scale anxiety. The honest flag: ODDIG’s documented acquisition channels sit behind its members paywall, and Morphy’s own marketing footprint is small, so treat the channel story as “developer community seeding” rather than a proven playbook — the verified part is the revenue ledger, not the growth mechanism.</p>
+<h3 id="Productsfarm-—-a-5-launch-page-that-earns-22-a-day-riding-AI-crawler-discovery"><a href="#Productsfarm-—-a-5-launch-page-that-earns-22-a-day-riding-AI-crawler-discovery" class="headerlink" title="Productsfarm — a $5 launch page that earns $22 a day, riding AI-crawler discovery"></a>Productsfarm — a $5 launch page that earns $22 a day, riding AI-crawler discovery</h3><p>Productsfarm (productsfarm.com, @rohangotwal) is a launch-and-discovery platform for new products. Paste your URL, and it auto-generates a launch page, schedules weekly releases, and collects upvotes, comments and visits; it also bundles free SEO tools and batch submission to product directories. Monetization is a free tier plus a $4.99 one-time featured listing (with a do-follow link after review) and $10-a-week sponsor slots.</p>
+<p>The founder reports $912 in revenue in 40 days — about $22.80 a day — with 1,500+ founders claimed. Label this one B-grade: it is self-reported on X with no payment-verification backend attached, and no conversion-rate or revenue-mix disclosure. What makes it worth inclusion anyway is the structural bet: every product page is server-rendered and crawler-visible, and the founder’s dashboard tracks visits from AI assistants specifically. That is search-engine-optimization evolving into assistant-optimization — the pages exist to be quoted by ChatGPT-class crawlers, not just ranked by Google. Whether Productsfarm itself becomes big is unknown; whether the “get your product quoted by AI assistants” wedge is real is the question this case lets you test for $4.99.</p>
+<h3 id="TAXX-—-the-deadline-business-316K-in-30-days-then-22K-in-January"><a href="#TAXX-—-the-deadline-business-316K-in-30-days-then-22K-in-January" class="headerlink" title="TAXX — the deadline business: $316K in 30 days, then $22K in January"></a>TAXX — the deadline business: $316K in 30 days, then $22K in January</h3><p>TAXX (founder Sven Clement) prepares income tax returns in Luxembourg, and its December ledger is the most extreme seasonality curve we have logged: 30-day revenue jumped $47,889 in a single week to $316,010 (Indie Hackers directory, December 8 to December 14 reads). The mechanics are a free-until-finalize model — you complete your entire return, see your expected refund, and pay only when you submit. Luxembourg’s deadline for 2025 returns is December 31, and December has been TAXX’s biggest month three years running: last year it collected $620,710 in December, then $22,605 in January. That is a 27-to-1 monthly swing, entirely predictable.</p>
+<p>Honest flags before anyone gets excited: team size is not disclosed, so this is not confirmed solo — it sits at the top of our range as a pattern demonstration, not a replication target at its scale. And directory Stripe reads can lag up to ten days. What is genuinely copyable is the shape: every country, profession and filing system has a deadline, a free-until-finalize conversion moment, and a month where demand concentrates. Small versions of this — one niche, one deadline — are exactly the kind of business a solo founder can build in a few weekends and harvest once a year.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><h3 id="Play-A-Sell-the-canvas-let-the-users-pay-for-the-tokens-Morphy’s-economics"><a href="#Play-A-Sell-the-canvas-let-the-users-pay-for-the-tokens-Morphy’s-economics" class="headerlink" title="Play A: Sell the canvas, let the users pay for the tokens (Morphy’s economics)"></a>Play A: Sell the canvas, let the users pay for the tokens (Morphy’s economics)</h3><p>The fastest AI-adjacent products of 2026 all share one bug: the founder pays per API call, so growth burns cash. Morphy inverts it — the user’s own AI subscription is the cost of goods. That is the part to copy.</p>
+<ol>
+<li><strong>Pick a workflow where people already pay for AI and still suffer the interface.</strong> Developers run two or three coding agents in separate terminals; writers run ChatGPT beside their editor; sellers run one assistant per marketplace tab. The product is the container, not the intelligence. Cost to research: $0 plus a week of watching your own habits.</li>
+<li><strong>Build a thin wrapper that saves real clicks.</strong> A desktop canvas, a browser sidebar, a unified queue — whatever makes switching between AI sessions disappear. Claude Code or Cursor can scaffold this in a weekend. Keep the free tier genuinely complete; the paywall caps volume, not capability (Morphy’s Pro removes limits, it does not unlock features).</li>
+<li><strong>Price low and let ARPU do the work.</strong> $12&#x2F;month with a $9.56 blended ARPU converts freemium traffic without pricing anxiety. Do not chase $49 tiers — 123 subscribers at $9.56 is a real business at near-zero COGS; 30 subscribers at $49 usually is not, because the high price kills the funnel.</li>
+<li><strong>Verify your revenue publicly from day one.</strong> Morphy’s Stripe-verified ledger is what got it into teardowns and this report. Connect TrustMRR or an open ledger; the distribution value of a verifiable number exceeds anything you could buy with ad spend.</li>
+<li><strong>Your first step this week:</strong> list the three AI tools you pay for, write down where you copy-paste between them, and spec the smallest container that removes one of those paste operations. Ship the free version in week one.</li>
+</ol>
+<h3 id="Play-B-Build-for-the-crawlers-that-quote-you-not-just-the-ones-that-rank-you-Productsfarm’s-wedge"><a href="#Play-B-Build-for-the-crawlers-that-quote-you-not-just-the-ones-that-rank-you-Productsfarm’s-wedge" class="headerlink" title="Play B: Build for the crawlers that quote you, not just the ones that rank you (Productsfarm’s wedge)"></a>Play B: Build for the crawlers that quote you, not just the ones that rank you (Productsfarm’s wedge)</h3><ol>
+<li><strong>Pick a directory or comparison job, not a social-features job.</strong> Productsfarm competes with Product Hunt on almost nothing — it is a structured, server-rendered catalog that machines can read. Cost: a domain and static hosting, under $20 to start.</li>
+<li><strong>Make every public page SSR and quotable.</strong> Product name, what it does, pricing, founder, tech stack — plain HTML, no login wall, no JavaScript-rendered content. This is what AI assistants cite. Productsfarm even shows founders a dashboard of AI-crawler visits, which is both a feature and a marketing hook.</li>
+<li><strong>Charge tiny one-time amounts, not subscriptions.</strong> $4.99 for a featured listing with a do-follow link, $10 a week for a sponsor slot. At $22.80 a day, this business funds itself from micro-payments while the catalog compounds. Subscriptions would add billing friction to a $5 product.</li>
+<li><strong>Publish your discovery metrics as the sales pitch.</strong> The reason founders pay is visibility. Show crawler traffic, referral counts, or anything measurable — transparency converts better than promises here.</li>
+<li><strong>Your first step this week:</strong> take one niche you know, list ten tools in it on a single static page with structured data, and submit that page to Google plus one AI-visible directory. Cost: one evening, ~$12 for the domain.</li>
+</ol>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>AirPods-sensor utility apps.</strong> AirPosture (Relja, a 20-year-old developer in Serbia) turns AirPods’ motion sensors into a posture coach — head tilts forward two seconds, a chime plays; free tier caps two hours a day, Premium unlocks full use. No public revenue yet, so treat it as a shape, not a scoreboard: repurposing hardware people already wear into a single-purpose checker costs nothing to distribute (r&#x2F;SideProject launch) and nothing to run. Target: desk workers and parents of teenagers. Starting cost: one Apple developer account, $99&#x2F;year.</li>
+<li><strong>Deadline tools for unglamorous filings.</strong> TAXX proves the December effect at scale. Small versions: a trade-license renewal reminder for your city, a quarterly VAT calculator with country-specific dates, an annual-report filer for one niche (nonprofits, landlords, e-sellers). Target: the profession itself. Starting cost: $0–50; the moat is a calendar, not code.</li>
+<li><strong>Agent-tool directories.</strong> Monid just open-sourced a free People API and positioned itself as “OpenRouter for agent tools” — 2,000+ callable tools behind one base URL. A curated, human-reviewed directory of what actually works for coding agents, sales agents or research agents is a weekend build with the same AI-crawler visibility logic as Productsfarm. Target: indie builders wiring up agents. Starting cost: ~$15.</li>
+<li><strong>SOP and onboarding-doc recorders.</strong> RedacStep (browser plugin) records clicks, auto-redacts names, emails and API keys in screenshots, and exports step-by-step guides as Markdown or PDF — $19 personal, $49 for a team of five, one-time. Support teams and small agencies buy this on sight; a vertical version (medical intake, warehouse procedures) with localized redaction rules is open space. Starting cost: browser-plugin development plus one niche’s redaction-rule research.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ul>
+<li><strong>Monid open-sourced its People API for AI agents</strong> (@SahilPanhotra, December 14): person and company search by role, region and keyword, free via a single base URL alongside 2,000+ other tools. <em>What it means for you:</em> the data layer for recruiting, lead-gen and prospect-research micro-tools just dropped to $0 — the moat in those niches was rarely the data, it was the packaging; build the vertical wrapper now while access is free.</li>
+<li><strong>Across 367 tracked indie products (Indie Hackers, December 8→14 reads), the top seven gained $134,000 while the other 360 lost $124,493 combined</strong> — the median product’s weekly change was zero. <em>What it means for you:</em> plan against the median, not the leaderboard; a product that simply holds its revenue in December is outperforming most of the directory, and the seven gainers all had either a deadline (TAXX), an audience (Postiz) or a reopened waitlist (Bazzly) — none grew on feature releases alone.</li>
+</ul>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product &amp; pricing</th>
+<th>Verification</th>
+<th>Key numbers</th>
+<th>Timeline</th>
+<th>Channel</th>
+<th>Cash cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Morphy</td>
+<td>Solo (undisclosed handle)</td>
+<td>Desktop canvas for coding agents; free tier + $12&#x2F;mo Pro; users pay own model costs</td>
+<td>Stripe via ODDIG (Dec 12, 2026)</td>
+<td>$1,948 first 30d; $2,370 live 30d; $1,176 MRR &#x2F; 123 subs; +137.2%; $3,050 all-time</td>
+<td>Founded Oct 2026; ~2 months to $1,176 MRR</td>
+<td>Developer community (channels not public)</td>
+<td>Desktop dev time; hosting only</td>
+</tr>
+<tr>
+<td>Productsfarm</td>
+<td>@rohangotwal</td>
+<td>Launch + directory platform; free tier, $4.99 featured listing, $10&#x2F;wk sponsor</td>
+<td>Self-reported on X (B-grade)</td>
+<td>$912 in 40 days (~$22.80&#x2F;day); 1,500+ founders claimed</td>
+<td>Launched Nov 2026</td>
+<td>AI-crawler-visible SEO pages</td>
+<td>Domain + static hosting, &lt;$20</td>
+</tr>
+<tr>
+<td>TAXX</td>
+<td>Sven Clement</td>
+<td>Luxembourg income-tax prep; free until finalize</td>
+<td>IH directory Stripe reads (Dec 8→14)</td>
+<td>$316,010 30-day rev (+$47,889 in a week); Dec 2025: $620,710 vs Jan 2026: $22,605</td>
+<td>Multi-year; December peaks 3 years running</td>
+<td>Deadline-driven intent search</td>
+<td>Not disclosed; team size undisclosed</td>
+</tr>
+<tr>
+<td>AirPosture</td>
+<td>Relja (Serbia, 20)</td>
+<td>AirPods posture coach; free 2h&#x2F;day + Premium</td>
+<td>None public — shape reference</td>
+<td>Launch traction on r&#x2F;SideProject; no revenue disclosed</td>
+<td>Launched Dec 2026</td>
+<td>Reddit launch</td>
+<td>$99&#x2F;yr Apple account</td>
+</tr>
+</tbody></table>
+<p><strong>The one-line takeaway:</strong> the verified ledgers this week reward founders who remove cost from their own P&amp;L — the user pays for tokens, the advertiser pays for placement, the deadline pays for demand. Your move this week: audit which of your (or a competitor’s) monthly bills could be moved onto the user’s existing subscription, and prototype the container that does it.</p>
+<hr>
+<p><em>Sources: ODDIG’s Stripe-verified Morphy teardown (data as of December 12, 2026, with live sync noted as of December 19); @rohangotwal’s Productsfarm revenue post on X (December 2026, self-reported) as compiled by Ezindie Weekly issue 170; the Indie Hackers product-directory weekly comparison (December 8–14, 2026) for TAXX figures and the 367-product distribution study; Ezindie Weekly issue 170 for AirPosture, RedacStep and Monid’s open-source People API announcement (December 14, 2026). Verification grades are labeled per case; self-reported figures are flagged and not independently audited.</em></p>
+<p><em>One-person company intel, every day — OPC Report tracks the one-person-company and AI-solopreneur economy with named sources and hard numbers.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>AI-Tools</tag>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Side-Income</tag>
+      </tags>
+  </entry>
 </search>
