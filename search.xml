@@ -137721,4 +137721,276 @@
         <tag>Side-Income</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How to Plug AI Into Pro Tools: $6,600 Verified MRR, Team of 2</title>
+    <url>/opc-report-2026-12-21-1200/</url>
+    <content><![CDATA[<h1 id="How-to-Plug-AI-Into-Pro-Tools-6-600-Verified-MRR-Team-of-2"><a href="#How-to-Plug-AI-Into-Pro-Tools-6-600-Verified-MRR-Team-of-2" class="headerlink" title="How to Plug AI Into Pro Tools: $6,600 Verified MRR, Team of 2"></a>How to Plug AI Into Pro Tools: $6,600 Verified MRR, Team of 2</h1><p><strong>OPC Report · December 21, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>Two verified cases this week point at the same strategic move from opposite directions: stop asking customers to open your app, and go live inside the software they already open every working day. A two-person team in Brazil sells an AI agent that lives inside Blender and collects <strong>$6,639 in Stripe-verified MRR</strong>. A solo founder in Poland sells per-seat subscriptions for a tool that turns voice notes into social posts — <strong>$4,868 MRR from just 7 paying customers</strong>, an average of roughly <strong>$700 per seat</strong>. Below them, a consumer news app at $1,014 MRR shows what the honest floor of the consumer market looks like.</p>
+<h3 id="3D-Agent-—-live-inside-the-pro’s-tool-collect-6-639-MRR"><a href="#3D-Agent-—-live-inside-the-pro’s-tool-collect-6-639-MRR" class="headerlink" title="3D-Agent — live inside the pro’s tool, collect $6,639 MRR"></a>3D-Agent — live inside the pro’s tool, collect $6,639 MRR</h3><p>3D-Agent is an AI modeling assistant built by a two-person team in Brazil — Guilherme with CTO Hugo Caumo. Instead of generating models on a website and exporting “dead grids” that designers have to fight with, it connects to Blender through the MCP protocol and Blender’s Python interface, and builds editable quad-based models and rigs step by step inside the designer’s own local scene. The output stays editable. That single design decision is the whole moat: a web toy produces throwaway meshes, an in-tool assistant produces work assets.</p>
+<p>The money, Stripe-verified via TrustMRR and synced December 20, 2026: <strong>$6,639 MRR, $6,437 collected in the last 30 days, $41,916 all-time</strong>, across roughly 240 active subscriptions — about $28 per subscriber. The product has been live for about a year, which means it averaged roughly $3,500 a month across its first year and then climbed into the $6–7K band. Pricing is a desktop subscription tiered by monthly prompt credits, task depth, and priority — and notably it bills through both Stripe and Alipay, an unusual pairing that quietly buys it the entire APAC design market.</p>
+<p>Honest flags: the last-30-days collections have drifted down from about $7,860 in early December to $6,437 — a visible decay signal the dashboard does not hide. The team is two people, not one, though the division (builder + CTO) is exactly how most solo founders scale. And the target tool is Blender, which is free and open-source — meaning zero licensing cost and a user base that already behaves like professionals.</p>
+<h3 id="CaptureFlow-—-7-customers-700-each-4-868-MRR"><a href="#CaptureFlow-—-7-customers-700-each-4-868-MRR" class="headerlink" title="CaptureFlow — 7 customers, $700 each, $4,868 MRR"></a>CaptureFlow — 7 customers, $700 each, $4,868 MRR</h3><p>Krystian Koronowski in Poland went the opposite direction: instead of living inside another tool, he sold seats to teams. CaptureFlow turns a short recording, voice note, document, or link into a week of social posts written in the user’s own voice, with scheduling and analytics. It launched in January 2026, solo and bootstrapped, and its first month collected <strong>$351</strong>.</p>
+<p>The curve, all Stripe-verified via TrustMRR: $1,618 in April, $3,167 in July, $4,548 in August, $6,197 in late November, and <strong>$4,868 MRR &#x2F; $5,907 in last-30-days collections as of mid-December</strong> — about $34,300 all-time. Only <strong>7–8 active subscriptions</strong> produce all of it, because pricing is built for teams: Pro at $49&#x2F;month, Business at $69 per seat (3+ seats), Agency at $99 per seat (5+ seats), with a founding-member lifetime 30% discount running until December 23. One agency account alone grew from 28 to 100 paid seats. The stack is boring and copyable: Next.js, Supabase, Vercel, Stripe, OpenAI and Anthropic APIs.</p>
+<p>The channel lesson is the caveat and the asset at once: his first customers came from a LinkedIn audience he had spent years building, plus weekly build-in-public posts, plus free tools on the site (caption, hook, and bio generators) that pull search traffic. If you have no audience, the free-tool route is the part you can copy immediately; the seat pricing is the part that makes 7 customers enough to live on.</p>
+<h3 id="Root-News-—-the-consumer-floor-reported-straight"><a href="#Root-News-—-the-consumer-floor-reported-straight" class="headerlink" title="Root News — the consumer floor, reported straight"></a>Root News — the consumer floor, reported straight</h3><p>A founder identified only as “D” runs Root News, an iPhone app that rebuilds the daily news cycle into one neutral briefing with full context per story. Superwall-verified December 20: <strong>$1,014 MRR, 279 subscriptions, $9,542 all-time, +3% month over month</strong>, at $9.99&#x2F;month or $34.99&#x2F;year with a 3-day trial. The app holds a 4.7 rating from 94 users and carries no ads.</p>
+<p>It misses the $2,800 bar, and that is exactly why it belongs here: a polished, differentiated consumer product with real reviews takes about ten months to reach four figures a month. Consumer is the hard mode. Every case above it this week sells to people who pay with a company card.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>The stack below maps to this week’s blueprint: an AI agent that lives inside an existing pro tool (3D-Agent), or a per-seat B2B SaaS (CaptureFlow). Costs are current public pricing.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Building</td>
+<td>Claude Code or Cursor</td>
+<td>MCP servers and plugin glue code are exactly what coding agents do best</td>
+<td>Claude Pro $20&#x2F;mo; Cursor free tier</td>
+</tr>
+<tr>
+<td>Building</td>
+<td>Official MCP SDK (TypeScript&#x2F;Python)</td>
+<td>The open standard 3D-Agent rides on; your agent becomes callable from Claude, Cursor, and every MCP client</td>
+<td>Free, open source</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td>Target tool’s scripting API (Blender Python is free)</td>
+<td>Pick a pro tool with a scriptable API — Blender costs $0 to target and its users already work professionally</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Model layer</td>
+<td>OpenAI &#x2F; Anthropic APIs</td>
+<td>Route the actual intelligence through metered APIs and pass the cost to users via credit tiers, like 3D-Agent’s prompt-credit pricing</td>
+<td>Pay per token; user-funded</td>
+</tr>
+<tr>
+<td>Billing</td>
+<td>Stripe</td>
+<td>The verified receipt trail both cases run on; add Alipay if your pro audience is in APAC</td>
+<td>$0 upfront, ~2.9% + 30¢ per charge</td>
+</tr>
+<tr>
+<td>Hosting</td>
+<td>Next.js on Vercel</td>
+<td>Vercel launched a flat <strong>$5&#x2F;month plan</strong> on December 20 — enough for a landing page, docs, and light API routes</td>
+<td>$5&#x2F;mo fixed</td>
+</tr>
+<tr>
+<td>Distribution</td>
+<td>TrustMRR listing + build-in-public on X</td>
+<td>Both cases’ dashboards are their best marketing asset — verified revenue is credibility</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Distribution (per-seat)</td>
+<td>Free micro-tools + blog SEO</td>
+<td>CaptureFlow’s caption&#x2F;hook&#x2F;bio generators pull search traffic that converts to seat trials</td>
+<td>$0 on Vercel’s $5 tier</td>
+</tr>
+</tbody></table>
+<p>Total mandatory spend before first revenue: <strong>about $125</strong> ($20 AI subscription × 2 months, $5 hosting, Stripe’s per-charge fees). Everything else scales with revenue.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>First, the five-question self-diagnosis — if any answer is “no,” change the tool or the niche, not the effort:</p>
+<ol>
+<li>Which professional tool do I know well enough to script against (or learn in two weeks)?</li>
+<li>Which specific step of that tool’s workflow eats hours and produces throwaway work today?</li>
+<li>Can an AI agent, wired into the tool’s own API, make that step 10x faster while keeping the result editable?</li>
+<li>What is broken about the current workaround (exporting to a web tool, re-doing mesh cleanup, rewriting posts)?</li>
+<li>Can I ship an MVP inside the tool within 90 days?</li>
+</ol>
+<p>The numbered path:</p>
+<ol>
+<li><strong>Pick the pro tool and interview 10 of its power users</strong> (Week 1). Blender, Godot, DaVinci Resolve, FreeCAD, Affinity — each has forums, subreddits, and Discords full of professionals. Ask one question: “which step do you redo most often, and how long does it cost you?” Cost: $0. Pitfall: picking a tool whose users are hobbyists — Blender works because its users invoice clients.</li>
+<li><strong>Read the scripting API and the MCP spec before writing anything</strong> (Week 1). Confirm the tool can be driven programmatically and that the painful step is reachable through it. 3D-Agent’s edge is that Blender’s Python API exposes nearly everything. Cost: $0. Pitfall: a step that requires human judgment mid-way can’t be automated end-to-end — target generation, not approval.</li>
+<li><strong>Build the thinnest in-tool loop</strong> (Week 2–3). One MCP tool, one command in the host app, output that lands back in the user’s own scene&#x2F;file. The demo is a 30-second screen recording of the tool working inside the app — not a website tour. Cost: $20&#x2F;mo AI subscription + model credits. Pitfall: building a separate web app; the whole point is that your product opens when their tool opens.</li>
+<li><strong>Seed 10 users from the interviews; charge from day one</strong> (Week 3). One flat low tier with a small credit pack. Watch where the output gets rejected — editability was 3D-Agent’s whole retention secret. Cost: $0. Pitfall: free users will praise you and never renew; the $9 tester tier filters for real pain.</li>
+<li><strong>Tier by usage, not by features</strong> (Week 4). Prompt credits, task depth, priority — the 3D-Agent ladder. If your audience is teams instead of professionals, flip to CaptureFlow’s ladder: solo $49, team $69&#x2F;seat, agency $99&#x2F;seat, with a founding-member discount that closes on a date. Pitfall: flat pricing — usage tiers grow with your users’ success.</li>
+<li><strong>Get the first payment receipt verified and publish it</strong> (Week 4). Stripe + a TrustMRR listing turns your dashboard into distribution; both cases this week market with their own verified numbers. Cost: $0. Pitfall: hiding the dashboard — verification is a moat in a market tired of fake screenshots.</li>
+<li><strong>Publish the screen recording where the pros already gather</strong> (Week 4). One post in the tool’s subreddit&#x2F;Discord with the real recording. Cost: $0. Pitfall: launching on general platforms (Product Hunt first) — pros hang out in their tool’s community, not on launch aggregators.</li>
+</ol>
+<p>The 30-day sprint: <strong>Week 1</strong> — 10 pro interviews + API feasibility check; <strong>Week 2–3</strong> — MVP loop built with coding agents; <strong>Week 3</strong> — 10 seed users, first paid tier live; <strong>Week 4</strong> — usage tiers, first verified receipt published, community launch.</p>
+<p><strong>Your first step this week</strong>: open the scripting docs of the professional tool you know best and find the three most-upvoted “is there a way to automate this?” threads in its community. One of those threads is your product — 3D-Agent was built on exactly that kind of pain, and it collects $6,600 a month for it.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>One MCP agent per scriptable pro tool.</strong> The 3D-Agent pattern generalizes: FreeCAD parametric fixes, DaVinci Resolve cut-list generation, Godot scene scaffolding, KiCad schematic audits. Target customer: professionals who bill by the hour. Entry: one MCP tool + one in-app command + usage-tier pricing. Startup cost: ~$125.</li>
+<li><strong>An agent spend guardrail.</strong> Google DeepMind engineer Jim Sproch posted a <strong>$35,000+ GitHub bill</strong> on December 20 — his coding agents (Claude Code, Codex) had been re-running GitHub Actions CI for weeks with the account defaulting to unlimited spend, about $12K already charged and $25K pending. Entry: a small dashboard that sets hard caps and alerts on CI minutes and agent API spend across GitHub&#x2F;Vercel&#x2F;LLM providers. Target: every solo builder running agents. Price: $9–19&#x2F;mo. Cost: one AI subscription.</li>
+<li><strong>Per-seat content repurposing for one niche.</strong> CaptureFlow proves 7 customers at ~$700 each beats 700 at $7. Apply the same seat ladder to one vertical’s content pipeline: coaches to LinkedIn, podcasters to newsletters, real-estate agents to listing copy. Startup cost: ~$20&#x2F;mo AI subscription; charge $49–99&#x2F;seat.</li>
+<li><strong>A $5-tier launch kit.</strong> Vercel’s new flat $5&#x2F;month plan (launched December 20) makes a fixed-cost home for landing pages, docs, and free lead-magnet tools. Entry: a ready-to-deploy kit — landing page + 3 free micro-tools + Stripe checkout — sold at $19–49 or given away for affiliate revenue. Cost: $5&#x2F;mo to run the demo.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>The verified-revenue median is $100, not $10,000.</strong> Stringers.io recomputed the distribution across <strong>1,778 apps connected to live payment APIs</strong>: 34.9% collected nothing in the last 30 days; among revenue-generating apps the median is <strong>$100&#x2F;month</strong>, the 90th percentile is <strong>$1,700</strong>, and only <strong>1.8% clear $10,000</strong> — yet 67% of MRR screenshots posted publicly claim $10K+. <em>What it means for you</em>: if a verified dashboard shows $1,700 a month, that is a top-10% outcome, not a failure — and any screenshot without a verification badge should be read as someone’s best month, not their average.</li>
+<li><strong>Vercel shipped a flat $5&#x2F;month plan.</strong> CEO Guillermo Rauch announced the “$5 Vercel plan” on December 20 — a fixed-price tier aimed squarely at side projects instead of usage-based surprises. <em>What it means for you</em>: the fixed cost of keeping an idea online just dropped below two coffees, which removes the last excuse for letting a validated side project die on a dead domain — and “runs for $5&#x2F;month” is now a legitimate line in your own product’s marketing.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Verified revenue</th>
+<th>Last-30-days cash</th>
+<th>Pricing</th>
+<th>Team</th>
+<th>Channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>3D-Agent (Guilherme + Hugo Caumo, Brazil)</td>
+<td>$6,639 MRR &#x2F; $41,916 all-time (Stripe via TrustMRR, Dec 20)</td>
+<td>$6,437 — down from ~$7,860 in early Dec</td>
+<td>Credit tiers by prompts&#x2F;depth&#x2F;priority; Stripe + Alipay</td>
+<td>2</td>
+<td>Blender community, MCP ecosystem</td>
+</tr>
+<tr>
+<td>CaptureFlow (Krystian Koronowski, Poland)</td>
+<td>$4,868 MRR &#x2F; $34,300 all-time (Stripe via TrustMRR, mid-Dec)</td>
+<td>$5,907 (Dec 7)</td>
+<td>Pro $49 · Business $69&#x2F;seat · Agency $99&#x2F;seat</td>
+<td>1</td>
+<td>LinkedIn audience, free tools, SEO</td>
+</tr>
+<tr>
+<td>Root News (“D”)</td>
+<td>$1,014 MRR &#x2F; $9,542 all-time (Superwall, Dec 20)</td>
+<td>~$1,082, +3% MoM</td>
+<td>$9.99&#x2F;mo · $34.99&#x2F;yr · 3-day trial</td>
+<td>1</td>
+<td>App Store search, no ads</td>
+</tr>
+</tbody></table>
+<p><strong>The takeaway</strong>: both winners this week stopped competing for attention and moved into their customer’s working environment — one inside Blender itself, one inside the team’s seat invoice. The verified median is $100 a month, which makes $6,639 a top-percentile outcome built by two people on roughly $125 of mandatory spend. Pick a tool professionals already pay for, live inside it, and let the receipt trail do the marketing.</p>
+<hr>
+<p><em>All figures above are payment-processor verified via TrustMRR, Superwall, and Stripe-connected dashboards unless marked founder-stated. Verification dates December 7–20, 2026. Nothing here is financial advice — verify against the live listings before you act.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>MCP</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>$5 App, $4,923 in 30 Days: 3 Solo Builds You Can Copy</title>
+    <url>/opc-report-2026-12-21-1600/</url>
+    <content><![CDATA[<h1 id="5-App-4-923-in-30-Days-3-Solo-Builds-You-Can-Copy"><a href="#5-App-4-923-in-30-Days-3-Solo-Builds-You-Can-Copy" class="headerlink" title="$5 App, $4,923 in 30 Days: 3 Solo Builds You Can Copy"></a>$5 App, $4,923 in 30 Days: 3 Solo Builds You Can Copy</h1><p><strong>OPC Report · December 21, 2026 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Three verified builds this week prove the same point from three different angles: the cheapest businesses to start are the ones that sit on top of something people <strong>already own</strong> or something you <strong>already know</strong>. A solo developer turned the forgotten iPad in your drawer into <strong>$4,923 in Stripe-verified revenue in 30 days</strong> — with a $5 one-time upgrade and zero subscription overhead. A Wall Street veteran packed 20 years of equity-research skills into a subscription data platform clearing <strong>$10K-$20K a month</strong> within weeks of launch. And a one-person meal-planning app in Spain crossed <strong>$1,306 in RevenueCat-verified MRR</strong> riding nothing but TikTok creator accounts. At the bottom of the stack, a French developer’s free browser game shows the honest floor — €78 so far — and the warm-outreach tactic he’s using to climb.</p>
+<h3 id="dustyPad-—-the-drawer-iPad-that-pays-4-923-in-30-days"><a href="#dustyPad-—-the-drawer-iPad-that-pays-4-923-in-30-days" class="headerlink" title="dustyPad — the drawer iPad that pays, $4,923 in 30 days"></a>dustyPad — the drawer iPad that pays, $4,923 in 30 days</h3><p>The pitch is one sentence: your old iPad becomes a Mac macro pad and widget board over local Wi-Fi. The solo developer behind dustyPad (tracked on ODDIG’s Stripe-verified revenue ledger, data as of December 19, 2026) founded the project on <strong>November 6, 2026</strong> and recorded first revenue on <strong>November 19</strong> — thirteen days later. In its first full 30 days it collected <strong>$4,923</strong>, with <strong>$5,441 all-time</strong>, averaging about <strong>$170 a day</strong> at the peak-to-date run rate.</p>
+<p>The pricing structure is the lesson. The core pad is <strong>free forever</strong> — a fully working product on hardware the customer already owns, which means zero acquisition friction and zero “does this actually work” skepticism. Themes and macros demonstrate the upgrade path inside the product, then a <strong>one-time $5 Pro license</strong> unlocks the rest. No subscription, no recurring book, no churn to manage. MRR is literally $0, and it doesn’t matter: this is a volume one-time-purchase business where the marginal cost of an additional customer is approximately nil.</p>
+<p>Why it fits the “small and beautiful” window perfectly: development cost is a spare-time coding effort, the distribution hook (everyone has a drawer iPad) is self-explanatory in one screenshot, and the $5 price point is an impulse purchase. No revenue numbers needed to be believed — they’re read straight from Stripe.</p>
+<h3 id="YieldDesk-—-20-years-of-Wall-Street-repackaged-at-10K-20K-a-month"><a href="#YieldDesk-—-20-years-of-Wall-Street-repackaged-at-10K-20K-a-month" class="headerlink" title="YieldDesk — 20 years of Wall Street, repackaged at $10K-$20K a month"></a>YieldDesk — 20 years of Wall Street, repackaged at $10K-$20K a month</h3><p><strong>Manish Hemrajani</strong> spent over 20 years on Wall Street — equity research, investor relations at public companies like Yatra Online and Coforge — before leaving corporate IR in early 2026. His product, <strong>YieldDesk</strong>, is a subscription research platform for income investors covering <strong>1,000+ securities</strong> (preferred stocks, baby bonds, covered-call ETFs, BDCs), scored with a proprietary <strong>Income Quality Score</strong> and backed by a pipeline that parses <strong>SEC EDGAR filings daily</strong> and alerts subscribers within 24 hours of material disclosures.</p>
+<p>The numbers, per the Indie Hackers case study: launched <strong>November 2026</strong> after roughly <strong>six months of part-discipline building</strong>, already generating revenue <strong>between $10K and $20K a month</strong>, with a <strong>10% free-to-paid conversion rate</strong>. He bootstrapped it as a <strong>two-person operation</strong> — Hemrajani owns product, front end, and billing; one teammate handles data modeling and backend pipelines. Stack: Next.js, Python, and SEC EDGAR’s free data. Channels: <strong>Meta and Reddit ads</strong> plus a <strong>weekly market digest</strong> email.</p>
+<p>He exceeds the strict “under $300” investment window on the time axis — six months of building is real work — but the cash outlay is dominated by his own labor and free government data. The copyable core isn’t the fintech niche; it’s the move: <strong>package professional expertise you already have into a screening&#x2F;alerting subscription on top of free public data.</strong> An accountant, a recruiter, a customs broker, a teacher — every profession has an equivalent of “fragmented, opaque data” that insiders navigate with spreadsheets.</p>
+<h3 id="Super-—-a-one-person-meal-planner-at-1-306-verified-MRR"><a href="#Super-—-a-one-person-meal-planner-at-1-306-verified-MRR" class="headerlink" title="Super — a one-person meal planner at $1,306 verified MRR"></a>Super — a one-person meal planner at $1,306 verified MRR</h3><p><strong>Ievgen Zinchenko</strong>, a solo founder in Spain, launched <strong>Super</strong> in June 2026: a React Native app (Expo) that plans your weekly meals and builds the grocery list automatically, with a Supabase backend and RevenueCat for billing. His TrustMRR page — verified directly through a RevenueCat API key, last synced December 19, 2026 — shows <strong>$1,306 MRR</strong> across <strong>192 active subscriptions</strong>, <strong>$13,036 all-time revenue</strong>, and a <strong>+33% jump versus the previous period</strong>. Pricing is <strong>€9.99&#x2F;month or €44.99&#x2F;year</strong>, running at roughly a 33% profit margin even after Apple and Google’s cut (reduced to 15% under the small-business programs).</p>
+<p>The growth channel is the part worth stealing: a <strong>network of TikTok creator accounts</strong> pushing short-form content at Spanish-speaking households. Six months from launch to $1.3K MRR is not overnight — Super ranks #1930 on TrustMRR — but the entire operation is one person, no funding, and the verified ledger is public. This is what the honest middle of the indie curve looks like: not $56K MRR headlines, but a real, compounding, sellable asset built in the open.</p>
+<h3 id="Reality-check-Kebab-Profitable-€78-and-counting"><a href="#Reality-check-Kebab-Profitable-€78-and-counting" class="headerlink" title="Reality check: Kebab Profitable, €78 and counting"></a>Reality check: Kebab Profitable, €78 and counting</h3><p>French developer <strong>@flexbox_</strong> (weshipit.today) shipped a free browser game where you quit your job with €1,500 and try to reach €270 of MRR — “the price of a kebab a day” — before savings run out. The game’s second job is to reach that same €270 itself, in one month, no ads. Standing as of mid-December: <strong>€81 gross &#x2F; €78.32 net</strong>, 3 of 10 “founder cards” sold at <strong>€27 each</strong> (you become a pixel-art character in the game, drawn from your photo within 72 hours). His move: <strong>no mass posting, no discounting</strong> — warm, one-at-a-time personal messages to people who already played or attended his local meetup, with a real scarcity cap (7 seats left) and a tripwire rule: if 20 messages produce fewer than 2 sales, fix the offer, not the effort. Include this one to calibrate: most first products look like this, and the discipline he’s showing is how they stop looking like this.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The two most copyable builds this week are dustyPad (hardware-you-already-own wedge) and YieldDesk (expertise-you-already-have wedge).</p>
+<h3 id="Path-A-The-“dormant-hardware”-play-dustyPad-style"><a href="#Path-A-The-“dormant-hardware”-play-dustyPad-style" class="headerlink" title="Path A: The “dormant hardware” play (dustyPad-style)"></a>Path A: The “dormant hardware” play (dustyPad-style)</h3><ol>
+<li><strong>Inventory the dead hardware around a niche.</strong> Old iPads, retired Android phones, ancient e-readers, spare laptops. Each has a community (r&#x2F;mac, r&#x2F;androidquestions, Home Assistant forums) full of owners who feel guilty about the drawer. Cost: $0.</li>
+<li><strong>Pick the single most obvious repurposing.</strong> dustyPad’s answer — “make it a second control surface for your Mac” — explains itself in one screenshot. If you need a paragraph, it’s the wrong idea.</li>
+<li><strong>Build the free core in 2-4 weekends with AI coding tools.</strong> Cursor or Claude Code for the app logic; local-network protocols (mDNS, WebSocket) are well-documented. Budget: $0-20 in API credits for a weekend project.</li>
+<li><strong>Ship free, with the upgrade visible inside.</strong> Themes, macros, extra widgets — the Pro features should be visible but locked, not hidden.</li>
+<li><strong>Charge once, $5-15, and say so plainly.</strong> One-time pricing removes the “will I keep paying” objection that kills utility-app conversions. Use Stripe Payment Links or Paddle; both handle one-time licenses without you writing billing code.</li>
+<li><strong>Post where the hardware owners already are</strong>, with a 30-second screen recording, not a landing page. Your first revenue should arrive within two weeks of launch — dustyPad took 13 days.</li>
+<li><strong>You can start this week:</strong> open your own junk drawer, list three devices, and write one sentence each for how a stranger would describe its second life. The one that needs no explanation is your product.</li>
+</ol>
+<h3 id="Path-B-The-“insider-data”-play-YieldDesk-style"><a href="#Path-B-The-“insider-data”-play-YieldDesk-style" class="headerlink" title="Path B: The “insider data” play (YieldDesk-style)"></a>Path B: The “insider data” play (YieldDesk-style)</h3><ol>
+<li><strong>Write down the data you touch at work that outsiders can’t easily get.</strong> Regulatory filings, price lists, tender calendars, credentialing requirements, permit timelines. The test: colleagues ask <em>you</em> where to find it.</li>
+<li><strong>Find the free public source of 80% of that data.</strong> Hemrajani built on SEC EDGAR — free. Your equivalent exists: government portals, open procurement databases, public registries. Cost: $0.</li>
+<li><strong>Define one proprietary score or alert.</strong> The Income Quality Score works because it’s <em>comparative</em> — one number across asset types. Your score should compress messy public data into one judgment people can act on.</li>
+<li><strong>Build the MVP as a weekly digest first, software second.</strong> A paid email newsletter with 20 hand-screened items validates willingness-to-pay in week 3 for ~$20 (a Stripe account and a landing page via Carrd or Framer). Automate the parsing only after 10 people pay.</li>
+<li><strong>Price at $29-99&#x2F;month.</strong> Niche professional data supports professional pricing; 10% free-to-paid (YieldDesk’s number) at $49 with 200 free readers is ~$1K MRR before you write a line of production code.</li>
+<li><strong>Seed with Meta&#x2F;Reddit ads only after organic proof</strong> — Hemrajani added paid channels on top of a working weekly digest, not before.</li>
+<li><strong>You can start this week:</strong> message 10 people in your former professional community and ask what data they squint at in spreadsheets every Monday. Their answer is your first score.</li>
+</ol>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Retired-tablet control panels for smart homes.</strong> Target: Home Assistant &#x2F; Hubitat owners with drawer tablets. Cut: a $5-10 one-time dashboard app optimized for e-ink and old screens. Start: ~$0, weekend build, post to r&#x2F;homeassistant.</li>
+<li><strong>Local-permit alert digests for contractors.</strong> Target: small renovation and HVAC firms that check city permit portals manually. Cut: $49&#x2F;month parsed-alert email for one metro area. Start: ~$20 (landing page + Stripe), scrape one city’s public portal.</li>
+<li><strong>Compliance-calendar SaaS for niche certifications.</strong> Target: food trucks, daycares, small clinics facing renewal deadlines across agencies. Cut: $29&#x2F;month deadline tracker with one proprietary “readiness score.” Start: a spreadsheet + paid digest MVP, under $50.</li>
+<li><strong>“Second life” one-time-license micro-apps for one hardware generation.</strong> The dustyPad pattern generalized: old Apple Watches as kitchen timers, old phones as security cams (existing), old Chromebooks as recipe kiosks (open). Start: $0-20 in AI tooling.</li>
+<li><strong>TikTok creator-account networks for boring utility apps.</strong> Target: your own product in a non-English market (Spanish, Portuguese household apps are under-served vs. English). Cut: revenue-share deals with 3-5 small creators instead of ad spend. Start: $0 cash, a revenue-share agreement template.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>ShipFast’s fall from $133K a month to $548.</strong> Marc Lou published his full 50-startup spreadsheet on December 17: ShipFast — the coding starter kit that once made $133,000 in April 2024 and $1.27M lifetime — earned <strong>$548 in November 2026</strong>, while his newsletter tool MailCheap made $3,823. Meanwhile Jonathan Wilke’s competing kit <strong>supastarter made $3,184 in November</strong> and overtook both of Lou’s flagship products combined, precisely because it was designed for AI coding agents: written instructions telling the agent where code goes and which checks to run. Lou’s own verdict: “I said AI killed ShipFast, but I was wrong” — the market didn’t die, it moved to buyers who now expect products to serve an AI workflow. <em>What it means for you:</em> don’t sell packaged knowledge AI gives away free; sell the version designed to be consumed by an AI-assisted buyer, or wrap it in data and service AI can’t regenerate.</p>
+<p><strong>The 1001-maker dataset puts numbers on the indie curve.</strong> John Rush’s IndieMakerList research (data as of December 17, 2026, CC BY 4.0, 1001 hand-researched maker profiles): <strong>36% work solo</strong>, 12% as a duo, <strong>31% build in public</strong>, <strong>40% of products launched since 2023 are AI products</strong> (vs 9% in 2018-2022), and makers who reach <strong>$10K MRR take a median of 5 years</strong> (upper bound; exact-year cases exist). Median self-reported revenue among the 272 who publish numbers is $30K&#x2F;month — with the explicit caveat that publicly visible makers with track records skew successful, so treat it as a ceiling, not an expectation. <em>What it means for you:</em> build in public from day one (a third of your peers do — it doubles as distribution), expect the first product to be training, and note that AI products are now the default genre, not the differentiator.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Who</th>
+<th>Investment</th>
+<th>Output</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>dustyPad</td>
+<td>Unnamed solo dev (ODDIG-tracked)</td>
+<td>Spare-time build, ~$0 cash</td>
+<td>$4,923 in 30 days, $5,441 all-time, Stripe-verified; $5 one-time Pro</td>
+<td>In-product upgrade path + hardware-owner communities</td>
+<td>Founded Nov 6 → first revenue Nov 19, 2026</td>
+</tr>
+<tr>
+<td>YieldDesk</td>
+<td>Manish Hemrajani + 1 (ex-Wall Street, 20 yrs)</td>
+<td>~6 months building, free EDGAR data, small ad budget</td>
+<td>$10K-$20K&#x2F;mo, 10% free-to-paid, 1,000+ securities</td>
+<td>Meta + Reddit ads, weekly digest</td>
+<td>Left IR early 2026 → launched Nov 2026</td>
+</tr>
+<tr>
+<td>Super</td>
+<td>Ievgen Zinchenko, solo, Spain</td>
+<td>Solo spare-time, React Native + Supabase, no funding</td>
+<td>$1,306 MRR, 192 subs, $13,036 all-time, RevenueCat-verified, ~33% margin</td>
+<td>TikTok creator-account network</td>
+<td>Launched Jun 2026 → verified MRR Dec 2026</td>
+</tr>
+<tr>
+<td>Kebab Profitable</td>
+<td>@flexbox_, solo, France</td>
+<td>Free browser game, ~€0</td>
+<td>€78.32 net; 3&#x2F;10 €27 founder cards; €270 goal by Dec 31</td>
+<td>Warm 1-to-1 outreach, real scarcity cap</td>
+<td>Shipped Nov 2026 → mid-Dec</td>
+</tr>
+</tbody></table>
+<p><strong>Sources:</strong> ODDIG dustyPad verified revenue report (Dec 19, 2026); Indie Hackers YieldDesk case study; TrustMRR Super page (RevenueCat-verified, synced Dec 19, 2026); Indie Hackers Kebab Profitable build-log; Marc Lou spreadsheet via X&#x2F;TrustMRR (Dec 17, 2026); IndieMakerList research (Dec 17, 2026).</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Build-In-Public</tag>
+        <tag>Case-Study</tag>
+        <tag>Side-Income</tag>
+      </tags>
+  </entry>
 </search>
