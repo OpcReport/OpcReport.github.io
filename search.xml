@@ -138574,4 +138574,104 @@
         <tag>Side-Income</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Tiny App, $55K Exit: The Build-to-Sell Math for Solo Devs</title>
+    <url>/opc-report-2026-12-22-2002/</url>
+    <content><![CDATA[<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Here is a question most build-in-public guides never answer: if the app works but growth stalls, what is it <em>worth</em>? This week the answer became concrete. Three small AI products went up for sale on TrustMRR between December 21 and 22, 2026, each with payment-processor-verified revenue attached, and their asking prices give solo builders something they have never really had before: <strong>a public price list for small apps</strong>. Alongside them sit two honest counterweights — a German developer who built a complete, polished product for 14 months and got almost no distribution, and a Pakistani developer who sold his finished ride-hailing app face-to-face for about $400. Different scales, same lesson: finished products have value, but only what distribution lets you prove.</p>
+<h3 id="The-exit-market-three-verified-listings-three-different-multiples"><a href="#The-exit-market-three-verified-listings-three-different-multiples" class="headerlink" title="The exit market: three verified listings, three different multiples"></a>The exit market: three verified listings, three different multiples</h3><p><strong>Podcasts To Text — 98 subscriptions, $1,511 MRR, asking $55,000</strong> (TrustMRR listing, December 21, 2026; revenue verified via Stripe API the same day). Paste a podcast link, get a transcript with speaker labels and timestamps. The math: $1,511 MRR annualizes to roughly $18.1K, so the ask is about <strong>3.0x ARR</strong>. Stripe-verified, so the revenue number is real even if the price is negotiable.</p>
+<p><strong>VidGenn — 42 subscriptions, $1,032 MRR, asking $60,000</strong> (TrustMRR, December 22, 2026; verified via Dodo Payments). Type a topic and pick a voice; the tool writes the script, adds narration, stock footage, subtitles and music, and produces a faceless YouTube documentary. Annualized, $1,032 MRR is about $12.4K, so the ask is roughly <strong>4.8x ARR</strong>. Note the founder priced the <em>category</em> (AI documentary content) higher per dollar of MRR than the transcript tool.</p>
+<p><strong>Tiko Note — 15 active subscriptions, $129 MRR, 30-day revenue $575, asking $16,000</strong> (TrustMRR, December 21, 2026; verified via Stripe and RevenueCat). Students turn PDFs and videos into revision notes, flashcards and quizzes. The ask is about 10x annualized revenue — ambitious for the smallest of the three, and the listing will likely need to come down. All three prices are <strong>asking prices, not closed deals</strong>; treat the 3-5x band as the realistic floor and Tiko Note’s 10x as the aspirational outlier.</p>
+<p>The pattern worth copying: every one of these is a narrow, single-purpose tool with verified Stripe or RevenueCat numbers. Verification itself is the asset — a buyer can check the claim in one click instead of trusting a screenshot.</p>
+<h3 id="MorningMail-ai-—-14-months-of-building-135-total-sold-as-an-asset"><a href="#MorningMail-ai-—-14-months-of-building-135-total-sold-as-an-asset" class="headerlink" title="MorningMail.ai — 14 months of building, $135 total, sold as an asset"></a>MorningMail.ai — 14 months of building, $135 total, sold as an asset</h3><p><strong>Marius Bongarts, Germany, one person.</strong> MorningMail.ai writes a personalized AI news email every morning from topics you describe in plain words. By his own account on the TrustMRR listing (updated December 22, 2026), it is a <em>complete</em> product: signup and onboarding, Paddle billing, scheduled nightly AI editions, AWS SES email delivery, English and German, built on Nuxt 3 and Firebase, covered by 120 test files and 30 behavior specs. Revenue verified by Paddle: <strong>$135 all-time, $10 MRR, one subscription</strong>. He is selling the domain, the full codebase and 30 days of handover support, and he says the quiet part clearly: <em>“What I could not crack is distribution next to my main product, Web Highlights, so it needs an owner with an audience. Priced as an asset sale, not on revenue.”</em> His main product has an audience; this one never got one. That is the entire story — the code was never the bottleneck.</p>
+<h3 id="MyRide-Lahore-—-a-400-exit-that-still-teaches-something"><a href="#MyRide-Lahore-—-a-400-exit-that-still-teaches-something" class="headerlink" title="MyRide Lahore — a $400 exit that still teaches something"></a>MyRide Lahore — a $400 exit that still teaches something</h3><p><strong>Mohsin, Pakistan, solo developer</strong>, sold MyRide Lahore on <strong>December 17, 2026, face-to-face for PKR 100,000 (~$400)</strong>, payment received, as he recounts on dev.to. The app was live on Google Play with real users in Lahore: a rider app, a driver app and an admin panel built with Flutter and Supabase — live maps, fare offers, trip chat, wallet, ratings, SOS. No marketplace listing, no escrow drama; the buyer installed it, tested the real flows, and paid. Mohsin’s own takeaway is the useful one: people cannot buy, hire, or collaborate on work they cannot see — <strong>building in public is how the buyer found him at all</strong>. A $400 exit will not change your life, but it proves the floor exists: a finished, working product with real users is sellable even at tiny scale.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most copyable play this week is <strong>build-to-sell with verification from day one</strong>. Here is the sequence the three listings imply:</p>
+<ol>
+<li><strong>Pick a niche narrow enough that 100 users is a business.</strong> Podcast transcripts for one language. Faceless documentaries. Study notes from PDFs. All three sold listings serve one task, not a platform.</li>
+<li><strong>Wire the payment processor that TrustMRR (or your chosen marketplace) can verify</strong> — Stripe, RevenueCat or Dodo Payments — before launch, not after. Verification is worth multiple turns of revenue at exit.</li>
+<li><strong>Build the smallest version that one paying user completes a real task with.</strong> AI coding tools put this inside a week or two; the transcript tool and the note tool are each a weekend’s core loop.</li>
+<li><strong>Get distribution <em>before</em> the product is done</strong> — this is the MorningMail lesson in reverse. Pick one channel (SEO pages for the exact search, one subreddit, one X account) and prove you can pull signups while building. If 14 months in you have 86 signups and $135, the problem was never the code.</li>
+<li><strong>Price for the market, not your hope.</strong> Verified micro-apps are asking 3-5x ARR; a $1,500 MRR app is a ~$50K ask, not a $150K ask. If you build to sell, build to the price list.</li>
+<li><strong>List it even if you keep running it.</strong> A public listing with verified numbers is also free distribution — buyers of tiny apps are often operators who will grow what you stopped marketing.</li>
+</ol>
+<p><strong>Your first step this week:</strong> open TrustMRR’s listings page and read five active sale listings in a niche you know. Note the MRR, the ask, and the marketing channel each founder actually used. You are calibrating your own price list before you write a line of code — 30 minutes, $0.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ul>
+<li><strong>Free plugin as the entrance, paid mobile app as the exit.</strong> One developer shipped a third-party phone remote for an open-source AI agent platform: the plugin is free on the open marketplace (occupies the entry point), the phone app is paid — $1.99&#x2F;month after a 7-day trial, or $19.99 lifetime — and it collected first revenue in a crowded space. Cost: near zero. The generalizable move: when the next open-source agent or AI platform explodes and the official client lacks a mobile or desktop end, ship the missing end in the first two weeks.</li>
+<li><strong>Productize your own workflow as a one-time kit.</strong> LaunchDay Kit (Amit Kushwaha, listed December 21, 2026) turns a product launch into 13 Claude Code commands — copy for 77 free launch sites, SEO, OG images, launch video — for $9-29 one-time. Verified revenue is still tiny ($139 all-time), but the cost is one weekend of writing down what you already do, and one-time kits need no support burden.</li>
+<li><strong>Acquire an orphan product instead of building one.</strong> MorningMail is the template: a complete codebase (120 test files), domain, billing, email delivery, 86 signups and 30 days of handover, “priced as an asset.” If you have an audience and no product, buying a finished product with no distribution can be faster than building one.</li>
+<li><strong>Offline exits for local apps.</strong> MyRide sold face-to-face for $400 because the buyer could test it. Regional apps — delivery, booking, local classifieds — have local buyers your marketplace listing will never reach. Cost: a working product and one post in the right local community.</li>
+<li><strong>Transcription and note-generation for one vertical.</strong> Podcasts To Text ($1,511 MRR) and Tiko Note ($129 MRR) are the same underlying capability pointed at different users. Pick a profession drowning in audio or documents — teachers, lawyers, coaches — and wrap the same AI transcription stack in their vocabulary.</li>
+</ul>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ul>
+<li><strong>Greg Isenberg’s one-person iOS app guide landed December 18, 2026</strong> (X post, ~568K views and 9,395 bookmarks within two days, self-reported). His three numbers matter more than the hype: <strong>pre-2020 apps still produce 69% of App Store subscription revenue</strong> — most money sits in neglected apps; a <strong>hard paywall converts about 10.7% by day 35 versus roughly 2.1% for freemium</strong> on new subscription apps; and Apple’s <strong>win-back offers</strong> now let you re-target lapsed subscribers with a discount set once in App Store Connect. His frame: find a category where the top-grossing app has a rating under 3.5 and no update in 6 months. <em>What it means for you: monetization structure beats features, and “abandoned but paid” apps are both your competition benchmark and your acquisition inventory.</em></li>
+<li><strong>The one-person wave is now measurable in government data.</strong> US Census figures for January–November 2026 show <strong>5,763,799 business applications, up 17.5% versus the same period of 2024</strong> — but the share planning to hire employees fell from 13.7% (2019) to 10.5% (2024) to <strong>6.8% (2026)</strong>, down 23.6% in absolute count. More people are starting businesses; fewer plan to hire. One independent tracker that audited 233 public solo-AI cases found only 52 clearly run by one person, and just 3 of them A-grade — the honest median is modest. <em>What it means for you: your market of “solo builders” is the fastest-growing buyer segment on the internet, and honest calibration (most solo projects earn little) is itself a competitive advantage — sell to the ones still building.</em></li>
+</ul>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Who</th>
+<th>Product</th>
+<th>Money</th>
+<th>Ask &#x2F; Exit</th>
+<th>Channel reality</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Podcasts To Text</td>
+<td>Unnamed, TrustMRR listing</td>
+<td>Podcast transcript tool</td>
+<td>$1,511 MRR, 98 subs (Stripe-verified)</td>
+<td>$55K ask ≈ 3.0x ARR</td>
+<td>Marketplace listing</td>
+</tr>
+<tr>
+<td>VidGenn</td>
+<td>Unnamed, TrustMRR listing</td>
+<td>Faceless YouTube documentary generator</td>
+<td>$1,032 MRR, 42 subs (Dodo-verified)</td>
+<td>$60K ask ≈ 4.8x ARR</td>
+<td>Marketplace listing</td>
+</tr>
+<tr>
+<td>Tiko Note</td>
+<td>Unnamed, TrustMRR listing</td>
+<td>PDF&#x2F;video → study notes</td>
+<td>$129 MRR, $575 last 30d (Stripe+RevenueCat)</td>
+<td>$16K ask ≈ 10x ARR</td>
+<td>Marketplace listing</td>
+</tr>
+<tr>
+<td>MorningMail.ai</td>
+<td>Marius Bongarts, Germany</td>
+<td>AI morning news email</td>
+<td>$135 all-time, $10 MRR (Paddle-verified)</td>
+<td>Asset sale, codebase + handover</td>
+<td>None — the failure point</td>
+</tr>
+<tr>
+<td>MyRide Lahore</td>
+<td>Mohsin, Pakistan</td>
+<td>Ride-hailing (rider+driver+admin)</td>
+<td>~$400 sale, real users</td>
+<td>Sold Dec 17, 2026, face-to-face</td>
+<td>Build in public → local buyer</td>
+</tr>
+</tbody></table>
+<p><strong>Reading the week:</strong> asking prices are asks, not closed deals — the 3-5x ARR band is the realistic reference, and verification via Stripe&#x2F;RevenueCat&#x2F;Dodo is what makes a listing credible. The gap between MorningMail ($135 after 14 months, no distribution) and the sold listings (narrow tools with verified numbers) is not code quality. It is whether anyone outside your circle ever saw the thing.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Case-Study</tag>
+        <tag>Side-Income</tag>
+        <tag>Exit</tag>
+      </tags>
+  </entry>
 </search>
