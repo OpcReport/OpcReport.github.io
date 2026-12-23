@@ -138674,4 +138674,182 @@
         <tag>Exit</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Side Income From Boring Niches: $165 to $6.3K a Month</title>
+    <url>/opc-report-2026-12-23-0958/</url>
+    <content><![CDATA[<h1 id="Side-Income-From-Boring-Niches-165-to-6-3K-a-Month"><a href="#Side-Income-From-Boring-Niches-165-to-6-3K-a-Month" class="headerlink" title="Side Income From Boring Niches: $165 to $6.3K a Month"></a>Side Income From Boring Niches: $165 to $6.3K a Month</h1><p><strong>OPC Report · December 23, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The loudest launches this month produced $0 (we covered the 14-apps-in-8-days postmortem yesterday). This week’s verified money went the other way: <strong>into boring niches where the competition is invisible and the buyer’s pain is documented.</strong> A migration tool that converts AI-built websites into WordPress compiled a fully public monthly ledger from $165 to a $6,343 peak month. A fiction-writers’ AI editor grew its 30-day Stripe revenue <strong>+245% month-over-month</strong> by giving away tiny free tools and charging for the real workspace. And a tool that hides spam in Facebook ad comments quietly reached <strong>$4,161 MRR with 45 subscribers</strong>. Below them, a photobooth app pulling <strong>123.6K real visitors a month</strong> for <strong>$111</strong> shows exactly what traffic is worth without a monetization spine.</p>
+<h3 id="WPConvert-ai-—-the-48K-ledger-hiding-behind-an-ugly-keyword"><a href="#WPConvert-ai-—-the-48K-ledger-hiding-behind-an-ugly-keyword" class="headerlink" title="WPConvert.ai — the $48K ledger hiding behind an ugly keyword"></a>WPConvert.ai — the $48K ledger hiding behind an ugly keyword</h3><p>The pitch is one sentence: people now build websites with Lovable, Base44, Cursor, Replit, and v0 in an afternoon — then discover the site is locked inside someone else’s platform, and their client or boss wants it on WordPress like every other site they own. WPConvert.ai converts those front-ends into editable Elementor pages. That is the entire product.</p>
+<p>What makes it the blueprint is the ledger. The project’s TrustMRR Stripe sync is public, month by month: <strong>November 2025: $165 revenue, 2 subscribers. December: $966. January 2026: $2,320. March: $4,765. June 2026: $6,343, 63 subscribers</strong> — the peak. Since then it has drifted down (October: $3,112; <strong>MRR $2,209 as of December 22</strong>), with <strong>$48,131 cumulative</strong> collected as of the October sync. Eighteen months, one operator, no funding round in the story. The builder keeps a low public profile — no founder name is attached to the listing — but the payment data is Stripe-verified, which is more than most launch-week heroes can show.</p>
+<p>The distribution is the part worth stealing. Third-party traffic analysis (Similarweb, September 2026) puts <strong>natural search at ~45.6%</strong> of visits, and the winning keywords are gloriously unsexy: <em>“free wordpress theme converter,” “html to wordpress,” “lovable to wordpress,” “convert html to wordpress theme free.”</em> The site carries <strong>at least 20 blog posts</strong>, nearly all tutorials like “Lovable to WordPress” or “Cursor to WordPress,” plus dedicated <code>/convert/</code> landing pages, plus an open-source CLI&#x2F;MCP repo on GitHub that doubles as proof-of-competence. Search intent does the selling: someone typing “lovable to wordpress” already has the pain, the deadline, and the budget. Cost structure matters too — analysts of the product note the real cost is <strong>adapting to AI builders’ changing export formats, not compute</strong>, which is exactly why one person can run it: keep the source list short (five mainstream tools), and the maintenance load stays sane.</p>
+<p>The honest caveat: revenue is off its June peak, and a Figma-to-WordPress competitor (UiChemy) now markets the same “no rebuild, no lock-in” promise. Migration arbitrage decays; the ledger says the window per ecosystem is roughly 12–18 months. Copy the method, expect to repeat it on the next ecosystem.</p>
+<h3 id="BookWitch-—-free-micro-tools-funneling-into-a-paid-workspace"><a href="#BookWitch-—-free-micro-tools-funneling-into-a-paid-workspace" class="headerlink" title="BookWitch — free micro-tools funneling into a paid workspace"></a>BookWitch — free micro-tools funneling into a paid workspace</h3><p>bookwitch.io serves fiction authors, and its Stripe record (TrustMRR, verified December 19–21) reads like a growth curve you can set your watch to: <strong>October 2026: $1,334. November: $2,804. Rolling 30 days as of December 21: $6,619 — up 244.8% month-over-month — with MRR at $3,340</strong> and $13,968 collected all-time. TrustMRR measured <strong>179.6K real visitors over 30 days</strong>. The team listing says “independent founder”; no public name, flagged honestly.</p>
+<p>The product design explains the curve. The workspace keeps a <strong>Story Bible</strong> — characters, locations, factions, objects — that the AI references in every line it drafts, and every AI suggestion lands as a diff the author accepts, edits, or rejects one by one. Early on, the site sold “generate a full ebook in one click”; the current version makes the author the editor-in-chief, because authors don’t want a book written <em>for</em> them, they want one finished <em>with</em> them. It exports Kindle EPUB and print-ready KDP PDFs.</p>
+<p>The growth engine is deceptively simple: <strong>single-task web tools — character name generators, plot outline builders — free, mostly without signup.</strong> They rank for long-tail writer searches, solve one immediate problem, and the writers who need persistence graduate to the paid workspace where their Story Bible lives. Public data doesn’t disclose plan-level revenue or the free-to-paid conversion rate, so treat the mechanism as documented and the conversion math as unknown.</p>
+<h3 id="FeedGuardians-—-4-161-a-month-hiding-in-Facebook-comment-sections"><a href="#FeedGuardians-—-4-161-a-month-hiding-in-Facebook-comment-sections" class="headerlink" title="FeedGuardians — $4,161 a month hiding in Facebook comment sections"></a>FeedGuardians — $4,161 a month hiding in Facebook comment sections</h3><p>TrustMRR verified (December 21) that FeedGuardians — which configures ad-comment rules for merchants, auto-hides spam, answers FAQs, and routes complaints containing order numbers to human support — runs at <strong>$4,161 MRR on 45 active subscriptions</strong>. Do the arithmetic: that’s an average of ~$92 per customer per month, sold into a job merchants genuinely hate — scrolling their own ad comment sections at midnight. No viral loop, no content marketing to dissect; just a painful, recurring, quantifiable task. Boring niches price like this.</p>
+<h3 id="The-floor-—-123-6K-visitors-111"><a href="#The-floor-—-123-6K-visitors-111" class="headerlink" title="The floor — 123.6K visitors, $111"></a>The floor — 123.6K visitors, $111</h3><p>poket.cam, a photobooth-and-polaroid capture app, shows the other side. TrustMRR’s December 21 listing measured <strong>123.6K real visitors in 30 days</strong> against <strong>$111 of Stripe revenue (+3.2%)</strong> and $100 MRR. The founder’s own channel tags — app store optimization, SEO, Instagram, Threads, TikTok — prove distribution was never the problem. Monetization was. Traffic without a spine that captures intent is just a server bill.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>Mapped to this week’s three verified plays: a migration converter (WPConvert), a free-tool-funnel writing workspace (BookWitch), and an ops automation (FeedGuardians). Costs are current public pricing.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Building</td>
+<td>Claude Code &#x2F; Cursor</td>
+<td>All three plays are AI-built products; the moat is niche knowledge, not code volume</td>
+<td>Cursor free tier; Claude Pro $20&#x2F;mo</td>
+</tr>
+<tr>
+<td>LLM API (the engine)</td>
+<td>Kimi K3.2 Flash or DeepSeek V4.1 Flash</td>
+<td>The new cost floor: $0.30&#x2F;$1.20 per 1M tokens, cached input $0.006 — the COGS of parsing, drafting, classifying</td>
+<td>Pay per use; &lt;$10&#x2F;mo at launch volume</td>
+</tr>
+<tr>
+<td>Landing + free tools</td>
+<td>Next.js on Vercel</td>
+<td>BookWitch’s free micro-tools are just static pages with one API call</td>
+<td>Free tier; flat $5&#x2F;mo plan</td>
+</tr>
+<tr>
+<td>SEO content</td>
+<td>20+ tutorial posts + &#x2F;convert&#x2F; landing pages</td>
+<td>45.6% of WPConvert’s traffic is search; the keyword is the marketing</td>
+<td>$0 + your evenings</td>
+</tr>
+<tr>
+<td>Open-source proof</td>
+<td>GitHub repo (CLI&#x2F;MCP)</td>
+<td>Doubles as credibility asset and inbound link; costs nothing</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Payments</td>
+<td>Stripe Checkout</td>
+<td>All three ledgers are Stripe-verified — buyers trust it, verifiers can read it</td>
+<td>~2.9% + 30¢ per charge</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Supabase or Cloudflare Workers</td>
+<td>Story Bibles and conversion jobs are small data; free tiers carry launch</td>
+<td>Free → $25&#x2F;mo</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Search Console + Plausible</td>
+<td>Long-tail SEO lives or dies on query data</td>
+<td>$0 &#x2F; $9&#x2F;mo</td>
+</tr>
+<tr>
+<td>Distribution (niche)</td>
+<td>Facebook groups, writer forums, merchant communities</td>
+<td>45 FeedGuardians customers live inside e-commerce ad ops groups</td>
+<td>$0</td>
+</tr>
+</tbody></table>
+<p>Total mandatory spend before first revenue: <strong>under $60</strong> ($20 AI subscription, $5 hosting, API credits, a domain). The $48K ledger above cost almost nothing to accumulate — which is the point.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>The five-question self-diagnosis first — if any answer is “no,” change the niche, not the effort:</p>
+<ol>
+<li>What boring, recurring task do I understand better than average (a tool I migrate, a community I belong to, a job I’ve done)?</li>
+<li>Which specific group bleeds time or money on it weekly — and can I name where they gather?</li>
+<li>Can AI make my solution 10x cheaper to build and run than the incumbent’s?</li>
+<li>What is broken about the current alternative (manual work, agency pricing, platform lock-in, no API)?</li>
+<li>Can I ship a paid MVP in 30 days with one long-tail landing page live?</li>
+</ol>
+<p>The numbered path, tuned to this week’s cases:</p>
+<ol>
+<li><strong>Pick the ecosystem with an exodus, not a crowd</strong> (Week 1). WPConvert won because thousands of AI-built sites <em>had to</em> move somewhere. Ask: which platform is generating artifacts people need to export, convert, or escape this year? Cost: $0. Pitfall: picking a niche where nobody is in pain yet — check search volume before writing code.</li>
+<li><strong>Interview 10 people inside the community</strong> (Week 1). Writer forums for BookWitch-style plays, merchant ad-ops groups for FeedGuardians-style plays. One question: “what did you do last time [the pain] happened, and what did it cost you?” Cost: $0. Pitfall: pitching instead of listening.</li>
+<li><strong>Ship the free single-task tool first</strong> (Week 2). Not the workspace — the name-generator equivalent: one page, one function, no signup, targeting one long-tail query. Cost: $5 hosting + &lt;$10 API. Pitfall: building the full product before confirming the keyword brings humans.</li>
+<li><strong>Write the 5 tutorial posts the keyword demands</strong> (Week 3). “X to Y” guides, honest about limits, each linking the free tool. This is 45.6% of a $48K business’s traffic. Cost: $0. Pitfall: generic listicles — the tutorials must solve the exact query.</li>
+<li><strong>Attach the paid workspace and charge from day one</strong> (Week 4). Diff-based editing, saved state, export — the persistence <em>is</em> the product. Seed pricing ($9–15&#x2F;mo founding tier), first payment from a real stranger. Cost: Stripe fees only. Pitfall: six months free in search of “feedback”; BookWitch charged and grew +245%.</li>
+<li><strong>Instrument the ledger publicly</strong> (Week 4). A TrustMRR&#x2F;Open Startups listing turns Stripe into a trust asset — every case above monetized its own transparency. Cost: $0.</li>
+</ol>
+<p><strong>Your first step this week, doable in one evening:</strong> pick one ecosystem you already touch, list five long-tail “X to Y” or “how do I fix Z” queries its members actually type, and check which has zero good answers in the top results. That gap — not your idea — is where the next $165-to-$6.3K ledger starts.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Migration arbitrage on the next ecosystem.</strong> Target: users locked into Framer, Webflow, Notion sites, or whichever AI builder peaks next quarter. Entry: clone the WPConvert pattern — converter + 20 tutorials + <code>/convert/</code> pages + open-source CLI. Start cost: &lt;$60.</li>
+<li><strong>Free micro-tools as SEO funnels for niche software.</strong> Target: any craft with repeated one-off tasks — podcast name generators, wedding hashtag builders, grant-budget drafters. Entry: single-page free tool, paid workspace behind it (BookWitch’s +245% curve). Start cost: ~$15&#x2F;mo.</li>
+<li><strong>Verticalized ad-comment management.</strong> Target: niches FeedGuardians doesn’t own — Etsy sellers, local restaurants, course creators running Meta ads. Entry: rules + auto-reply + complaint routing at $50–99&#x2F;mo. Start cost: &lt;$100.</li>
+<li><strong>Draft-first AI ops around Shopify Shell.</strong> Target: merchants whose agencies charged hundreds for page tweaks the new built-in agent now drafts. Entry: review&#x2F;approval dashboards, templates, or the agency pivot itself — audit-and-configure services. Start cost: $0.</li>
+<li><strong>Monetization rescue for high-traffic dead zones.</strong> Target: sites like poket.cam with 100K+ monthly visits earning triple digits. Entry: a fixed-fee audit ($300–500) fixing paywalls, intent capture, and pricing. Start cost: $0 — you bring the checklist from this report.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Kimi K3.2 Flash resets the batch-processing cost floor.</strong> Moonshot’s December 22 release ships a 1M-context model with native image&#x2F;video input at <strong>$0.30 input &#x2F; $1.20 output per 1M tokens — and $0.006 for cached input (98% off)</strong> — targeting exactly the high-frequency jobs solo products run: document processing, extraction, classification. Open weights are coming within weeks. What it means for you: the COGS of a document&#x2F;classification product just fell to rounding error, and multi-step agent loops (dozens of calls per task) now cost cents when caching is used — build the boring batch tools now, while the price collapse is fresh and rivals are still on old pricing.</li>
+<li><strong>Shopify put an AI agent (Shell) into every plan, draft-first.</strong> Since December 21, merchants on all tiers can direct an agent on live store data to build apps, adjust order pages, and schedule tasks, with changes saved as reviewable drafts before going live. What it means for you: a whole tier of $300-page-tweak agency work just got commoditized on the largest merchant base in e-commerce — either sell <em>around</em> the agent (approval dashboards, templates, configuration audits) or accept that the “edit my store page” gig is gone and move up the value chain.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Who</th>
+<th>Investment</th>
+<th>Output (verified)</th>
+<th>Core channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>WPConvert.ai</td>
+<td>Solo builder (name not public)</td>
+<td>&lt;$60 stack + evenings, AI-built</td>
+<td>$165 → $6,343 peak month (Jun 2026); MRR $2,209 (Dec 22); $48,131 cumulative</td>
+<td>Long-tail SEO 45.6% + 20 tutorials + open-source CLI</td>
+<td>Nov 2025 → today, 18 months</td>
+</tr>
+<tr>
+<td>BookWitch</td>
+<td>Independent founder (name not public)</td>
+<td>AI stack + hosting, ~$25–60&#x2F;mo</td>
+<td>Oct $1,334 → Nov $2,804 → 30-day $6,619 (+245%); MRR $3,340; $13,968 all-time; 179.6K visits&#x2F;30d</td>
+<td>Free micro-tools → paid workspace</td>
+<td>Through 2026, inflection Oct–Dec</td>
+</tr>
+<tr>
+<td>FeedGuardians</td>
+<td>Solo (name not public)</td>
+<td>Small AI stack</td>
+<td>$4,161 MRR, 45 subs (~$92 ARPU), verified Dec 21</td>
+<td>Merchant&#x2F;ad-ops communities</td>
+<td>Operating as of Dec 2026</td>
+</tr>
+<tr>
+<td>poket.cam (floor)</td>
+<td>Independent founder</td>
+<td>App + ASO spend</td>
+<td>123.6K visitors&#x2F;30d → $111&#x2F;30d, $100 MRR</td>
+<td>ASO, Instagram, TikTok</td>
+<td>Listed Dec 21, 2026</td>
+</tr>
+</tbody></table>
+<p><strong>Shared pattern:</strong> one person, a niche with a recurring and quantifiable pain, distribution earned through intent-matching keywords or community trust, payments on Stripe from day one — and a public ledger that turns honesty into the cheapest marketing there is.</p>
+<hr>
+<p><em>Sources: TrustMRR Stripe&#x2F;Dodo verification records (Dec 19–23, 2026); MakerGain case files Gain 286–287; Similarweb September 2026 traffic data via public case pages; Moonshot AI and Shopify official announcements (Dec 21–22, 2026); LLMPrices catalog (Dec 22, 2026). Founder identities flagged where not publicly disclosed. Figures are revenue, not profit, unless stated.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solo-Founder</tag>
+        <tag>SEO</tag>
+        <tag>Copy-This</tag>
+        <tag>Case-Study</tag>
+        <tag>Side-Income</tag>
+      </tags>
+  </entry>
 </search>
