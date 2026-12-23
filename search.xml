@@ -138852,4 +138852,98 @@
         <tag>Side-Income</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Zero Ad Spend to $3K MRR: How Solo Founders Find Customers</title>
+    <url>/opc-report-2026-12-23-1025/</url>
+    <content><![CDATA[<h1 id="Zero-Ad-Spend-to-3K-MRR-How-Solo-Founders-Find-Customers"><a href="#Zero-Ad-Spend-to-3K-MRR-How-Solo-Founders-Find-Customers" class="headerlink" title="Zero Ad Spend to $3K MRR: How Solo Founders Find Customers"></a>Zero Ad Spend to $3K MRR: How Solo Founders Find Customers</h1><p><strong>OPC Report · December 23, 2026 · Case Collection Edition</strong></p>
+<hr>
+<p>Ask a struggling indie founder where their users should come from and you will usually get a shrug in the direction of “SEO takes a year, ads cost money I don’t have.” This week’s verified ledgers say there are at least three doors, and none of them require a budget. One person sells X data to AI agents and crossed <strong>$3,086 MRR</strong> with 91 subscribers — Stripe-verified this month. A Czech developer built a lead-finding tool whose customers come <strong>100% from Reddit</strong> — two posts a week, nothing else, <strong>$3,300 MRR</strong> in ten months. And a US founder with a domain authority of literally zero pulled <strong>$2,979 MRR</strong> purely off his own 5,827-person X following.</p>
+<p>Three different distribution models, one shared discipline: they all went where their buyers were already standing, and they all hit roughly $3K a month without spending a cent on ads.</p>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><h3 id="Xquik-—-sell-the-data-layer-to-the-agents-themselves"><a href="#Xquik-—-sell-the-data-layer-to-the-agents-themselves" class="headerlink" title="Xquik — sell the data layer to the agents themselves"></a>Xquik — sell the data layer to the agents themselves</h3><p>The sharpest new angle this month: don’t build an app for humans, sell raw data to the software that works for them. <strong>Xquik</strong> packages X (Twitter) data as a REST API, an MCP server, webhooks, and SDKs — sold to developers, data teams, and AI agents that need reliable X data without building and maintaining their own scrapers. Roughly <strong>3,900 B2B users</strong> are on the platform.</p>
+<p>The money, verified through TrustMRR’s Stripe API sync on <strong>December 14, 2026</strong>: <strong>MRR $3,086, 91 active subscriptions, $6,842 collected over the last 30 days, $50,864 all-time</strong>. The previous TrustMRR entry was dated October 16, 2026 — meaning most of this MRR was assembled in a two-month window, driven by the agent ecosystem’s appetite for structured data feeds.</p>
+<p>The pricing architecture is worth copying on its own: pay-as-you-go credit packs starting at <strong>$10, and the credits never expire</strong>; monthly plans at <strong>$20, $99, or $199</strong>, with unused credits rolling over. Nobody is punished for a slow month, which is exactly what makes developers stay. The operation carries a “nearly autonomous” autonomy rating — one person, API-only, no rendering, no human support queue worth mentioning.</p>
+<p>Two honest flags: the operator keeps a low public profile and no founder name is attached to the listing, so you are copying the <em>model</em>, not a person’s playbook. And scraping-dependent data businesses carry platform risk — X can change terms, rate limits, or pricing at any time. The moat is not the data; it is being the reliable, already-integrated pipe.</p>
+<h3 id="Leadverse-—-100-of-customers-from-Reddit-two-posts-a-week"><a href="#Leadverse-—-100-of-customers-from-Reddit-two-posts-a-week" class="headerlink" title="Leadverse — 100% of customers from Reddit, two posts a week"></a>Leadverse — 100% of customers from Reddit, two posts a week</h3><p><strong>Jakub Mužík</strong> is a Salesforce developer in the Czech Republic with eight years at his day job, a newborn baby, and a side project ledger that is unusually honest: before Leadverse, he shipped <em>countless</em> apps — his words — and nearly all of them made <strong>$0</strong>.</p>
+<p>The idea came from Reddit itself: he saw a viral post where someone offered to find posts of people actively asking for solutions, and hundreds of commenters wanted that as a product. That thread was his validation — demand collected before a line of code. He built the MVP in about a month on a deliberately boring stack: <strong>React, Supabase, Stripe, Resend</strong>. Leadverse takes your product description and continuously surfaces social media posts where people are actively asking for your category of tool — so you sell to people already raising their hands instead of cold-emailing strangers.</p>
+<p>Ten months in (self-reported in his August 2026 Indie Hackers interview): <strong>MRR $3,300, 130+ paying customers, $20,000+ cumulative</strong>. Every single customer came from Reddit. The method: two posts a week, plus the recursive trick — <strong>he uses his own product to find the people asking for products like his own</strong>.</p>
+<p>The pricing experiments are more valuable than the price points. Switching the display currency from <strong>euros to dollars raised conversion</strong> with nothing else changed — buyers worldwide read USD as “standard pricing.” A <strong>credit-card-required 7-day trial</strong> replaced freemium and raised lead quality: his LLM calls were ~<strong>90% of operating cost</strong>, so every freeloader burned real money. Adding a <strong>custom-pricing tier</strong> landed 30+ customers above the sticker price. One structural warning: 100% single-channel revenue is strong while it works and fragile the day it doesn’t — Reddit moderators can change the rules overnight.</p>
+<h3 id="Ad-Machine-—-a-DR-0-site-that-doesn’t-need-Google"><a href="#Ad-Machine-—-a-DR-0-site-that-doesn’t-need-Google" class="headerlink" title="Ad Machine — a DR-0 site that doesn’t need Google"></a>Ad Machine — a DR-0 site that doesn’t need Google</h3><p><strong>Jake Baumann</strong> (US, founded December 2025) built Ad Machine: upload one product photo and it generates <strong>100+ ad creatives</strong> fitted to Meta, TikTok, and Google formats in about two minutes. The buyer is the small brand or solo agency that can’t justify a designer.</p>
+<p>Here is the part that breaks the usual cold-start story: his domain authority is <strong>0</strong>. No backlinks, no SEO traffic, nothing from Google. TrustMRR’s Stripe-verified snapshot (June 18, 2026 — the oldest ledger of this week’s three, so treat it as a case study rather than a live pulse): <strong>MRR $2,979, 32 active subscriptions, $22,558 all-time, roughly 50 users</strong>. The distribution engine was Baumann’s own <strong>5,827 X followers</strong> — product posts to people who already trusted his judgment, converting at a rate that turned ~50 users into 32 payers, about <strong>64%</strong>. The pricing ladder (<strong>$59 &#x2F; $129 &#x2F; $300</strong>) produced an ARPU near <strong>$93</strong>: buyers skip the entry tier and go straight to the plans that match real ad volume.</p>
+<p>The lesson is not “get 5,827 followers first.” It is that audience compounds across products and costs $0, while SEO takes 6–12 months and paid ads rent attention. Six months of posting about your build is a distribution asset that every future launch inherits.</p>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most copyable of the three is <strong>Leadverse</strong>, because it assumes no audience, no SEO age, and no budget — only your evenings. The numbered version:</p>
+<ol>
+<li><strong>Find the demand thread before building anything.</strong> Search your niche subreddits for phrases like “is there a tool that” or “looking for a solution” from the last 30 days. Mužík’s trigger was a single viral post where hundreds of people asked for the same thing. If you can’t find the pain being voiced, don’t build yet.</li>
+<li><strong>Build the MVP in four weeks on a boring stack.</strong> React + Supabase + Stripe + Resend did the whole job. No microservices, no custom infra — every hour spent on architecture is an hour not spent posting.</li>
+<li><strong>Charge from day one, and gate the trial with a card.</strong> Freemium + expensive LLM calls is how solo AI products bleed to death. A card-required 7-day trial filters out people who will never pay. Mužík’s conversion went <em>up</em> when the trial got narrower.</li>
+<li><strong>Price in USD, even if you live in euros or yuan.</strong> It cost him nothing to switch and conversion improved immediately. Add a “custom pricing” line for B2B buyers — a third of his customers paid off-menu.</li>
+<li><strong>Post twice a week, in the buyer’s own words.</strong> Not “check out my product” posts — replies and threads that answer the exact question your tool solves. And if your product finds demand posts, let it find posts about your own category first.</li>
+<li><strong>Watch your LLM bill like payroll.</strong> ~90% of his operating cost is API calls. Cache aggressively, pick the cheapest model that clears the quality bar, and batch what can be batched.</li>
+</ol>
+<p>The <strong>Xquik route</strong> is the second copyable path, for builders who prefer code to posting: package any dataset or workflow you can legally access as a clean REST API + <strong>MCP server</strong>, price it as non-expiring prepaid credits, and list it wherever agent builders look for tools. The agent economy needs thousands of small data feeds, and almost none of them exist yet.</p>
+<p><strong>Your first step this week:</strong> open Reddit, search your own niche for “is there a tool” posts from the past month, and save 20 of them. That list is your validation data, your sales pipeline, and your feature roadmap — before you write any code.</p>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Reddit lead-finding as a done-for-you service for local niches.</strong> Target: dentists, roofers, real-estate agents who will never run Leadverse themselves. Entry: do it manually with saved searches first — a concierge version needs $0 in tools and teaches you the workflow before you automate it.</li>
+<li><strong>MCP servers for niche public data.</strong> Target: AI-agent developers hunting for feeds (city permit records, event calendars, court filings, sports stats). Entry: one API wrapper + one MCP endpoint, ~$10&#x2F;month hosting, sell via non-expiring credit packs the Xquik way.</li>
+<li><strong>Ad-variation audits for small e-commerce brands.</strong> Target: shops with one product photo and flat ad performance. Entry: a human-plus-template workflow (no AI infra needed at first) delivering 30 caption-and-layout variations per shoot, $50–$100 per batch.</li>
+<li><strong>Freemium-to-paid-trial teardown consulting.</strong> Target: indie AI SaaS founders burning money on free-tier LLM calls. Entry: a fixed-price audit ($150–$300) recommending trial architecture, currency, and tier design — every recommendation above is your checklist.</li>
+</ol>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. The December verified-market snapshot is out.</strong> TrustMRR-derived tracking of 239 payment-verified products (data as of December 23, 2026) shows a median MRR of <strong>$9,303</strong>, with <strong>52 products in the $1K–5K band</strong>. Among the 89 products that disclose their channels: <strong>SEO 56%, X&#x2F;Twitter 31%, TikTok 30%</strong> — and Content Creation is the most crowded category in the $1K–10K band (17 products, median MRR $3,527). <em>What it means for you:</em> even when you launch on Reddit or X, 56% of your eventual competitors’ traffic comes from search — give every tool a searchable, intent-matching page from day one, and think twice before crowding into generic content tools.</p>
+<p><strong>2. The real median is $150, not $9,303.</strong> The 239-product list above is the curated top; the full set of <strong>5,602 payment-verified projects</strong> tracked across TrustMRR in December shows a <strong>median MRR of about $150</strong>. The three founders above sit in the top few percent. <em>What it means for you:</em> plan your runway and your day-job exit against the median, not the case-study headlines — and remember most winners (including this week’s examples) took 6–18 months of zero-revenue shipping to get there.</p>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Product</th>
+<th>Verified numbers</th>
+<th>Timeline</th>
+<th>Main channel</th>
+<th>Startup cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Xquik</td>
+<td>One person (name not public)</td>
+<td>X-data API + MCP server for AI agents</td>
+<td>Stripe via TrustMRR, Dec 14, 2026: $3,086 MRR, 91 subs, $6,842 last 30 days, $50,864 all-time</td>
+<td>Most MRR assembled Oct–Dec 2026</td>
+<td>Agent&#x2F;developer ecosystem (API + MCP listings)</td>
+<td>Minimal — API-only architecture; ~autonomous</td>
+</tr>
+<tr>
+<td>Leadverse</td>
+<td>Jakub Mužík (Czech Republic)</td>
+<td>Finds social posts of people actively seeking your product</td>
+<td>Self-reported (Indie Hackers, Aug 2026): $3,300 MRR, 130+ customers, $20K+ all-time</td>
+<td>MVP ~1 month; 10 months to $3,300 MRR</td>
+<td>Reddit only — 2 posts&#x2F;week + own product for own leads</td>
+<td>~$0 marketing; ~90% of costs are LLM API calls</td>
+</tr>
+<tr>
+<td>Ad Machine</td>
+<td>Jake Baumann (US)</td>
+<td>1 product photo → 100+ ad creatives</td>
+<td>Stripe via TrustMRR, Jun 18, 2026 (aged data): $2,979 MRR, 32 subs, $22,558 all-time</td>
+<td>Founded Dec 2025; ~6 months to $3K</td>
+<td>Founder’s own 5,827 X followers; DR 0, no SEO</td>
+<td>~$0 — domain + build time; audience was pre-owned</td>
+</tr>
+</tbody></table>
+<p><em>All figures carry the verification source and date above. Self-reported numbers are labeled; nothing here is financial advice.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Reddit-Marketing</tag>
+        <tag>Case-Study</tag>
+        <tag>Side-Income</tag>
+        <tag>Customer-Acquisition</tag>
+      </tags>
+  </entry>
 </search>
