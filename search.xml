@@ -139324,4 +139324,102 @@
         <tag>Chrome-Extension</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Under $50 to $3,688 Net: The Solo Reddit App Play</title>
+    <url>/opc-report-2026-12-29-1510/</url>
+    <content><![CDATA[<h1 id="Under-50-to-3-688-Net-The-Solo-Reddit-App-Play"><a href="#Under-50-to-3-688-Net-The-Solo-Reddit-App-Play" class="headerlink" title="Under $50 to $3,688 Net: The Solo Reddit App Play"></a>Under $50 to $3,688 Net: The Solo Reddit App Play</h1><p><strong>OPC Report · December 29, 2026 · Case Collection</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Most indie revenue charts are gross. This week’s ledgers go one step further: what landed in the founder’s account after the store cut, VAT, refunds, and the occasional badly targeted ad. Four solo builders, four different outcomes — from <strong>$33 in 17 days</strong> to <strong>$3,688 net in 29 days</strong> to a $40,000&#x2F;month peak that is now shrinking. The pattern is not a secret model. It is a small, specific household annoyance, a free-to-try paywall, and one or two comment threads in the right subreddit.</p>
+<h3 id="Daniel-Yakobian-—-Cloud-Media-Shrinker-4-630-gross-3-688-net-in-29-days"><a href="#Daniel-Yakobian-—-Cloud-Media-Shrinker-4-630-gross-3-688-net-in-29-days" class="headerlink" title="Daniel Yakobian — Cloud Media Shrinker: $4,630 gross, $3,688 net in 29 days"></a>Daniel Yakobian — Cloud Media Shrinker: $4,630 gross, $3,688 net in 29 days</h3><p>Yakobian is a solo developer whose first paid Apple utility finds the largest videos eating up an iCloud Photos library and compresses them so nothing has to be deleted. He launched on <strong>October 30, 2026</strong> for Mac, added iPhone a week later, and published the full 29-day ledger (October 30–November 27) on r&#x2F;AppBusiness on November 27.</p>
+<p>The ledger is unusually complete: <strong>1,463 first-time downloads</strong> (1,067 iPhone, 331 Mac, 63 iPad, 2 Vision Pro), <strong>499 net paid unlocks</strong> (493 App Store after 5 refunds, plus 6 direct Mac sales on Polar), <strong>$4,630 gross after refunds</strong> ($4,574 App Store, $57 Polar), and <strong>$3,688 net kept</strong> after Apple’s 15% Small Business Program cut, international VAT, Polar fees, and refunds (~1%). Total ad spend: <strong>under $50</strong>; twenty 5.0-star App Store reviews. One-time purchase means <strong>$0 MRR by design</strong> — $14.99 Individual or $24.99 Family Sharing (up to six people), one purchase covering iPhone and Mac.</p>
+<p>The first six days are what launch threads leave out: <strong>11 downloads and $0</strong>, because he posted nowhere. Then came two Reddit posts, and the gap between them is the lesson. On <strong>November 6</strong> he posted in <strong>r&#x2F;macapps</strong> (~101K views) offering <strong>free promo codes</strong> for honest feedback: 195 downloads, 63 free unlocks, and only <strong>$181 net</strong> — but the comments requested date sorting, Live Photo-to-still conversion, and a Family option for households sharing one iCloud plan. He shipped those, added iPhone, and on <strong>November 19</strong> posted in <strong>r&#x2F;ApplePhotos</strong> (&gt;340K views, 1,300+ comments) with <strong>one-time 50%-off codes</strong> ($4.99 &#x2F; $9.99) for anyone who commented which tier they wanted. November 19–27: <strong>1,203 downloads and $3,418 net</strong>, including <strong>96 full-price buyers who never asked for a code</strong>.</p>
+<p>Two decisions beat the discount. <strong>Family Sharing produced 58% of App Store proceeds</strong> ($2,117 kept across 226 unlocks vs $1,501 across 264 Individual unlocks), and nearly one in four full-price buyers chose Family. <strong>iPhone drove 73% of downloads and 73% of proceeds</strong> ($2,671 vs $808 Mac) because the universal purchase removed the fear of paying twice. The clever ideas failed: <strong>$30.49 on Reddit’s Promote button</strong> bought 703 clicks with <strong>0% from the US, UK, or Canada</strong>, nearly half Android for an Apple-only app, and 39% India. A direct Polar Mac build at $9.49 to dodge Apple’s cut sold <strong>6 copies ($48 kept)</strong>; a US sale netted $8.52 after Polar’s ~$1 fee and VAT, versus <strong>$8.49</strong> through Apple’s 15% program. Five of six broad “opinion” posts in r&#x2F;apple, r&#x2F;iphone, and r&#x2F;UXDesign were removed. Daily proceeds peaked at <strong>$600–$670</strong> after the November 19 post and cooled to <strong>$75–$250&#x2F;day</strong> — a one-time hit is a spike, not a subscription.</p>
+<h3 id="Drake-Wheeler-—-Thumbwise-1-929-gross-in-month-one-0-ads"><a href="#Drake-Wheeler-—-Thumbwise-1-929-gross-in-month-one-0-ads" class="headerlink" title="Drake Wheeler — Thumbwise: $1,929 gross in month one, $0 ads"></a>Drake Wheeler — Thumbwise: $1,929 gross in month one, $0 ads</h3><p>Thumbwise is a Mac app that reorganizes an iPhone’s Home Screen from a big screen: read the layout over USB, arrange apps and widgets, preview every page, then pay to apply it back. Drake Wheeler (also known for MacPip, named 2026 Maker of the Year by MacPip) set the paywall at the exact moment of value: <strong>free to download, read, organize, and preview; $14.99 once to unlock Apply</strong>, covering up to three Macs, with checkout via Lemon Squeezy. A local MCP server lets Claude or Codex build a draft layout from plain-language instructions, with a backup before every Apply.</p>
+<p>His public first-month posting (November 29, 2026) reports <strong>152 sales, $1,929 gross sales, and $1,762 net revenue</strong> after sales tax and one refund, with <strong>zero ad spend</strong>. Roughly <strong>38% of people who opened the app paid</strong> — an unusually high conversion because the free tier does the entire hard part of the job and only charges for the final write. Reddit drove most of the sales he could attribute. The build was not trivial: the site notes weeks spent reverse-engineering iOS Home Screen storage in the absence of a public Apple API, a claim reported by the founder rather than independently audited. The replicable piece is the paywall placement, not the reverse engineering.</p>
+<h3 id="Angus-Cheng-—-Bank-Statement-Converter"><a href="#Angus-Cheng-—-Bank-Statement-Converter" class="headerlink" title="Angus Cheng — Bank Statement Converter: &lt;$100 start, $40K&#x2F;month peak, then a 76% acquisition collapse"></a>Angus Cheng — Bank Statement Converter: &lt;$100 start, $40K&#x2F;month peak, then a 76% acquisition collapse</h3><p>For the ceiling and the warning, take Angus Cheng in <strong>Hong Kong, China</strong>. In March–April 2021 his bank would only provide PDF statements, so he wrote a Kotlin extractor, pitched a front-end friend over beers, and shipped a one-page MVP — upload PDF, download CSV — in about a week for <strong>under $100</strong> (domain plus Amazon servers). Pricing settled at <strong>$30&#x2F;month for 400 pages</strong> and <strong>$99&#x2F;month for 4,000 pages</strong>.</p>
+<p>He spent roughly <strong>$1,000&#x2F;month on Google Search Ads for six months</strong> (about HK$40,000) without making them profitable; cold email got his Gmail banned at roughly one sale per thousand emails. When he turned the ads off, daily traffic fell from <del>150 to ~30 — then organic search climbed, because the product was named after the exact query and the tool itself was the landing page. First-year revenue was about **HK$77,000 (</del>$10,000)**. His dated ledgers (self-reported, unaudited) run <strong>HK$50,408 MRR in January 2023</strong> → <strong>$16,000 MRR in February 2024</strong> (<del>$500 operating costs) → **</del>$40,000&#x2F;month with ~1,000 paying customers in July 2025**. The moat was unglamorous: every time a bank’s PDF failed, he asked for the file and hand-built a permanent per-bank configuration; one fintech sending 10,000 documents a month upgraded to a large plan that tripled revenue in a month.</p>
+<p>Then the top of the funnel dried up. On <strong>August 28, 2026</strong>, Cheng published <em>My business is dying</em> with Stripe tables: revenue <strong>down 24%</strong> and MRR <strong>down 12%</strong> from a February 2026 peak, with new subscribers falling from <strong>191 in January to 45 in August (-76%)</strong> while churn stayed flat. He lists three plausible causes without picking one: he stopped sharing revenue publicly in September 2025 (which had attracted AI-built clones), free AI chatbots absorb small conversions, and a competitor may simply be better. If your product can be described in three words, free AI eats the easy half of it — and a gross revenue chart hides a collapsing inflow until months later.</p>
+<h3 id="The-floor-—-Valerii-Tem’s-still-boom-12-sales-33-in-17-days"><a href="#The-floor-—-Valerii-Tem’s-still-boom-12-sales-33-in-17-days" class="headerlink" title="The floor — Valerii Tem’s still.boom: 12 sales, $33 in 17 days"></a>The floor — Valerii Tem’s still.boom: 12 sales, $33 in 17 days</h3><p>Valerii Tem (Indie Hackers: valstillframe) built <strong>still.boom</strong>, an iPhone app that plays Apple Music albums as a flippable cassette, at <strong>$2.99 upfront</strong> with <strong>$1.99</strong> extra deck designs. From <strong>November 21 to December 7</strong>, App Store Connect showed <strong>492 impressions, 211 product page views, 12 sales, $33</strong>, and one deck design bought. <strong>All 12 sales came in the four days after a Product Hunt launch; before that, zero.</strong> He emailed 7 tech sites and 20 YouTubers, got three replies, and no coverage. The stack is SwiftUI + MusicKit plus a Cloudflare Worker for the site and share links — no backend, no accounts, no analytics. A clean, cheap build does not create a channel on its own.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The most copyable play here is Yakobian’s two-post sequence, paired with Wheeler’s free-to-try paywall. Budget: <strong>$99&#x2F;year Apple Developer Program</strong> if you ship iOS, <strong>$0–$30</strong> for a domain and initial tools; sign-up for Apple’s Small Business Program is free but <strong>not automatic</strong>.</p>
+<ol>
+<li><strong>Pick a job that households share and that a screenshot can explain in five seconds.</strong> Cloud Media Shrinker solved “my family’s iCloud is full”; Thumbwise solved “arranging 200 icons on a phone is miserable.” Cost: $0. Pitfall: a broad “opinion” post about iCloud limits gets removed in large subreddits — solve a concrete file&#x2F;device problem instead.</li>
+<li><strong>Build a free-to-try utility with one unlock point.</strong> Let users scan, preview, or organize at $0, then charge once for the action that changes their device or files. Yakobian used $14.99 Individual &#x2F; $24.99 Family; Wheeler used $14.99 to Apply. <strong>Add a Family or multi-device tier from day one</strong> — it produced 58% of App Store proceeds in the winning case. Pitfall: gating the first useful result behind a hard paywall kills word of mouth; Yakobian briefly locked free sold-price data in another context and saw conversion collapse in a week.</li>
+<li><strong>Enroll in Apple’s Small Business Program before your first paid download.</strong> That is the difference between a 30% and a 15% cut — roughly <strong>21% more take-home on every $14.99 sale</strong> ($12.74 vs $10.49 before taxes). Approval takes effect 15 days after the end of the approval month, so it is not retroactive. Tools: App Store Connect, free. Pitfall: a direct-store checkout to dodge the cut barely paid for Polar’s per-order fee and lost the unified iPhone+Mac bundle.</li>
+<li><strong>Post one feedback-first thread in the narrow hobby subreddit, with free codes.</strong> r&#x2F;macapps gave 101K views, 195 downloads, and $181 — but 63 codes and a comment list of exact feature requests. Treat this as paid-in-attention user research, not a launch. Cost: $0. Pitfall: do not hit Reddit’s Promote button on a geo-targeted app; $30.49 bought 703 clicks with 0% Tier-1 traffic and near-zero installs.</li>
+<li><strong>Ship the top three requested features, then post to the owner subreddit with 50%-off codes gated on a comment.</strong> r&#x2F;ApplePhotos delivered 340K views, 1,203 downloads, and $3,418 net in nine days, with 96 full-price buyers who did not even want a code. Asking “which tier would you pick?” turns discount seekers into a public demand signal and a comment thread that keeps ranking. Cost: $0.</li>
+<li><strong>Measure net proceeds and the post-spike baseline, not gross launch day.</strong> Track daily proceeds after the thread cools, App Store Search impressions, and new-customer inflow monthly — Cheng’s churn was stable while new subscribers fell 76% over eight months. Set a kill date for any ad test before spending a dollar.</li>
+</ol>
+<p><strong>Your first step this week</strong>: list three storage, photo, or device-organization chores you or your family repeat every month, pick the one with a visible before-and-after screenshot, and draft the 200-word r&#x2F;<niche> feedback post with a prototype screen — before writing another line of code.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Shared-family storage cleanup for Android and Windows.</strong> Yakobian’s 58% Family tier proves the buyer is the household, not the individual. Target: families hitting Google Photos or OneDrive limits. Entry: one-click largest-video finder with a $14.99 family unlock. Start: $0–$50.</li>
+<li><strong>Universal-purchase device companions for iOS 27 features.</strong> One purchase across iPhone and Mac removed purchase hesitation and drove 73% of proceeds via iPhone. Target: niche device-control jobs (Home Screen, focus modes, shortcut setup). Entry: free read&#x2F;preview, paid Apply. Start: $99&#x2F;yr Apple Developer Program.</li>
+<li><strong>Local MCP wrappers for consumer utilities.</strong> Thumbwise lets Claude and Codex draft a layout while all data stays on the Mac. Target: privacy-sensitive Mac&#x2F;iPhone owners already using coding agents. Entry: a local stdio MCP server bundled with an existing $14.99 utility. Start: $0–$20.</li>
+<li><strong>Per-institution PDF-to-CSV converters for accountants.</strong> Cheng’s moat is a hand-built library of bank-specific configurations. Target: one country’s accountants handling a handful of recurring bank formats. Entry: $30&#x2F;400 pages and $99&#x2F;4,000 pages, hand-fixing every failed statement. Start: ~$100 (domain + hosting).</li>
+<li><strong>Post-launch baseline kits for solo app devs.</strong> Two Reddit posts out-earned $30.49 of Reddit Promote by more than 100x. Target: first-time App Store sellers stuck at 11 downloads. Entry: a $49–$99 kit with the feedback-thread template, code-gate mechanics, and a net-proceeds spreadsheet. Start: $0.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>The verified micro-SaaS center of gravity is $2,850 MRR, and 58% is one person.</strong> TrustMRR’s micro-SaaS benchmark (updated December 26, 2026) lists <strong>485 payment-verified software businesses between $1K and $50K MRR</strong>, with a <strong>median MRR of $2,850</strong>; among the 150 that disclosed team size, <strong>58% are run by one person</strong>. The distribution is 87 products in $10K–$50K, 75 in $5K–$10K, and the rest in $1K–$5K. That is a real, repeatable neighborhood — not a $553K MRR outlier. <em>What it means for you:</em> set your first target at <strong>$2,850&#x2F;month from one narrow paid job</strong>, and attach a verified payment ledger (Stripe, Polar, or RevenueCat) early so your channel experiments are judged on paying customers instead of impressions.</li>
+<li><strong>Apple’s 15% Small Business Program now also unlocks free private-cloud AI for small apps.</strong> Enrollment is free for developers under $1M in annual proceeds (must be requested by the account holder; new developers qualify, and it is not retroactive), and enrolled developers whose apps have fewer than <strong>2 million first-time downloads</strong> get free access to Apple Foundation Models running on Private Cloud Compute — no cloud API bills. <em>What it means for you:</em> enroll before your first paid download to keep ~21% more per sale, and build private AI features inside an iOS app without adding a $20–$50&#x2F;month inference bill to your unit economics.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What it is</th>
+<th>Investment</th>
+<th>Revenue (net&#x2F;gross clearly marked)</th>
+<th>Timeline &amp; channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Daniel Yakobian &#x2F; Cloud Media Shrinker</td>
+<td>iCloud video compressor; $14.99 Individual, $24.99 Family, one-time</td>
+<td>&lt;$50 ads + $99&#x2F;yr Apple dev</td>
+<td><strong>$3,688 net</strong> &#x2F; $4,630 gross in 29 days; 499 paid unlocks; $0 MRR by design</td>
+<td>Oct 30–Nov 27, 2026; 6 silent days, r&#x2F;macapps then r&#x2F;ApplePhotos; Family 58%, iPhone 73%</td>
+</tr>
+<tr>
+<td>Drake Wheeler &#x2F; Thumbwise</td>
+<td>Mac app organizing iPhone Home Screen; $14.99 once + local MCP</td>
+<td>Apple dev fee + weeks of protocol work</td>
+<td><strong>$1,762 net</strong> &#x2F; $1,929 gross; 152 sales in month one; $0 ads</td>
+<td>Nov 2026; Reddit + free-to-try Apply paywall; ~38% opener-to-paid conversion</td>
+</tr>
+<tr>
+<td>Angus Cheng &#x2F; Bank Statement Converter (Hong Kong, China)</td>
+<td>PDF-to-CSV for accountants; $30&#x2F;$99 per month</td>
+<td>&lt;$100 MVP; later ~$1,000&#x2F;mo unprofitable Google Ads</td>
+<td>Self-reported, unaudited: ~$10K year one → ~$40K&#x2F;mo peak (Jul 2025); <strong>-24% revenue, -12% MRR, 191→45 new subs</strong> by Aug 2026</td>
+<td>Started Mar–Apr 2021; organic search + hand-built per-bank configs; acquisition collapsed</td>
+</tr>
+<tr>
+<td>Valerii Tem &#x2F; still.boom</td>
+<td>Apple Music cassette iPhone app; $2.99 + $1.99 decks</td>
+<td>SwiftUI + MusicKit + Cloudflare Worker; no ads</td>
+<td><strong>$33 gross</strong>, 12 sales, 1 deck design in 17 days</td>
+<td>Nov 21–Dec 7, 2026; all 12 sales in 4 days after Product Hunt; 27 outreach emails, 0 coverage</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Sources: Daniel Yakobian’s r&#x2F;AppBusiness 29-day breakdown (November 27, 2026) and linked r&#x2F;macapps &#x2F; r&#x2F;ApplePhotos posts; Drake Wheeler’s first-month Thumbwise post on X (@Copypaster3000, November 29, 2026) and Thumbwise product pages; SoloBiz profile of Angus Cheng (December 27, 2026) citing his Founder Reports, Starter Story, and August 28, 2026 “My business is dying” post; Valerii Tem’s Indie Hackers post (December 15, 2026); TrustMRR micro-SaaS benchmark (December 26, 2026); Apple App Store Small Business Program and WWDC26 App Store feature documentation. Yakobian’s figures are founder-published App Store Connect numbers with Apple’s cut, VAT, and refunds deducted; Thumbwise and still.boom figures are founder-reported; Cheng’s figures are self-reported and unaudited. Past results are not a guarantee of yours.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Reddit-Marketing</tag>
+        <tag>Side-Income</tag>
+        <tag>One-Time-Purchase</tag>
+        <tag>App-Store</tag>
+        <tag>Indie-App</tag>
+      </tags>
+  </entry>
 </search>
