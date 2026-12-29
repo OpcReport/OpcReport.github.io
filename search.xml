@@ -139131,4 +139131,197 @@
         <tag>Service-Business</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Under $300 to $8.5K a Month: The Solo Build-in-Public Play</title>
+    <url>/opc-report-2026-12-29-1305/</url>
+    <content><![CDATA[<h1 id="Under-300-to-8-5K-a-Month-The-Solo-Build-in-Public-Play"><a href="#Under-300-to-8-5K-a-Month-The-Solo-Build-in-Public-Play" class="headerlink" title="Under $300 to $8.5K a Month: The Solo Build-in-Public Play"></a>Under $300 to $8.5K a Month: The Solo Build-in-Public Play</h1><p><strong>OPC Report · December 29, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>None of this week’s businesses won because of a better model. Three solo operators built small tools around daily work, then found free distribution in a Reddit thread, a browser extension store, and a public table of hiring outcomes. All three started under $300. The fourth shows what happens when you buy traffic before fixing the funnel: <strong>$1,093 in ads, 63 free trial lessons, zero sales.</strong> Here are the ledgers, declines included.</p>
+<h3 id="AIDesigner-—-638-to-7-400-a-month-built-by-one-person-after-a-9-to-5-exit"><a href="#AIDesigner-—-638-to-7-400-a-month-built-by-one-person-after-a-9-to-5-exit" class="headerlink" title="AIDesigner — $638 to $7,400 a month, built by one person after a 9-to-5 exit"></a>AIDesigner — $638 to $7,400 a month, built by one person after a 9-to-5 exit</h3><p>Tyler Yin, who posts as Wiz (@bowlcutWiz), quit his full-time job in March 2025 after shipping several earlier projects that never made more than a couple hundred dollars. In November 2025 he started AIDesigner (aidesigner.ai): a prompt-to-design web app that turns a short description into editable website UI, mobile app screens, logos, brand kits, and marketing graphics. Its sharper move came later — an <strong>MCP server</strong> that lets coding agents such as Claude Code, Codex, and Cursor call the design tool directly. Pricing is deliberately low-friction: free to try with no credit card, Plus at <strong>$20&#x2F;month</strong>, Pro at <strong>$25&#x2F;month</strong> with 100 monthly credits.</p>
+<p>The Stripe-verified chart connected to Indie Hackers (read December 28, 2026) tells the whole arc, not just the highlight reel: <strong>$638 in December 2025</strong> → $3,000 in January 2026 → a <strong>$14,100 peak in April</strong> (the month he says the site ranked first for “ai designer,” a founder claim) → $10,400 in October → $8,000 in November → <strong>$7,400 for the last 30 days as of December 28</strong>. That is gross revenue before costs, not profit, and roughly half the April peak. The homepage claims 18,000+ users and 90,000+ designs created; users are not paying customers.</p>
+<p>The replicable part is the launch sequence, not the peak. Yin built in public on X, posted on Reddit — <strong>his first paying customers arrived the same day as his first Reddit post</strong> — ran Product Hunt launches, worked on SEO for the exact phrase “ai designer,” and shipped the MCP server so he could be discovered inside the tools other builders already open every morning. One person, no outside funding, no reported ad spend, and a starting budget consistent with a domain plus a $20&#x2F;month coding subscription.</p>
+<h3 id="Jetwriter-AI-—-a-free-Chrome-extension-that-still-collects-8-500-a-month"><a href="#Jetwriter-AI-—-a-free-Chrome-extension-that-still-collects-8-500-a-month" class="headerlink" title="Jetwriter AI — a free Chrome extension that still collects $8,500 a month"></a>Jetwriter AI — a free Chrome extension that still collects $8,500 a month</h3><p>Gourav Goyal launched his first version in December 2022, days after ChatGPT appeared: a free Chrome extension called ChatGPT Writer for Gmail that drafted replies in the user’s own writing style. Renamed <strong>Jetwriter AI</strong> in September 2025, it now covers Gmail, WhatsApp Web, LinkedIn, Outlook, Slack, and Zoho Mail via extensions, a web app, and Android, using GPT, Claude, and Gemini.</p>
+<p>The pricing ladder is the lesson: <strong>Free</strong> gives 15 AI responses a month with no card; <strong>Elite</strong> is $14&#x2F;month billed yearly for ~1,000 responses plus Gmail auto-drafts; <strong>Ultra</strong> is $29&#x2F;month for ~2,500 responses. Stripe verification through Indie Hackers (December 28, 2026) shows <strong>$8,500 in the last 30 days</strong>, against a chart that peaked at <strong>$26,300 in April 2025</strong>, held $13,100–$16,900 through January 2026, and sat between $9,500 and $11,000 in the final months of 2026. Again: gross revenue, and down from its peak.</p>
+<p>Distribution is almost entirely free and extremely slow to compound: the <strong>Chrome Web Store</strong> plus word of mouth, no ad budget reported. The About page claims 500,000+ users and 1,300+ ratings (company statement, not paying-customer count). The stack is small — Next.js, Vercel, Cloudflare Web Analytics, Stripe — with one founder and no outside capital. A daily-use free utility converts its heaviest users into $14–$29&#x2F;month without a sales team; the price is three years of store listing.</p>
+<h3 id="aitrainer-work-—-39K-in-year-one-from-publishing-outcomes-nobody-else-publishes"><a href="#aitrainer-work-—-39K-in-year-one-from-publishing-outcomes-nobody-else-publishes" class="headerlink" title="aitrainer.work — $39K in year one from publishing outcomes nobody else publishes"></a>aitrainer.work — $39K in year one from publishing outcomes nobody else publishes</h3><p>Pietro has a UX and service-design background and calls himself a software engineer who “never liked the technical side of coding.” Vibe coding changed that. In December 2025 he launched <strong>aitrainer.work</strong>, a career platform for people paid to train and evaluate AI models. Version one was built on Ampcode’s free tier; he switched to Claude in March and moved to the <strong>$100&#x2F;month plan</strong> after repeatedly hitting his $20 plan’s weekly cap. He still reviews pages by hand so they don’t read as AI slop.</p>
+<p>His self-reported first-year revenue is about <strong>$39,000 with zero ads</strong> (flagged as self-reported, not payment-verified): $783 in January–March → $1,780 in April–June after launching an academy, talent pool, and paid exam → $15,475 in July–September → ~$21,000 in October–December 20. Most money comes from recruiting: the talent pool grew from 500 candidates to nearly <strong>3,800 across 129 countries</strong>, and paid certification buyers went from 10 to <strong>60+</strong> at a 4.9&#x2F;5 rating.</p>
+<p>His moat is a number competitors won’t publish. While rivals advertise how many job listings they have, Pietro publishes <strong>how many people actually got hired</strong> — more than <strong>12,000 referrals and over 700 placements</strong> on a public page. He also read what <strong>941 workers said on Reddit</strong> about the platforms they work for and turned it into a free downloadable comparison dataset, then added flashcards within a day of a user asking. Five spin-off sites followed (Low Key Remote, AI Training Board, Dataconto, githubworth, DomDom Jobs), each targeting an adjacent slice of the same audience. Meanwhile rivals went from 7 tracked sites in August to <strong>18 by November</strong>, including one that cloned his whole structure in 17 days and another with 1,765 jobs on a five-day-old domain. Outcome data is harder to copy than layout.</p>
+<h3 id="The-floor-—-1-093-in-ads-63-trial-lessons-0-sales"><a href="#The-floor-—-1-093-in-ads-63-trial-lessons-0-sales" class="headerlink" title="The floor — $1,093 in ads, 63 trial lessons, 0 sales"></a>The floor — $1,093 in ads, 63 trial lessons, 0 sales</h3><p>Pavel Slapovski’s <strong>Studify Today</strong> is an AI English tutor you talk to on a call. YouTube ads (November 2–18) cost <strong>$785.33</strong> for 4,435 clicks, 24 trials at $33 each, zero sales. Google Search ads (November 20–December 8) cost <strong>$255.39</strong> for 599 clicks, 39 trials at $6.55 each, zero sales. Lesson-page ads (December 8–16) added <strong>$52.24</strong> for 62 clicks, zero sales — <strong>$1,093 on Google ads, 63 trial lessons, 0 paid conversions.</strong></p>
+<p>Search fixed one thing: 1 in 9 visitors requested a sign-in code versus 1 in 80 on YouTube, cutting trial cost fivefold. It did not fix the funnel. Sixty people signed in but only 39 started a lesson, blocked by a consent screen and microphone permission prompt; 17 stayed past five minutes, 10 finished, and the only survey reply said they “didn’t know what to do next.” He paused all ads and started on SEO. Cheaper traffic cannot rescue a broken first-use path.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>Mapped to this week’s plays: prompt-to-design SaaS (AIDesigner), free-utility-plus-paid-tier extension (Jetwriter AI), public-data niche board (aitrainer.work), and an ad-funnel warning (Studify Today). Costs are current public pricing.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build (AI-assisted)</td>
+<td>Claude Code &#x2F; Claude Pro</td>
+<td>Pietro built a full career platform without enjoying code; AIDesigner’s founder ships solo on the same class of tooling</td>
+<td>Pro $20&#x2F;mo; $100&#x2F;mo once weekly caps hit (post-revenue)</td>
+</tr>
+<tr>
+<td>Build (bootstrap)</td>
+<td>Ampcode free tier (then Claude)</td>
+<td>Pietro’s v1 shipped at $0; treat any free coding tier as temporary scaffolding, not a permanent plan</td>
+<td>$0 while the tier exists</td>
+</tr>
+<tr>
+<td>Frontend + hosting</td>
+<td>Next.js on Vercel</td>
+<td>Jetwriter AI’s detected stack; free deployment with instant rollbacks for one-person teams</td>
+<td>Vercel free tier; $0–$20&#x2F;mo</td>
+</tr>
+<tr>
+<td>Landing + SEO pages</td>
+<td>Plain HTML&#x2F;Next.js + custom domain</td>
+<td>aitrainer.work’s placements, open datasets, and five spin-offs all run on cheap domains and static-ish pages</td>
+<td>~$12&#x2F;yr per domain</td>
+</tr>
+<tr>
+<td>Content &amp; distribution</td>
+<td>X + Reddit + Product Hunt</td>
+<td>AIDesigner’s first paying customer came the day of his first Reddit post; build-in-public is the cheapest repeatable channel</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Store distribution</td>
+<td>Chrome Web Store</td>
+<td>Jetwriter’s 500K+ claimed users came from store search and word of mouth, not ads</td>
+<td>~$5 one-time developer registration</td>
+</tr>
+<tr>
+<td>Agent distribution</td>
+<td>MCP server</td>
+<td>Puts your tool inside Claude Code, Codex, and Cursor where builders already work — AIDesigner’s sharpest channel</td>
+<td>$0 incremental</td>
+</tr>
+<tr>
+<td>Research asset</td>
+<td>Reddit corpus + public outcome table</td>
+<td>941 worker comments → free dataset; 700+ hires → public placements page. Proof beats feature lists</td>
+<td>$0 (time only)</td>
+</tr>
+<tr>
+<td>Analytics</td>
+<td>Cloudflare Web Analytics</td>
+<td>Jetwriter’s detected privacy-light analytics; no cookie banners needed for basic traffic</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Payments + proof</td>
+<td>Stripe + Indie Hackers verified chart</td>
+<td>Both AIDesigner and Jetwriter connect Stripe directly to IH, turning revenue into a trust asset competitors can’t fake</td>
+<td>Standard Stripe fees; IH $0</td>
+</tr>
+<tr>
+<td>AI inference</td>
+<td>Gemini API &#x2F; Groq &#x2F; OpenRouter free models for prototyping; paid key for production</td>
+<td>Free tiers are shrinking fast (see Signals); budget real COGS before launch</td>
+<td>Prototype $0; ship with $20–50&#x2F;mo budget</td>
+</tr>
+</tbody></table>
+<p>Mandatory cash before the first sale: <strong>under $40</strong> (domain ~$12, Chrome developer registration ~$5, one month of a $20 coding&#x2F;API plan). Even Pietro’s $100&#x2F;month Claude tier came only after revenue had started. The “small and beautiful” bar — under $300 in, thousands a month out — is not a theoretical outlier here; it is the entry fee.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>Start with the five-question self-diagnosis. If any answer is weak, change the niche before you write code:</p>
+<ol>
+<li>What task do <em>I personally</em> perform almost every day (writing replies, laying out screens, hunting for work) that a small tool could do faster?</li>
+<li>Which specific group complains about it in a public place I can reach this week — a subreddit, a store review page, a niche forum?</li>
+<li>Can AI make my delivery 10x faster, and am I willing to review every output so it doesn’t read as slop?</li>
+<li>What is actually broken about existing solutions (bad UX, no proof of outcomes, per-response pricing, no agent integration)?</li>
+<li>Can I ship a free version and get 10 real users in 30 days — and does the paid tier solve a <em>repeating</em> daily need rather than a one-off?</li>
+</ol>
+<p>The numbered path, tuned to this week’s ledgers:</p>
+<ol>
+<li><strong>Choose a daily job and the shelf where buyers browse</strong> (Week 1). Interview 10 people in the pain’s home community and read their exact words — Pietro turned 941 Reddit comments into his first research asset. Pick your shelf up front: Chrome Web Store, a subreddit, a niche board, or an agent directory. Cost: $0. Pitfall: novelty with no repeat use — Slapovski’s pronunciation game drew 112 clicks for $37 and zero signups, while “English level test” landed 19 lessons at $3.43 each.</li>
+<li><strong>Ship the free tier first, in public</strong> (Week 2). Cap it tightly (15 responses&#x2F;month, one free design) with no credit card, as AIDesigner and Jetwriter do, and post the build log on X plus one subreddit on launch day. Cost: ~$12 domain + free hosting. Pitfall: sign-up walls — Slapovski lost 21 of 60 sign-ins to consent and microphone prompts. Let strangers feel the value <em>before</em> creating an account.</li>
+<li><strong>Price the heavy user, not the feature</strong> (Week 3). AIDesigner charges $20–$25&#x2F;month; Jetwriter $14–$29&#x2F;month for volume. Free users are distribution, not customers. Cost: $0. Pitfall: fixing churn with annual billing after the fact — Post Bridge’s Jack Friks offered 296 monthly subscribers two months free to go annual, and <strong>zero</strong> switched. Choose buyers with a repeating need instead.</li>
+<li><strong>Add one distribution surface you don’t own</strong> (Week 3–4). Publish a Chrome listing (~$5 one-time), an MCP server ($0), or a public outcomes&#x2F;dataset page that AI search cites, as aitrainer.work is now found inside ChatGPT and Claude. Cost: $0–$5. Pitfall: expecting day-one compounding — Jetwriter’s store listing took three years.</li>
+<li><strong>Publish a verifiable ledger</strong> (Week 4 onward). Connect Stripe to Indie Hackers’ verified chart and publish outcomes (hires, placements), not vanity counts (users, listings). Cost: $0. Pitfall: layout copying — 18 rivals cloned Pietro’s site in 11 months, one in 17 days, but none published his placement numbers.</li>
+</ol>
+<p>The 30-day sprint timeline:</p>
+<ul>
+<li><strong>Week 1</strong>: 10+ user interviews in the pain’s home community + competitor teardown (list what every rival fails to publish) + read 50–100 real complaints.</li>
+<li><strong>Week 2</strong>: AI-built free-tier MVP, one landing page, one payment link, one public build-in-public post; remove every unnecessary sign-up and permission step.</li>
+<li><strong>Week 3</strong>: first launch wave (one subreddit, one X thread, or one store listing); 10 seed users, 1–5 paid orders, and a measured signup-to-first-value funnel.</li>
+<li><strong>Week 4</strong>: fix the biggest drop-off, add one external surface (Chrome Web Store, MCP server, or public dataset), connect Stripe revenue verification, and collect 5 reviews.</li>
+</ul>
+<p><strong>Your first step this week</strong>: write down the one repetitive task you performed at least 20 times this month, find the subreddit or store review section where people complain about that exact task, and publish a free one-page fix there within seven days — with no signup wall and no ad spend.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>MCP packaging for indie SaaS.</strong> AIDesigner’s MCP server put a $25&#x2F;month tool inside Claude Code, Codex, and Cursor; most solo founders with an API haven’t shipped one. Target: indie SaaS builders. Entry: build the wrapper, submit to agent directories, deliver the links as a fixed-price package. Start: $0–$20.</li>
+<li><strong>Vertical “reply in your voice” extensions.</strong> Jetwriter proved $14–$29&#x2F;month for daily replies. Narrow the job: Etsy seller messages, Airbnb host replies, clinic confirmations, recruiter replies. Target: one trade’s daily communicators. Entry: Chrome extension with a 15-response free cap. Start: ~$5 + API credits.</li>
+<li><strong>Outcome-verified niche job boards.</strong> aitrainer.work’s moat is 700+ hires, not job count. Apply the public-placements ledger to AI data annotation, no-call remote roles, or robotics testing. Target: people entering an emerging field. Entry: public hires page + free dataset mined from community posts. Start: ~$12 domain.</li>
+<li><strong>Spin-offs from an audience you already have.</strong> Pietro launched five adjacent sites off one reader base. Target: neighboring segments of your existing list. Entry: one niche domain, one AI-built landing page, one clear job. Start: ~$12 per site.</li>
+<li><strong>Pre-ad funnel diagnosis.</strong> Slapovski spent $1,093 for 63 trials and zero sales. Sell a $99–$199 recorded teardown of signup → consent → first use → paywall with a fix list. Target: founders about to spend their first $500 on ads. Entry: 5–10 Loom audits in founder communities. Start: $0.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><strong>Retention is decided by who you sign up and what they do in week one — not by billing cycles.</strong> Senja (testimonial app, <del>$90.7K MRR, ~3,000 paying customers, $29&#x2F;$59 per month) loses an estimated <strong>5–6% of customers monthly</strong>: in September it lost <strong>$5,160 in MRR to churn</strong> while adding only $4,131 from new customers, ending the month up just $84.20. Co-founder Olly Meakings says creators who teach courses churn <strong>15–20% less</strong> because they have another launch every few months. Across town, Post Bridge (</del>1,600 customers, ~20% monthly churn, ~CA$50K MRR in August) gave <strong>296 monthly subscribers two months free</strong> to move to annual; <strong>zero</strong> switched. Friks’ own 1,641-signup analysis found <strong>51.3%</strong> of customers who left within 90 days had published a post in week one, versus <strong>45%</strong> of those still paying at six months. <em>What it means for you:</em> before spending a dollar on acquisition, pick buyers with a repeating need and get them to one real outcome in their first seven days — an annual discount cannot rescue a monthly habit that never formed.</li>
+<li><strong>Free LLM API tiers just closed in a wave.</strong> Between November 26 and December 28, free-llm.com logged <strong>13 free tiers closed, 107 free models removed, and 121 added</strong>; on <strong>December 27 alone</strong>, Inferbase, Novita AI, Cerebrium, CheapLLM, Friendli AI, and NLP Cloud all ended free access. Groq’s free tier tightened from <strong>30 requests&#x2F;minute and 1,000&#x2F;day</strong> in October to <strong>10&#x2F;minute and 100&#x2F;day</strong> per chat model, and ScaleDown’s “$0 unlimited December” promo ends <strong>December 31</strong>. <em>What it means for you:</em> prototype on free credits, but launch with a paid key and bake <strong>$20–$50&#x2F;month</strong> of inference into your pricing from day one — a product whose margin assumes $0 API cost can break overnight, and your competitors are facing the same bill.</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>What it is</th>
+<th>Investment</th>
+<th>Verified &#x2F; reported revenue</th>
+<th>Timeline &amp; channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AIDesigner (Tyler Yin &#x2F; Wiz)</td>
+<td>Prompt-to-editable-design app + MCP server; $20&#x2F;$25 plans</td>
+<td>&lt;$300 (domain + coding plan)</td>
+<td>Stripe-verified: $638 (Dec 2025) → $14,100 peak (Apr 2026) → $7,400 last 30d (Dec 28); gross, not profit</td>
+<td>Started Nov 2025; X, Reddit (first sale day one), Product Hunt, SEO, MCP</td>
+</tr>
+<tr>
+<td>Jetwriter AI (Gourav Goyal)</td>
+<td>Free Chrome extension → $14&#x2F;$29 heavy-user tiers</td>
+<td>&lt;$300 (domain + API credits; budget not published)</td>
+<td>Stripe-verified: $8,500 last 30d (Dec 28); $26,300 peak (Apr 2025); gross, not profit</td>
+<td>Launched Dec 2022; Chrome Web Store + word of mouth, no ads</td>
+</tr>
+<tr>
+<td>aitrainer.work (Pietro)</td>
+<td>AI-trainer career platform + 5 spin-offs; recruiting + certification</td>
+<td>&lt;$300 (domain + Claude $20→$100&#x2F;mo)</td>
+<td>Self-reported ~$39K first year; 12,000+ referrals, 700+ hires, 60+ paid certifications</td>
+<td>Launched Dec 2025; public placements &amp; datasets, SEO, zero ads</td>
+</tr>
+<tr>
+<td>Studify Today (Pavel Slapovski)</td>
+<td>AI voice English tutor — floor case</td>
+<td>$1,093 in Google&#x2F;YouTube ads</td>
+<td>63 trial lessons, <strong>0 sales</strong></td>
+<td>Nov 2–Dec 16, 2026; search cut trial cost $33→$6.55 but funnel stayed broken</td>
+</tr>
+</tbody></table>
+<hr>
+<p><em>Sources: Indie Hackers Stripe-verified revenue charts and case studies (AIDesigner, Jetwriter AI, read December 28, 2026; aitrainer.work first-year post, December 20; Studify Today ad posts, December 20–21; Senja interview, December 13–14; Post Bridge analysis, December 27), ProofOfIncome verified filings (December 28, 2026), free-llm.com December guide and FREE-TIER-CHANGELOG (December 27–28, 2026). AIDesigner and Jetwriter figures are gross revenue before costs; aitrainer.work is founder self-reported and flagged in the text. Past results are not a guarantee of yours.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>Solo-Founder</tag>
+        <tag>MCP</tag>
+        <tag>AI-SaaS</tag>
+        <tag>Build-In-Public</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+        <tag>Chrome-Extension</tag>
+      </tags>
+  </entry>
 </search>
