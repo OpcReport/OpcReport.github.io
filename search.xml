@@ -139766,4 +139766,144 @@
         <tag>Stripe-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Sell Slots, Not Software: $13.7K in 30 Days</title>
+    <url>/opc-report-2026-12-31-1319/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Sell-Slots-Not-Software-13-7K-in-30-Days"><a href="#How-Solo-Founders-Sell-Slots-Not-Software-13-7K-in-30-Days" class="headerlink" title="How Solo Founders Sell Slots, Not Software: $13.7K in 30 Days"></a>How Solo Founders Sell Slots, Not Software: $13.7K in 30 Days</h1><p><strong>OPC Report · December 31, 2026 · Case Collection</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The most copyable thing a one-person business can own is not a feature — it is a <strong>bounded place where a specific group of people wants to be seen</strong>. This week’s Indie Hackers reporting gives us three named, numerically specific examples of that shape, at three different scales: a developer directory charging $49 per launch, a three-hour leaderboard charging up to $15,000 for the top row, and a 4,606-subscriber newsletter that turned its own audience into a $495–$995&#x2F;month service.</p>
+<p>All three are <strong>distribution-as-product</strong> plays. None requires inventing a new model or raising capital. All three also carry honest caveats — three years of losses before the turn, a spike that gave back 91% of its revenue, and a “top 25%” badge that amounts to $408 a month. Revenue figures below are gross sales as reported by the founders or read from Stripe-connected dashboards; none is profit, and startup costs were not disclosed unless stated.</p>
+<h3 id="Case-1-DevHunt-—-John-Rush-13-711-in-30-days-after-three-losing-years"><a href="#Case-1-DevHunt-—-John-Rush-13-711-in-30-days-after-three-losing-years" class="headerlink" title="Case 1: DevHunt — John Rush, $13,711 in 30 days after three losing years"></a>Case 1: DevHunt — John Rush, $13,711 in 30 days after three losing years</h3><p>John Rush, the solo builder behind Unicorn Platform and SEObot, launched <strong>DevHunt</strong> (devhunt.org), a directory where developers launch tools and vote on each other’s work. He told X on December 23 that he had <strong>lost money on DevHunt for three years</strong>, when he had two people on payroll. His current team size is not disclosed; he describes himself as “kinda like a chairman,” reviewing weekly work and giving “random feedback on everything.”</p>
+<p>The December 23 dashboard showed <strong>$13,711 in sales over the previous 30 days</strong> and <strong>$227,145 since launch</strong>. Five days later, his counter passed <strong>1,008,804 unique visitors</strong> all-time — about <strong>23 cents of lifetime revenue per visitor</strong>. That 30-day total included <strong>17 sponsor ads, 28 upgrades and more than 200 paid launches</strong> at a <strong>$49 list price</strong>. Across the site’s life, <strong>4,705 paid launches</strong> work out to roughly <strong>214 visitors per paid launch</strong>, with a median <strong>587 homepage impressions during a week</strong> per tool.</p>
+<p>Two changes drove the turn. On <strong>September 28, 2026</strong>, DevHunt started selling sponsor placements. Its live rate card now lists <strong>$99</strong> for an inline listing (<del>3K impressions&#x2F;week, 0.68% CTR), <strong>$199</strong> for a sidebar card (</del>45K impressions&#x2F;week, 0.16% CTR), and <strong>$199</strong> for a newsletter placement to <strong>58,276 subscribers</strong> (~80–180 clicks, out January 5). First-party 30-day stats show <strong>251.5K visitors</strong>, <strong>350.8K tool impressions</strong>, <strong>+7,429 new developers</strong>, <strong>6,696 tools launched</strong>, <strong>1.5M ad impressions</strong> and <strong>Domain Rating 72</strong>.</p>
+<p>Second, in <strong>October 2026</strong> Rush ran an experiment to see how much of the business he could automate: one <strong>Claude agent</strong> tests prices, products, upsells and emails; an <strong>analyst agent</strong> runs weekly tests, picks winners the next week and starts another round. On December 28 he reported revenue <strong>up 775% year over year</strong> while “traffic tripled” — meaning nearly three times the revenue per visitor. The copyable asset here is a <strong>weekly experimentation loop over a fixed, valuable placement</strong>, not a viral launch.</p>
+<h3 id="Case-2-Outbid-lol-—-Jonathan-Wilke-1-80-domain-to-270-000-in-125-days"><a href="#Case-2-Outbid-lol-—-Jonathan-Wilke-1-80-domain-to-270-000-in-125-days" class="headerlink" title="Case 2: Outbid.lol — Jonathan Wilke, $1.80 domain to $270,000 in 125 days"></a>Case 2: Outbid.lol — Jonathan Wilke, $1.80 domain to $270,000 in 125 days</h3><p>Jonathan Wilke is the German developer behind the SaaS starter kit <strong>supastarter</strong> (a $3,184 November 2026 month, as logged in our December 21 issue). On <strong>August 19, 2026</strong>, he built <strong>Outbid.lol</strong> in about <strong>three hours</strong> on a <strong>$1.80 domain</strong>. The entire product: a public leaderboard where rank equals what you paid; “<strong>$1 is enough, more if you want a harder seat to take.</strong> That’s the whole product.”</p>
+<p>Day one drew <strong>more than 200,000 visitors</strong>, <strong>$21,499</strong> from founders buying spots, and a <strong>$100,000 offer</strong> to buy the site. By day four, an outside case study counted <strong>1,188 paying companies</strong> and a top row costing <strong>$15,000</strong>. On August 20, Comp AI co-founder and CEO <strong>Lewis Carhart paid $10,000</strong> for #1; by hour 89, Outbid’s own counter logged <strong>12,675 clicks</strong> on Comp AI’s row, and a Slack screenshot showed “this is my 3rd call today” from the $10K ad — but <strong>no closed deal from that ad has been made public</strong>.</p>
+<p>By <strong>December 23</strong>, Wilke reported <strong>$270,000 in first-125-day revenue</strong>. The shape matters more than the headline: <strong>$245,665 arrived in August</strong>, all in the <strong>first 12 days</strong> (~91% of the total), followed by <strong>$2,877 in October</strong> and <strong>$2,009 in November</strong>, with “no recurring revenue, but it still does a few hundred dollars per week.” After the $100,000 offer, the site earned roughly <strong>$248,600 more</strong> — about 2.5× the buyout offer. Note that Wilke built this as a side project alongside supastarter and did not publish a team-size figure; treat it as a <strong>one-shot attention arbitrage</strong>, not a durable monthly business.</p>
+<h3 id="Case-3-Richard-Patey-—-4-896-year-newsletter-to-a-495–-995-month-service"><a href="#Case-3-Richard-Patey-—-4-896-year-newsletter-to-a-495–-995-month-service" class="headerlink" title="Case 3: Richard Patey — $4,896&#x2F;year newsletter to a $495–$995&#x2F;month service"></a>Case 3: Richard Patey — $4,896&#x2F;year newsletter to a $495–$995&#x2F;month service</h3><p>Richard Patey has built internet businesses since 2012. On Christmas Day he did the accounting on his <strong>beehiiv</strong> newsletter: <strong>$99&#x2F;month</strong> in software, <strong>$4,896 in 2026 revenue</strong> from <strong>29 emails</strong> to <strong>4,606 subscribers</strong> — about <strong>$408&#x2F;month</strong> and <strong>$1.06 per subscriber for the whole year</strong>. The annual plan cost <strong>$1,188</strong>, so the newsletter returned <strong>4.1× its software bill</strong> ($3,708 after that bill, <em>not</em> profit, since other costs are excluded). His beehiiv “Rewind 2026” card placed him in the <strong>top 25% of earners</strong> on the platform. beehiiv co-founder Tyler Denk called it “v strong ROI.” The split between sponsors, Pro community ($19&#x2F;month or $190&#x2F;year at present) and earlier AI “packs” ($79+) is not disclosed.</p>
+<p>The more instructive part is what happened next. Patey <strong>shut down Redundant on September 16, 2026</strong> — “AI killed my AI business” — because “the thing being sold was a file, and files have stopped being scarce.” He kept the newsletter and its audience. On <strong>November 5</strong>, he launched <strong>Cited</strong> through that same list with collaborator Maciej: getting brands mentioned in AI answers, at <strong>$495 or $995 per month</strong>, with a free audit and 30 days free for prior buyers. On <strong>December 9</strong>, he wrote that <strong>Cited now has 4 customers</strong> and offered one reader 50% off a first month. At list price, four customers are <strong>$1,980–$3,980&#x2F;month</strong> in potential recurring revenue, though actual Cited revenue has not been published.</p>
+<p>That is the real lesson: a $408&#x2F;month newsletter is a <strong>distribution asset</strong>, and one $995&#x2F;month retainer sold to its readers can out-earn an entire year of newsletter monetization.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The two most repeatable plays here are <strong>DevHunt’s paid-slot mechanics</strong> and <strong>Patey’s audience-to-service pivot</strong>. Neither needs a big audience at the start; both need a sharply named room of buyers.</p>
+<ol>
+<li><p><strong>Name one room of buyers and one scarce place to be seen.</strong> DevHunt sells visibility to developers launching tools; Patey sells access to 4,606 people already buying AI-business advice. Write one sentence: “______ pay to be seen by ______.” If you cannot fill both blanks with a real group that has a budget and a deadline, change the niche before building anything. Cost: <strong>$0</strong>.</p>
+</li>
+<li><p><strong>Pick a slot format you can deliver weekly, and price it as a product.</strong> Three formats work at tiny scale: a <strong>paid launch&#x2F;listing</strong> ($49, like DevHunt), a <strong>sponsor block in a niche newsletter</strong> ($99–$199), or a <strong>top-row&#x2F;featured slot</strong> with a transparent rule ($1 minimum, like Outbid.lol). Publish the rate card and the exact deliverable (impressions, clicks, duration, do-follow link). Tools: a static Next.js&#x2F;Astro page + <strong>Stripe Payment Links</strong> + <strong>Resend</strong>. Cost: <strong>$0–$30&#x2F;month</strong> plus a <strong>$10–$15 domain</strong>. Pitfall: selling “exposure” with no proof — DevHunt publishes 350.8K monthly tool impressions and median 587 weekly homepage impressions; Patey publishes 29 emails and 4,606 subscribers. Publish your own denominator from week one.</p>
+</li>
+<li><p><strong>Build the smallest thing that holds the slot — in hours, not months.</strong> Wilke shipped Outbid in <strong>three hours</strong> on a <strong>$1.80 domain</strong>; Patey used an off-the-shelf beehiiv plan at <strong>$99&#x2F;month</strong>. Your v1 is a form, a payment link, a list of slots and a manual confirmation email. Cost: <strong>&lt;$50</strong>. Pitfall: over-engineering a dashboard before the first buyer exists — Outbid’s entire logic was “whoever paid more than the last person.”</p>
+</li>
+<li><p><strong>Run a weekly price-and-offer experiment.</strong> DevHunt’s Claude agent tests prices, products, upsells and emails; an analyst agent picks the weekly winner. Do the manual version in a spreadsheet: change one variable each week (slot price, bundle, upgrade, email subject), log clicks and conversions, keep the winner. Cost: <strong>$0–$20&#x2F;month</strong> for an AI coding&#x2F;analysis plan. Pitfall: changing five things at once and learning nothing; also note that DevHunt needed <strong>three years of audience building</strong> before its pricing experiments paid off — experiments multiply an existing audience, they do not create one.</p>
+</li>
+<li><p><strong>Sell a higher-priced service to the audience you already have.</strong> Patey’s newsletter earned $408&#x2F;month; a single <strong>Cited</strong> plan lists at <strong>$495–$995&#x2F;month</strong>. Once you have 500–5,000 readers in one niche, offer a done-for-you service that solves their newest expensive problem, with a free audit as the entry point. Tools: <strong>beehiiv</strong> or <strong>Buttondown</strong> ($0–$99&#x2F;month), <strong>Stripe</strong> or <strong>Creem</strong> for invoices, <strong>Cal.com</strong> for a booking link. Cost: <strong>$0–$129&#x2F;month</strong>. Pitfall: killing a working asset because a new model arrives — Patey killed the <em>file</em> business but kept the <em>list</em>, which is what made Cited possible.</p>
+</li>
+</ol>
+<p><strong>Your first step this week:</strong> write a one-line rate card for a single $49–$199 placement aimed at one specific group (for example, “one featured row for AI tools built by solo founders, 7 days, 1,000+ niche subscribers”), put it on a $12 domain with a Stripe payment link, and DM or email <strong>20 people</strong> who would actually want that row. Collect the first $49 before you write a second line of code — even one paid slot validates the room.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><p>Five concrete openings that follow the same “sell the slot &#x2F; sell the access” logic, each startable for under $300:</p>
+<table>
+<thead>
+<tr>
+<th>Opportunity</th>
+<th>Target customer</th>
+<th>Entry method</th>
+<th>Starting cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Paid placement row in a narrow B2B directory</strong> (“AI tools for EU compliance teams”, “tools for independent bookkeepers”)</td>
+<td>Founders of tools in that exact niche with launch budgets</td>
+<td>Build a curated 50-tool list on a $12 domain; offer $49&#x2F;launch + $99&#x2F;week featured row; use DevHunt’s public-stats transparency to prove impressions</td>
+<td><strong>$12–$40</strong> (domain + static hosting)</td>
+</tr>
+<tr>
+<td><strong>Niche newsletter sponsor slot</strong> (500–2,000 subscribers on one job function or hobby)</td>
+<td>SaaS and service vendors targeting that reader</td>
+<td>Start a weekly 5-minute digest on Buttondown&#x2F;beehiiv free tier; sell one $99–$149 sponsor block per issue; Patey’s 4,606-list newsletter pulled $4,896&#x2F;year</td>
+<td><strong>$0–$99&#x2F;month</strong></td>
+</tr>
+<tr>
+<td><strong>“Get named in AI answers” audit + retainer</strong> for local or B2B firms</td>
+<td>Consultancies, clinics, software vendors losing referrals to ChatGPT&#x2F;Claude answers</td>
+<td>Offer a free 10-question audit showing current citation count, then a $495&#x2F;month citation-and-content retainer; Patey had 4 customers within ~5 weeks of launch</td>
+<td><strong>$0–$50</strong> (audit template + domain)</td>
+</tr>
+<tr>
+<td><strong>Deadline-driven filing calendar for one profession or country</strong></td>
+<td>Freelancers, landlords, e-sellers with a specific annual filing date</td>
+<td>A one-page calendar + checklist + paid “file it for you” handoff; free until submission, pay on completion (the mechanism behind Luxembourg’s TAXX)</td>
+<td><strong>$0–$50</strong></td>
+</tr>
+<tr>
+<td><strong>Paid teardown&#x2F;review slot for indie makers</strong></td>
+<td>First-time launchers willing to pay for blunt feedback</td>
+<td>Sell 10 slots at $49–$99 via Stripe; deliver a 10-minute Loom + written checklist; publish the anonymized teardown as SEO content to attract the next 10</td>
+<td><strong>$0–$20</strong></td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><ol>
+<li><p><strong>The indie revenue census just posted its first decline — and it is concentrated in five big products.</strong> Indie Hackers’ December 28 reading of <strong>363 Stripe-connected indie products</strong> (each above $100 in 30-day revenue on December 21) showed total 30-day revenue slipping <strong>2%</strong>, from about <strong>$7.80M to $7.64M</strong> — the first drop in three weekly comparisons. <strong>86 products grew</strong> more than 1%, <strong>162 shrank</strong>, and the typical decliner fell about <strong>10%</strong>. Five large products (Browserless, Shugert, Whaticket, Tape, Blender Market&#x2F;Superhive) lost <strong>$191,225</strong> between them, more than the entire <strong>$157,572</strong> net decline; one deadline app, Luxembourg’s TAXX, added <strong>$80,933</strong> as its December 31 filing deadline closed. Excluding those six, the other <strong>357 products lost less than 1% combined</strong>. The report also warns that 30-day windows run up to 10 days behind, so the drop cannot be cleanly blamed on Christmas. <em>What it means for you:</em> do not extrapolate a holiday or launch spike into a run rate; build with a flat or slowly declining baseline, and attach your offer to a real calendar deadline or a recurring slot rather than a one-time wave.</p>
+</li>
+<li><p><strong>Calibration data for a first product: $2,826 median MRR and $408&#x2F;month as “top quarter.”</strong> TrustMRR’s December 31 micro-SaaS census counts <strong>487 products</strong> between $1K and $50K MRR with a <strong>median MRR of $2,826</strong>, and <strong>58% run by one person</strong> among the 151 that disclosed team size. On the newsletter side, beehiiv’s December 17 “Rewind” counted about <strong>3,500 creators who made their first dollar in 2026</strong>, and Richard Patey’s <strong>$4,896 year ($408&#x2F;month)</strong> ranked in the <strong>top 25% of earners</strong> on the platform. <em>What it means for you:</em> a first small product or list earning a few hundred dollars a month is normal, not failure; the M-shaped path to $2,800+&#x2F;month usually comes from attaching a $495–$995 service to a small, trusted audience rather than from chasing a $100K one-shot launch.</p>
+</li>
+</ol>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder</th>
+<th>Input &#x2F; build cost</th>
+<th>Verified revenue</th>
+<th>Acquisition channel</th>
+<th>Timeline</th>
+<th>Honest caveat</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>DevHunt</strong></td>
+<td>John Rush (solo now; 2 on payroll in loss years, current team undisclosed)</td>
+<td>3 losing years + Oct 2026 Claude-agent pricing loop; cost undisclosed</td>
+<td><strong>$13,711 in 30 days</strong> (Dec 23); <strong>$227,145 all-time</strong>; 17 ads + 28 upgrades + &gt;200 launches; $49&#x2F;launch, $99–$199 ads</td>
+<td>1.01M all-time unique visitors, 58,276 newsletter subs, DR 72, weekly agent-driven price&#x2F;upsell tests</td>
+<td>3 years to turn; +775% YoY with traffic 3×</td>
+<td>Gross sales, not profit; payback came after years of audience building</td>
+</tr>
+<tr>
+<td><strong>Outbid.lol</strong></td>
+<td>Jonathan Wilke (side project; team undisclosed)</td>
+<td><strong>~3 hours</strong> build, <strong>$1.80 domain</strong></td>
+<td><strong>$270,000 in 125 days</strong>; <strong>$245,665 in August (91% in 12 days)</strong>; $2,877 Oct, $2,009 Nov; $1 min bid, top row $15K</td>
+<td>X launch + founder audience; 200K+ visitors day one, 1,188 paying companies by day 4</td>
+<td>Launched Aug 19, 2026; Dec 23 total</td>
+<td>One-shot spike, no MRR; $10K buyer reported clicks and calls, no publicly confirmed closed deal</td>
+</tr>
+<tr>
+<td><strong>beehiiv → Cited</strong></td>
+<td>Richard Patey (with Maciej on Cited)</td>
+<td><strong>$99&#x2F;month</strong> beehiiv ($1,188&#x2F;yr); Cited costs undisclosed</td>
+<td><strong>$4,896 in 2026</strong> ($408&#x2F;mo, 4.1× software bill); Cited <strong>$495&#x2F;$995 per mo × 4 customers</strong> at list price ($1,980–$3,980&#x2F;mo potential, actual unreported)</td>
+<td>29 emails to 4,606 subscribers; free audit + reader discount</td>
+<td>2026 newsletter; Redundant killed Sep 16; Cited launched Nov 5; 4 customers by Dec 9</td>
+<td>“Top 25% of beehiiv earners” &#x3D; ~$408&#x2F;mo; revenue attribution across sponsors&#x2F;Pro&#x2F;packs not disclosed</td>
+</tr>
+</tbody></table>
+<p><strong>Sources:</strong> Indie Hackers numbers and case-study reports (December 23, 24, 28, 29 and 30, 2026); John Rush’s X dashboards and devhunt.org&#x2F;stats + &#x2F;advertise (December 23–28); Jonathan Wilke’s X revenue posts and Dmytro Klymentiev’s Outbid case study; Richard Patey’s X accounting post, “Redundant is over” (September 16) and “Where off-site AI mentions come from” (December 9); TrustMRR micro-SaaS benchmark (December 31, 2026). All figures gross unless labeled otherwise; costs not disclosed by founders are left unestimated.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>Indie-Hacker</tag>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Distribution</tag>
+        <tag>Side-Income</tag>
+        <tag>Audience-Monetization</tag>
+      </tags>
+  </entry>
 </search>
