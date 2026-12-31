@@ -139595,4 +139595,175 @@
         <tag>Stripe-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>Under $200 to $11.2K in 30 Days: The Solo Gift-Film Play</title>
+    <url>/opc-report-2026-12-31-1033/</url>
+    <content><![CDATA[<h1 id="Under-200-to-11-2K-in-30-Days-The-Solo-Gift-Film-Play"><a href="#Under-200-to-11-2K-in-30-Days-The-Solo-Gift-Film-Play" class="headerlink" title="Under $200 to $11.2K in 30 Days: The Solo Gift-Film Play"></a>Under $200 to $11.2K in 30 Days: The Solo Gift-Film Play</h1><p><strong>OPC Report · December 31, 2026 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The most copyable pattern in this week’s Stripe-verified data is not a new model — it is a <strong>free preview</strong>. Let a stranger see part of the finished work before asking for a card, then charge once at a gift-sized price. Three one-person businesses built on <strong>~$100–$165 of estimated startup infrastructure</strong> use that shape. None disclosed a real startup budget; those figures are Webhunter’s outside estimates from public domain and hosting prices, excluding labor, AI calls and servers. All revenue is gross cash read from Stripe via TrustMRR (synced December 30, 2026), not profit. Two of the three are far off their earlier peaks — included on purpose, because the copyable part is the preview-and-pricing mechanics, not the spike.</p>
+<h3 id="Main-case-Memory-Film-—-Richard-Frantzen-11-205-in-30-days"><a href="#Main-case-Memory-Film-—-Richard-Frantzen-11-205-in-30-days" class="headerlink" title="Main case: Memory Film — Richard Frantzén, $11,205 in 30 days"></a>Main case: Memory Film — Richard Frantzén, $11,205 in 30 days</h3><p>Richard Frantzén is a Swedish director, producer and developer with 15+ years across video, marketing and programming; his November 2026 blog posts describe delegating server, SEO, support and development chores to bots orchestrated from Grok Bot on his phone while charging US customers.</p>
+<p><strong>Memory Film</strong> (memoryfilm.app) turns family photos into a short film with script, narration and music, sold as a birthday, wedding, memorial or Christmas gift. Users answer click-based questions, upload one photo per person (up to four lead characters, 40 photos on the Christmas page), then get a <strong>free title, poster and story outline</strong> — on the Christmas page, even a watermarked small-size version of the whole film. Pricing is one-time: <strong>$49.90 &#x2F; $59.90 &#x2F; $69.90</strong> for 90 seconds &#x2F; 2 minutes &#x2F; 3 minutes (homepage also shows $39.92 &#x2F; $47.92 &#x2F; $55.92), plus add-ons <strong>+$19 Living Photos</strong>, <strong>+$15 restore and colorize</strong>, <strong>+$12 longer film</strong>, <strong>+$9 keepsake pack &#x2F; family page &#x2F; rush</strong>, and a 14-day refund-or-redo guarantee. TrustMRR’s founder-written profile still lists an older “$29 per film” — the live site is the current ladder.</p>
+<p>The build is API orchestration, not model training: <strong>Claude</strong> writes the plan and script, <strong>fal</strong> handles photo restoration, short motion clips, voiceover and transcription, <strong>Resend</strong> emails the film, <strong>Stripe</strong> takes payment, <strong>SQLite + Docker</strong> run the backend, and <strong>DataFast</strong> tracks traffic. Webhunter estimates <strong>~$100 in startup capital</strong> (a .app domain, server and early API usage), an estimate only.</p>
+<p>TrustMRR records a <strong>November 21, 2026</strong> founding, team size 1, bootstrapped. Site pages load a <code>ship-or-die.com</code> script from Marc Lou and Jack Friks’ $100K Ship or Die hackathon (November 16–December 16), but TrustMRR lists <strong>no marketing channel</strong> and the founder has not published where his first buyers came from. The verified curve: at the <strong>December 23 sync</strong>, <strong>$4,902 in 30 days</strong> and <strong>$4,933 all-time</strong> — <strong>$32.77 on November 25</strong>, then <strong>$0 every day until December 12</strong> ($71.88), rising to <strong>$557 (Dec 17)</strong>, <strong>$765 (Dec 20)</strong>, <strong>$767 (Dec 21)</strong> and <strong>$1,159 (Dec 22)</strong>. The <strong>December 30 sync (06:17 UTC)</strong> reads <strong>$11,205 in 30 days</strong>, <strong>$11,270 all-time</strong>, <strong>7,250 visitors</strong>, <strong>$1.31 revenue per visitor</strong>, <strong>$0 MRR by design</strong>, <strong>Domain Rating 0.0</strong> and <strong>885 X followers</strong>.</p>
+<p>A DR 0 site with under 900 followers collected <strong>$11.2K in a month</strong> because it aimed at a deadline with emotional urgency and showed the value before the paywall. It is also a <strong>Christmas-shaped curve</strong> — almost all revenue landed in December’s final three weeks. Do not annualize it.</p>
+<h3 id="Supporting-case-1-Screen-Charm-—-Sergey-Nazarov-59-745-all-time"><a href="#Supporting-case-1-Screen-Charm-—-Sergey-Nazarov-59-745-all-time" class="headerlink" title="Supporting case 1: Screen Charm — Sergey Nazarov, $59,745 all-time"></a>Supporting case 1: Screen Charm — Sergey Nazarov, $59,745 all-time</h3><p>Sergey Nazarov is a full-time software engineer in Germany with a decade in tech. Screen Charm began as a <strong>Chrome extension in late 2024</strong>, was rebuilt as a native <strong>macOS app</strong> (Electron + Swift scripts) with a paid release on <strong>April 1, 2025</strong>, and automates click zooms, smooth cursor motion, captions, device frames and 4K export for developers and course creators.</p>
+<p>His channel was public building: daily X posts, funny demo videos, Product Hunt alternatives and a <strong>#4 Product of the Day</strong> badge. By his April 24, 2026 Medium essay (“I Built a Screen Recording App, Made $30K, and Almost Destroyed My Marriage”) he had <strong>634 customers</strong>, <strong>$30,000+ in one-time payments</strong> and <del><strong>$3,000&#x2F;month</strong>. TrustMRR lists SEO, word of mouth, affiliate and X; a <strong>50% affiliate program</strong> launched February 3, 2026. He raised the lifetime price from <strong>$29 to $79</strong> with a 14-day refund. Webhunter estimates **</del>$150 in startup capital** ($99 Apple Developer enrollment plus domain&#x2F;hosting).</p>
+<p>The December 30 Stripe sync shows <strong>$1,178 in 30 days (+37.7%)</strong>, <strong>$59,745 all-time</strong>, <strong>18,575 visitors</strong>, <strong>100.0% reported profit margin</strong>, <strong>DR 57</strong>, <strong>11,072 X followers</strong> and $19 MRR (one subscription). Revenue peaked at <strong>$6,407 in June 2026</strong> and slid through <strong>$2,844 (Aug), $2,493 (Oct), $954 (Nov)</strong> before December’s uptick. On December 5 it was listed for sale at <strong>$30,000</strong> (about 2.1× trailing revenue; asking price, not a closed deal). Nazarov wrote candidly about the personal cost of a 9-to-5 plus daily bug reports — a childhood cat euthanized, a separation, weekly counseling. Budget your hours, not just dollars.</p>
+<h3 id="Supporting-case-2-SiteSeeker-—-Steven-Spivak-21-446-all-time"><a href="#Supporting-case-2-SiteSeeker-—-Steven-Spivak-21-446-all-time" class="headerlink" title="Supporting case 2: SiteSeeker — Steven Spivak, $21,446 all-time"></a>Supporting case 2: SiteSeeker — Steven Spivak, $21,446 all-time</h3><p>Steven Spivak built <strong>SiteSeeker</strong> alone after years of clicking Google Maps for businesses with good reviews but no website. The workspace finds those leads, generates a site with AI, hosts it, shares a client preview link, collects payment and tracks deals in a six-stage CRM. Pricing: <strong>$29 &#x2F; $49 &#x2F; $99 per month</strong> (annual $240 &#x2F; $360 &#x2F; $720), plus <strong>2% + $0.30</strong> and Stripe fees on client payments.</p>
+<p>TrustMRR records a <strong>January 1, 2026</strong> founding, team size 1, bootstrapped. His <strong>April 13, 2026 Product Hunt launch</strong> was unfeatured with <strong>2 upvotes and 1 comment</strong>, yet he reported <strong>3,000+ signups within three months</strong> (founder-reported). Weekly changelog fixes did the work: Discord (March 22), rebuilt cold-call scripts (April 20), 7-day Pro trial (May 6), AI site builder (August 18), agency workspace (December 5), plus YouTube shorts and blog guides for plumbers, restaurants and gyms. User outcomes he cites — one designer closing <strong>$1,700 from a single cold call</strong>, another making <strong>$500 in week one</strong> — are user claims, not audited. Webhunter’s <strong>~$165 estimate</strong> is essentially a two-year .ai domain ($165.40) plus Stripe fees, excluding labor, servers and AI calls.</p>
+<p>The December 30 Stripe sync shows <strong>$1,534 in 30 days (-18.8%)</strong>, <strong>$21,446 all-time</strong>, <strong>$1,858 MRR (+39%)</strong>, <strong>55 active subscriptions</strong>, <strong>13,714 visitors</strong>, <strong>75.0% reported profit margin</strong>, <strong>DR 6</strong> and ~<strong>12,050 estimated users</strong>. Monthly revenue rose from <strong>$185 (January)</strong> to <strong>$3,246 (June peak)</strong>, fell for three months, then recovered to <strong>$1,918 (November)</strong> — the normal sawtooth of a tool sold to side hustlers. Selling a <em>faster process</em> to people doing a side business is easier than selling the finished service.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>Mapped to the three plays: a one-time gift film (Memory Film), a lifetime Mac utility (Screen Charm) and a freelancer subscription (SiteSeeker). “Used” means confirmed in the sources; the rest are the cheapest equivalent stack.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Claude &#x2F; Claude Code (used)</td>
+<td>Turns a few click-answers into a script and shot plan; an AI coding assistant lets one operator ship form, preview and checkout in weekends</td>
+<td>API pay-per-use; $20&#x2F;mo coding plan</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>fal (used)</td>
+<td>One API covers photo restore, short motion, voiceover and transcription — the add-ons that lift a $49.90 film past $70</td>
+<td>Pay-per-use; budget $20–50&#x2F;mo in production</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>Electron + Swift scripts (used)</td>
+<td>Native Mac recording with system audio and auto-zoom; a web wrapper cannot do this cleanly</td>
+<td>$0 to build; $99&#x2F;yr Apple Developer</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>X build-in-public + Product Hunt (used)</td>
+<td>Nazarov’s 9,000 followers drove early sales; Spivak got 3,000 signups despite a 2-upvote PH launch</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>Occasion pages + free watermarked preview (used)</td>
+<td>Birthday, wedding, memorial and Christmas pages match a buyer’s moment; the preview answers “is it any good?” before the price appears</td>
+<td>$0 + one afternoon of copy</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>YouTube shorts + niche guides + Discord (used)</td>
+<td>Practical cold-call and pricing videos reach the exact freelancers who pay $29–$99&#x2F;mo</td>
+<td>$0</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>SQLite + Docker + Resend (used)</td>
+<td>Enough for a low-volume, private-by-default gift app; Resend emails the download link and private viewing URL</td>
+<td>Free dev tiers; ~$5–20&#x2F;mo hosting and email</td>
+</tr>
+<tr>
+<td>Payments &amp; proof</td>
+<td>Stripe one-time checkout &amp; Billing (used)</td>
+<td>Same ledger handles films, licenses and subscriptions, and exposes read-only API data to TrustMRR</td>
+<td>2.9% + fixed fee; no monthly fee</td>
+</tr>
+<tr>
+<td>Payments &amp; proof</td>
+<td>TrustMRR profile + 50% affiliate (used)</td>
+<td>Verified numbers sell the next order and set a resale floor; Nazarov’s affiliate added a channel with no ad budget</td>
+<td>Free listing; affiliate pays only on a sale</td>
+</tr>
+</tbody></table>
+<p>Mandatory cash before the first sale: <strong>~$100–$165</strong> if you copy these estimates (domain, developer enrollment for a Mac app, a month of API credits and hosting). None disclosed total spend, and all exclude founder hours — Frantzén’s directing experience and Nazarov’s engineering decade are not line items.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>Five-question self-diagnosis. If question 2 does not name a specific room of people with a date on their calendar, change the niche before writing code:</p>
+<ol>
+<li><strong>What am I genuinely good at?</strong> (Frantzén: directing and video; Nazarov: engineering; Spivak: selling web design to local businesses.)</li>
+<li><strong>Which niche has a painful, time-bound moment?</strong> (A family buying a Christmas or memorial gift; a founder recording a demo tonight; a freelancer hunting leads this week.)</li>
+<li><strong>Can AI make delivery 10× faster?</strong> (Script + voiceover + motion in minutes; auto-zoom in one app; lead discovery in seconds.)</li>
+<li><strong>What is broken in existing solutions?</strong> (Hiring an editor is slow; polished demos need three tools; finding no-website leads is manual.)</li>
+<li><strong>Can I ship an MVP in three months?</strong> (All three shipped a paid product in under two months; Frantzén took four days from founding to first revenue.)</li>
+</ol>
+<p><strong>Step 1 — Pick one occasion, not one technology.</strong> Choose a single event with a deadline: a birthday, retirement, wedding, farewell or course launch. Buyers who already know they will spend money this week beat “AI video for everyone.”</p>
+<p><strong>Step 2 — Design the free preview first.</strong> Decide what a stranger sees before paying: a poster and outline, a watermarked 30-second film, a real 3-minute demo, or a mockup of their own homepage. Build the preview before the checkout page.</p>
+<p><strong>Step 3 — Price once, then add two upsells.</strong> Charge <strong>$39–$79</strong> for the base deliverable, then offer <strong>+$9–$19</strong> add-ons (rush, restoration, PDF keepsake, extra length). Frantzén’s add-on ladder and Nazarov’s $29→$79 raise show buyers pay more for a gift or polished asset than a generic utility.</p>
+<p><strong>Step 4 — Build the smallest API pipeline.</strong> One LLM for copy&#x2F;planning, one media API if output is audio or video, one transactional email service, Stripe, and SQLite. Gate any tracking pixel behind an env var until you run ads. Spend: ~$20–50&#x2F;month once orders begin.</p>
+<p><strong>Step 5 — Publish in public where buyers already are.</strong> Post one short demo video daily showing a real result, plus occasion-specific pages with one useful guide each. Spivak’s PH launch got 2 upvotes and still passed 3,000 signups because he shipped weekly changelog items and YouTube shorts.</p>
+<p><strong>Step 6 — Put the receipt in public.</strong> Connect Stripe to TrustMRR or publish a monthly ledger. A verifiable number is a trust signal for buyers and a resale floor — Nazarov’s $30,000 ask exists because 634 sales and $59,745 are readable by strangers.</p>
+<h3 id="30-Day-Sprint-Timeline"><a href="#30-Day-Sprint-Timeline" class="headerlink" title="30-Day Sprint Timeline"></a>30-Day Sprint Timeline</h3><ul>
+<li><strong>Week 1 — User interviews (at least 10) + competitor analysis.</strong> Ask 10 people in your chosen occasion what they buy, how much they spend and what they fear going wrong. Collect 5 competing offers and prices. Cost: $0.</li>
+<li><strong>Week 2 — Build the MVP with AI tools.</strong> Intake form, free preview, API pipeline and Stripe checkout live in seven days on a plain domain and cheap hosting. Cost: ~$15–50.</li>
+<li><strong>Week 3 — Seed user testing and feedback.</strong> Give 10 free previews to Week 1 interviewees, ask them to pay for the finished version, and note where they hesitate. Fix the preview, not the feature list. Cost: $0–20.</li>
+<li><strong>Week 4 — Iterate and collect the first payment.</strong> Add one upsell, publish a daily demo, and get <strong>1 paying customer</strong> — even at a launch discount. A real Stripe receipt changes the question from “will anyone pay?” to “how do I get 20 more?”</li>
+</ul>
+<p><strong>Your first step this week:</strong> write one occasion-specific headline and a three-sentence description of the free preview, then show that preview to 10 people who actually have that occasion coming up. Do not write code until at least two ask how to pay.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><ol>
+<li><strong>Gift films for non-December occasions.</strong> Target: adult children buying for parents’ birthdays, wedding guests, retirement parties, memorials. Entry: clone the click-questions + watermarked preview flow for one occasion, add a keepsake PDF. Cost: ~$100.</li>
+<li><strong>A “see it before you buy” preview for local businesses.</strong> Target: plumbers, restaurants and gyms without websites, and the freelancers selling to them. Entry: one-page mockup generator from a business name and review snippet, then $19 for the full build. Cost: ~$165.</li>
+<li><strong>Vertical screen-recording kits for one software category.</strong> Target: Notion template sellers, Excel course creators, craft instructors on Mac. Entry: preset zoom, caption and frame settings plus a 50% affiliate program. Cost: ~$150 with Apple Developer enrollment.</li>
+<li><strong>Add-on packs for existing AI gift and video tools.</strong> Target: founders selling $40–$70 films who cannot justify building photo restoration or rush delivery. Entry: a $9–$19 API-backed add-on pack they can embed or resell. Cost: ~$50–100.</li>
+<li><strong>Corporate farewells and work anniversaries.</strong> Target: small teams where a manager has a budget and a deadline. Entry: a $59–$99 group film collecting three photos and one message per teammate. Cost: ~$100.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. The December 31 verified-revenue baseline is humbling and directional.</strong> Stringers’ Indie Revenue Index (data through December 31, 2026) aggregates <strong>13,209 payment-verified indie products</strong> from TrustMRR. Only <strong>44.6% earned anything in the last 30 days</strong>; the median among earners is <strong>$156&#x2F;month</strong>; <strong>10.7% clear $1,000&#x2F;month</strong>. Among products above $1,000, <strong>40.6% earn most revenue from one-time payments or credits</strong>, not subscriptions. Channel shares (4,144 self-reported products; not proof of causation) show <strong>Meta Ads 33.7%</strong>, <strong>Influencers 32.7%</strong>, <strong>TikTok Ads 32.1%</strong> passing $1,000, versus <strong>Product Hunt 8.5%</strong>, <strong>X 8.3%</strong>, <strong>Hacker News 5.2%</strong>. Of 1,379 products above $1,000 in May 2026, <strong>70.7% stayed above $1,000 in November</strong> while <strong>13.6% fell below $100</strong>. <em>What it means for you:</em> a $49–$79 one-time, deadline-driven gift is statistically a better first product than a $5&#x2F;month subscription, and a free preview plus a small targeted ad test (if your unit economics survive 2.9% fees and AI COGS) beats collecting launch-upvote trophies.</p>
+<p><strong>2. A short AI-generation discount window is open while free tiers keep closing.</strong> VidFare’s December 30 log records fal’s HappyWan offer: anyone on a paid plan by <strong>December 31, 11:59 PM PT</strong> gets <strong>5 &#x2F; 15 &#x2F; 100 &#x2F; 250 free generations</strong> on Starter &#x2F; Standard &#x2F; Pro &#x2F; Max, usable through January 31; Higgsfield lists <strong>up to 68% off Kling 4.5 and 70% off Happy Wan</strong> until January 3, while its 50% Seedance 2.6 Flash offer ended early on December 30. Meanwhile free-llm.com’s December 27–28 changelog logged six providers ending free access (Inferbase moved to a 10-day trial; Novita AI, Cerebrium, CheapLLM, Friendli AI, and ScaleDown’s “$0 unlimited December” ending December 31) and Groq’s free tier shrinking from 30 req&#x2F;min and 1,000&#x2F;day to 10 and 100. <em>What it means for you:</em> use this week’s paid-plan credits to render demos and measure real per-order COGS, but bake <strong>$20–50&#x2F;month of inference</strong> into your price from day one — a gift product whose margin assumes $0 API cost can break in one provider update.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Who &amp; what</th>
+<th>Investment</th>
+<th>Verified &#x2F; reported revenue</th>
+<th>Timeline &amp; channel</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Memory Film (blueprint)</td>
+<td>Richard Frantzén, Sweden, 1 person; photo-to-gift film, $49.90–$69.90 one-time + $9–$19 add-ons, free preview</td>
+<td>~$100 estimated (not founder-disclosed)</td>
+<td>Stripe&#x2F;TrustMRR, Dec 30 2026: <strong>$11,205 last 30d</strong>, $11,270 all-time, $0 MRR by design, 7,250 visitors, $1.31&#x2F;visitor, DR 0</td>
+<td>Founded Nov 21, 2026; first sale Nov 25 ($32.77); $0&#x2F;day until Dec 12; peak $1,159 Dec 22; Ship or Die hackathon window, no disclosed channel</td>
+</tr>
+<tr>
+<td>Screen Charm</td>
+<td>Sergey Nazarov, Germany, 1 person; macOS screen recorder, $79 lifetime (from $29), 14-day refund, 50% affiliate</td>
+<td>~$150 estimated ($99 Apple Developer + domain&#x2F;hosting)</td>
+<td>Stripe&#x2F;TrustMRR, Dec 30 2026: <strong>$1,178 last 30d (+37.7%)</strong>, $59,745 all-time, 634 customers by Apr 2026, DR 57; listed at $30,000</td>
+<td>Chrome extension late 2024 → paid Mac app Apr 1, 2025; June peak $6,407&#x2F;mo; X build-in-public (11,072 followers), PH #4, SEO, affiliate</td>
+</tr>
+<tr>
+<td>SiteSeeker</td>
+<td>Steven Spivak, US, 1 person; lead finder + AI site builder + hosting + CRM, $29&#x2F;$49&#x2F;$99 per month</td>
+<td>~$165 estimated (2-yr .ai domain + Stripe fees)</td>
+<td>Stripe&#x2F;TrustMRR, Dec 30 2026: <strong>$1,534 last 30d (-18.8%)</strong>, $21,446 all-time, $1,858 MRR (+39%), 55 subs, 75% reported margin, DR 6</td>
+<td>Founded Jan 1, 2026; PH Apr 13 (2 upvotes), 3,000+ signups in 3 months (founder-reported); June peak $3,246&#x2F;mo; YouTube shorts, guides, Discord</td>
+</tr>
+</tbody></table>
+<p><strong>Sources:</strong> TrustMRR live Stripe-verified Markdown profiles for Memory Film, Screen Charm and SiteSeeker (synced December 30, 2026); Webhunter founder stories and December 24 daily launches (capital estimates, pricing, changelogs, caveats); Richard Frantzén’s November 1–2, 2026 blog posts; Sergey Nazarov’s April 24, 2026 Medium essay; Stringers Indie Revenue Index (data through December 31, 2026); VidFare price changes log (December 30, 2026); free-llm.com December free-tier changelog. Past results are not a guarantee of yours; revenue is gross cash, not profit.</p>
+<hr>
+<p><em>One-person company intel, every day. OPC Report tracks named solo builders and verified numbers — new reports up to 4× daily.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+        <tag>AI-Side-Hustle</tag>
+        <tag>Stripe-Verified</tag>
+      </tags>
+  </entry>
 </search>
