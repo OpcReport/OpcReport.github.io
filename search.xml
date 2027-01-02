@@ -140658,4 +140658,141 @@
         <tag>Stripe-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Fixed One Bottleneck to Reach $7K+ MRR</title>
+    <url>/opc-report-2027-01-02-1455/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Fixed-One-Bottleneck-to-Reach-7K-MRR"><a href="#How-Solo-Founders-Fixed-One-Bottleneck-to-Reach-7K-MRR" class="headerlink" title="How Solo Founders Fixed One Bottleneck to Reach $7K+ MRR"></a>How Solo Founders Fixed One Bottleneck to Reach $7K+ MRR</h1><p><strong>OPC Report · January 2, 2027 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>Every one of the four solo businesses below got to where it is by <strong>removing a single point of friction</strong>, not by adding a feature set. One founder replaced a number type that banks rejected; one compressed an ad-upload chore into 47 seconds; one deleted two native rewrites and instead fixed the rating prompt on his paywall days; the fourth bought cold traffic against a local-first preview.</p>
+<p>Three of the four publish <strong>payment-verified revenue</strong> (Stripe or RevenueCat via TrustMRR, synced January 1–2, 2027). The fourth, HabitKit, is <strong>founder self-reported</strong> and is marked as such. Revenue is gross cash or MRR, not profit. None of the four founders published a complete startup budget; any dollar figure called an “outside estimate” is built from public subscription and hosting prices, excluding founder hours. All four subjects are new to this report.</p>
+<h3 id="Case-1-Tether-Mobile-—-Joey-Kudish-218-month-to-7-118-MRR-after-one-switch"><a href="#Case-1-Tether-Mobile-—-Joey-Kudish-218-month-to-7-118-MRR-after-one-switch" class="headerlink" title="Case 1: Tether Mobile — Joey Kudish, $218&#x2F;month to $7,118 MRR after one switch"></a>Case 1: Tether Mobile — Joey Kudish, $218&#x2F;month to $7,118 MRR after one switch</h3><p><strong>Joey Kudish</strong> (<code>@jkudish</code>, Canada, 3,153 X followers) built <strong>Tether Mobile</strong> alone: a phone number in the US, Canada, the UK or the Netherlands that forwards incoming SMS to email, Telegram, LINE or Discord. The customer is a traveller, expat or digital nomad who still needs verification codes from home after switching SIMs. TrustMRR lists <strong>founded October 2025, team size 1, bootstrapped</strong>, Laravel + Cloudflare + Stripe, Domain Rating 6.</p>
+<p>The business went nowhere for almost a year. Kudish has documented that the first Stripe revenue was <strong>$9.60 in March 2026</strong> and that <strong>all of September 2026 brought in $218</strong>. The reason was not the interface: Google Voice-style VoIP numbers are rejected by banks and other services that only send codes to real mobile lines. On <strong>October 16, 2026</strong>, he renamed the product Tether Mobile, replaced the US number with a <strong>real carrier mobile number</strong>, and set one flat price of <strong>$15&#x2F;month</strong> (Canada numbers from $10&#x2F;month). He published the list of <strong>37 services</strong> he had tested and which ones reject VoIP.</p>
+<p>The curve turned immediately: <strong>$1,451 in October</strong>, <strong>$2,276 in the first 19 days of November</strong>, <strong>$412 MRR &#x2F; 33 subscriptions</strong> when he opened his Stripe ledger on TrustMRR on October 20, and <strong>$1,948 MRR &#x2F; 111 subscriptions</strong> by November 5. On <strong>November 11</strong> he published <strong>8 search articles in three weeks</strong> on “how to keep your home number when you move abroad” across the US, Canada, UK and Netherlands. Google’s Ads Transparency Center showed no ads; his public posts drew only about 200 views; there was no Product Hunt or Hacker News launch. The visible growth levers were <strong>SEO content, review sites and referral rewards</strong>.</p>
+<p>The <strong>January 2, 2027, 05:42 AM</strong> TrustMRR sync (Stripe API) shows <strong>$7,118 MRR from 360 active subscriptions, $7,984 in the last 30 days, $13,948 all-time</strong>. A December 28 snapshot listed a <strong>65% margin</strong>; December 19 listed <strong>62%</strong>. Those are payment-provider margin snapshots, not audited profit, and carrier line costs are not disclosed. Honest caveats: 360 subscribers is still a small base, number supply sits with carriers, and a verification-code business attracts gray-market bulk-registration demand that one person must police alone.</p>
+<h3 id="Case-2-Apogee-—-Mathieu-6-889-MRR-selling-47-seconds-of-saved-work-to-media-buyers"><a href="#Case-2-Apogee-—-Mathieu-6-889-MRR-selling-47-seconds-of-saved-work-to-media-buyers" class="headerlink" title="Case 2: Apogee — Mathieu, $6,889 MRR selling 47 seconds of saved work to media buyers"></a>Case 2: Apogee — Mathieu, $6,889 MRR selling 47 seconds of saved work to media buyers</h3><p><strong>Mathieu</strong> (<code>@mathieuerd</code>, France, 842 X followers) runs <strong>Apogee</strong> solo, listed on TrustMRR as <strong>founded February 2026, team size 1, bootstrapped</strong>, with <strong>Domain Rating 29</strong> and about <strong>500 users</strong>. His customer is the French-language media buyer or performance agency that has to upload hundreds of ad creatives into Meta Ads Manager by hand, one at a time. Apogee imports creatives from Drive, Dropbox or Frame.io, enforces naming conventions, writes copy, and configures a launch in <strong>47 seconds</strong> (founder-stated), plus Autopilot, cross-platform Bridge transfers, a REST API and MCP.</p>
+<p>Pricing is per seat: <strong>€69 Starter, €99 Pro, €299 Growth, €999 Scale per month excluding tax</strong>, 25% off annually, and a <strong>7-day trial for €1</strong>. The stack is <strong>React, Vercel, Node.js&#x2F;Express, Railway, Supabase&#x2F;PostgreSQL, Anthropic, OpenAI and Stripe</strong>. Distribution is <strong>LinkedIn, Instagram, X, TikTok, cold calling and a 30% lifetime affiliate program</strong> (founder-stated). The moat is unglamorous: French-language workflow and an agency workspace with sliding per-consultant pricing on one invoice, which keeps US competitors out.</p>
+<p>Stripe-verified revenue on TrustMRR was <strong>$6,889 MRR from 61 active subscriptions and $45,884 all-time</strong> on <strong>January 1, 2027, 08:59 AM</strong>; a December 31 third-party check showed <strong>$6,997 MRR from 62 subscriptions</strong>. An October 20 snapshot showed an <strong>80% trailing-30-day margin</strong> from 43 subscriptions, so margin has held while the subscriber count rose. Revenue was already about <strong>$3,228 in February 2026</strong>, meaning the product predates its TrustMRR profile. Startup cash was not disclosed; <strong>~$50–$120&#x2F;month</strong> for the hosted stack and model calls is an outside estimate. The profile currently carries a <strong>$150K asking price</strong> — a listing, not a completed sale.</p>
+<h3 id="Case-3-HabitKit-—-Sebastian-Rohl-36K-MRR-by-killing-two-rewrites"><a href="#Case-3-HabitKit-—-Sebastian-Rohl-36K-MRR-by-killing-two-rewrites" class="headerlink" title="Case 3: HabitKit — Sebastian Röhl, $36K MRR by killing two rewrites"></a>Case 3: HabitKit — Sebastian Röhl, $36K MRR by killing two rewrites</h3><p><strong>Sebastian Röhl</strong> (Germany) launched <strong>HabitKit</strong> in <strong>November 2022</strong> after roughly two months building with <strong>Flutter</strong>: a visual habit tracker that turns daily check-ins into colored grid squares. It stores data locally, originally required no account, and runs <strong>no backend server, no paid AI models and no ad spend</strong>. Growth is almost entirely App Store &#x2F; Google Play organic search for “habit tracker” (self-reported as ~98% organic), where it now trades second and third place in the US.</p>
+<p>His public ledger is <strong>self-reported</strong>, not payment-verified, and is stated <strong>after refunds but before store fees and tax</strong>: <strong>~$70 MRR at end of 2022</strong>, <strong>~$51K in 2023</strong>, <strong>$10K MRR during 2024</strong>, <strong>$602,000 in 2025</strong> with <strong>25,100 active subscribers and $28K MRR at year-end</strong> (January 2025 alone was <strong>$112,000</strong>, helped by a MKBHD feature and New Year’s resolutions). He quit his job in February 2025. Through <strong>December 30, 2026</strong>, four apps made about <strong>$644,000</strong>, of which <strong>HabitKit contributed ~$636,000 (99% of the total)</strong>; current <strong>MRR is about $36,000 across 28,000 active subscriptions</strong>, and he received his first serious acquisition offer.</p>
+<p>The instructive part is the <strong>2026 reversal</strong>. Revenue was <strong>down 14% year over year in June</strong> while he spent more than two months on <strong>two native rebuilds</strong>, neither of which shipped. On <strong>July 15</strong> he added one last button to the unreleased version — moving all his habits back into the old app — and <strong>three days later</strong> went back to the old app. From August he shipped weekly with <strong>AI agents (Cursor)</strong>, adding long-requested features: Quit Habits, cloud backups, daily notes, rebuilt streaks. He also <strong>stopped asking for ratings on days the paywall appeared</strong>; new US ratings rose from about <strong>4.6 to almost 4.9</strong>, and November new users were up <strong>60–80% week over week</strong> versus a year earlier. Revenue finished <strong>up 6% for HabitKit in 2026</strong>, with <strong>subscription renewals up almost 50%</strong> while one-time purchases fell 13%. Most price and store tests lost: a higher iPhone price won +8% revenue per new user at day 14 but -7.5% at day 60 because lifetime purchases collapsed. His 2027 target is $100K&#x2F;month, which he has explicitly said is not defined.</p>
+<h3 id="Case-4-Dailyglowup-—-Adrian-Axenie-15-122-MRR-and-the-cost-of-buying-traffic"><a href="#Case-4-Dailyglowup-—-Adrian-Axenie-15-122-MRR-and-the-cost-of-buying-traffic" class="headerlink" title="Case 4: Dailyglowup — Adrian Axenie, $15,122 MRR and the cost of buying traffic"></a>Case 4: Dailyglowup — Adrian Axenie, $15,122 MRR and the cost of buying traffic</h3><p><strong>Adrian Axenie</strong> (<code>ady</code>, <code>@axenieady</code>, United States, 85 X followers) built <strong>Dailyglowup: Maximize Looks</strong> solo: an iPhone app that scores a selfie, builds a daily glow-up routine and adds an AI coach. Made with <strong>SwiftUI, Gemini and RevenueCat</strong>, its differentiating product choice is <strong>local-first</strong>: a blurred potential preview and progress records stay on the device, with no account, lowering hesitation about uploading a face. In-app purchases are listed by third parties at <strong>$9.99–$59.99</strong> plus <strong>$6.99 Lab Credits</strong>, with commenters citing “$60 a year”; tier billing periods are not fully disclosed.</p>
+<p>The <strong>January 1, 2027, 09:51 PM</strong> TrustMRR sync (RevenueCat API) shows <strong>$15,122 MRR, 1,737 active subscriptions, $150,528 all-time</strong> and <strong>$15,331 in the last 30 days (-25.1%)</strong>; App Store rating 4.8. That is well above the “$2,800&#x2F;month” line, but <strong>it is not a “small and beautiful” case</strong>: TrustMRR lists only <strong>TikTok Ads and Meta Ads</strong> as channels, and the founder self-reports <strong>2–3x ROAS</strong> and a <strong>50% margin</strong>, neither of which is verified against invoices. The business has been listed for <strong>$450,000 since August 6, 2026</strong>, with <strong>9 offers and no completed sale</strong> as of January 1. Revenue also carries reputational risk: appearance-rating apps have been criticized for their effect on self-image, especially among teenagers. Include it as a <strong>scale ceiling with a cost line attached</strong>, not as a $300-start blueprint.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The two most copyable ledgers are <strong>Tether Mobile</strong> and <strong>Apogee</strong>: both are B2B-or-urgent-need, both were built by one person with a sub-$100&#x2F;month stack, and neither required an audience.</p>
+<ol>
+<li><strong>Find a rejection, not an idea.</strong> List the places where an existing tool <em>fails</em> for a specific group: a bank rejecting VoIP numbers, an ad manager refusing a bulk upload, a store rating prompt fired on a paywall day. Write down the exact error message or the exact minutes lost. Tools: the target platform itself plus 10 customer conversations. Cost: $0. Pitfall: picking a cosmetic annoyance instead of a blocked transaction.</li>
+<li><strong>Verify the fix with the smallest paid test.</strong> Tether Mobile did not add features; it swapped one carrier number and charged a flat $15. Apogee’s entry offer is a <strong>€1 seven-day trial</strong>. Put a live checkout in front of the fix before writing a dashboard. Tools: Stripe or a merchant of record, Laravel&#x2F;Next.js + Cloudflare or Vercel. Cost: <strong>~$15–$50&#x2F;month</strong> (outside estimate, excluding carrier&#x2F;ad-creative costs). Pitfall: testing with free users who never reveal whether the block was worth paying to remove.</li>
+<li><strong>Publish the proof of the fix, not a launch post.</strong> Kudish published a tested list of <strong>37 services</strong> that work with real mobile numbers and wrote <strong>8 search articles in three weeks</strong>. Mathieu built his funnel on LinkedIn, X, cold calling and a 30% affiliate program. Tools: a plain content site + Google Search Console. Cost: $0–$20&#x2F;month. Pitfall: writing about “AI-powered” features instead of the specific failure your buyer is searching for.</li>
+<li><strong>Protect the compounding asset.</strong> Röhl’s lesson is to stop risky rewrites once rankings and renewal history exist, and to ship requested features weekly. Fix the rating prompt, the paywall timing and the renewal email before touching the architecture. Tools: Cursor or Claude Code, app-store analytics. Cost: <strong>$20&#x2F;month</strong> (outside estimate). Pitfall: a two-month “2.0” that coincides with a revenue dip.</li>
+<li><strong>Price on the value of the unblocked transaction, not on your costs.</strong> $15&#x2F;month to keep getting bank codes, €69&#x2F;seat to save hours of ad uploads, $200+&#x2F;year for a coach’s team workspace. Pitfall: charging $2&#x2F;month for something that saves a $10,000&#x2F;month agency six hours a week.</li>
+</ol>
+<p><strong>Your first step this week:</strong> pick one workflow you personally hate, write down the exact moment it rejects you or wastes 10 minutes, and interview <strong>10 people</strong> who hit the same wall. Ask what they tried, what they paid, and whether they would pay <strong>$15&#x2F;month</strong> for a workaround that removes only that one step. If three say yes, build the workaround and put a checkout on it before Friday.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><table>
+<thead>
+<tr>
+<th>Opportunity</th>
+<th>Target customer</th>
+<th>Entry approach</th>
+<th>Starting cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Local-language bulk-upload glue for ad platforms</strong> (Google Merchant Center feeds, LinkedIn Campaign Manager, Allegro Ads)</td>
+<td>French, German, Polish, Brazilian performance agencies</td>
+<td>One workflow that fixes naming + bulk upload in a language US tools ignore; €1&#x2F;7-day trial, per-seat pricing</td>
+<td>~$50–$100&#x2F;mo stack (outside estimate)</td>
+</tr>
+<tr>
+<td><strong>“Does this work with my bank?” verification guides + forwarding</strong></td>
+<td>Nomads, expats, cross-border freelancers in one specific corridor</td>
+<td>Publish a tested list of services that accept a given number type; sell a $10–$15&#x2F;mo forwarding line</td>
+<td>Domain + carrier line cost (undisclosed in source case)</td>
+</tr>
+<tr>
+<td><strong>Paywall&#x2F;rating-timing audits for solo app developers</strong></td>
+<td>Indie iOS&#x2F;Android developers with 1K–25K subscribers</td>
+<td>A $99 one-time teardown of paywall-day rating prompts, trial conversion and renewal reminders (UK DMCCA makes this urgent)</td>
+<td>$0–$30&#x2F;mo (Notion + Loom + Stripe)</td>
+</tr>
+<tr>
+<td><strong>Urgent-deadline migration checklists for Lemon Squeezy merchants</strong></td>
+<td>Digital-product sellers with active subscriptions</td>
+<td>A $49–$149 checklist + done-with-you export of orders&#x2F;webhooks&#x2F;license keys before March 31, 2027</td>
+<td>$0–$30&#x2F;mo</td>
+</tr>
+<tr>
+<td><strong>No-account preview for a single high-intent tool</strong></td>
+<td>Coaches, teachers, small-team leads on school Chromebooks</td>
+<td>Let visitors use the core action without sign-up, then sell team seats on a web Stripe checkout</td>
+<td>~$20–$50&#x2F;mo (outside estimate)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. Lemon Squeezy stops processing payments on March 31, 2027 — no extensions.</strong> Announced November 16, 2026 by co-founder JR Farr as Stripe consolidates the merchant-of-record product into Stripe Managed Payments. New sign-ups closed November 16; migration tooling opened December 2; <strong>a full move can take up to eight weeks</strong>, so Lemon Squeezy recommends starting <strong>no later than mid-January 2027</strong>. Card subscriptions can migrate (most without re-entering card details), but <strong>PayPal subscriptions cannot move to any provider</strong>, and Managed Payments does not include storefronts, file&#x2F;license-key delivery or affiliate management. Checkout links, API endpoints and webhooks do not redirect automatically. Eligible merchants get a <strong>1.5% Managed Payments fee through December 1, 2027</strong>, plus standard Stripe processing fees.<br><em>What it means for you:</em> if you sell anything through Lemon Squeezy, this is not a background notice — export your orders now, remove PayPal from new checkouts, and pick a replacement this week, or your recurring revenue silently stops renewing on April 1.</p>
+<p><strong>2. UK DMCCA subscription rules took effect January 1, 2027.</strong> For any auto-renewing consumer subscription sold in the UK, wherever your company is based: you must show <strong>pre-purchase information on one screen without a link</strong> (renewal terms, monthly equivalent, trial end price, cancellation method, reminder timing, cooling-off rights); reminders must be <strong>persistent (email or text, not a disappearing push)</strong> — before trial conversion, roughly every six months on monthly&#x2F;weekly plans, and twice before annual renewals; consumers get a <strong>new 14-day cooling-off window</strong> when a trial converts or an annual plan renews, plus a <strong>separate cooling-off notice</strong> (omitting it can extend the window by up to 12 months); online signup requires online cancellation with written confirmation within 24 hours. The CMA can fine up to <strong>£300,000 or 10% of global turnover</strong>, whichever is higher. RevenueCat estimates a best case of roughly <strong>3.6% less revenue per paying UK customer over two years</strong> if refunds and cancellations each rise two percentage points; Google Play also requires declaring trader status in Play Console by <strong>February 1, 2027</strong>.<br><em>What it means for you:</em> if you sell subscriptions to UK users, update your paywall and web reminder&#x2F;cooling-off emails now, and save pre-January trial-conversion and refund numbers so you can tell a compliance change apart from a product problem.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; team</th>
+<th>Estimated startup cash</th>
+<th>Verified revenue (sync date)</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tether Mobile</td>
+<td>Joey Kudish, 1</td>
+<td>Not disclosed; Laravel&#x2F;Cloudflare&#x2F;Stripe ~$15–$50&#x2F;mo outside estimate; carrier line cost undisclosed</td>
+<td><strong>$7,118 MRR &#x2F; 360 subs &#x2F; $13,948 all-time</strong> (Stripe via TrustMRR, Jan 2, 2027); 62–65% margin snapshots</td>
+<td>SEO (8 articles), review sites, referrals, Reddit&#x2F;X; no ads observed</td>
+<td>Founded Oct 2025; $9.60 first revenue Mar 2026; $218 Sept 2026; one switch Oct 16 → $412 MRR Oct 20 → $1,948 MRR Nov 5 → $7,118 MRR Jan 2</td>
+</tr>
+<tr>
+<td>Apogee</td>
+<td>Mathieu, 1</td>
+<td>Not disclosed; ~$50–$120&#x2F;mo hosted stack outside estimate</td>
+<td><strong>$6,889 MRR &#x2F; 61 subs &#x2F; $45,884 all-time</strong> (Stripe via TrustMRR, Jan 1, 2027); 80% margin snapshot Oct 20</td>
+<td>LinkedIn, X, Instagram, TikTok, cold calling, 30% affiliate; French-language moat</td>
+<td>Founded Feb 2026 (~$3,228 MRR already); ~$3.3K Sept → $6.3K Dec 1 → $6.9K Jan 1</td>
+</tr>
+<tr>
+<td>HabitKit</td>
+<td>Sebastian Röhl, 1</td>
+<td>~$0 backend (local-first Flutter), no ads; founder-reported</td>
+<td><strong>~$36K MRR &#x2F; 28,000 active subs &#x2F; ~$636K HabitKit in 2026</strong> (self-reported, after refunds, before store fees&#x2F;tax, Dec 30, 2026)</td>
+<td>ASO (“habit tracker”), US #2–#3; MKBHD spike; no paid ads</td>
+<td>Launched Nov 2022; ~$51K 2023; $602K 2025; killed 2 rebuilds July 2026; weekly AI-assisted shipping → +39% YoY Nov, +6% HabitKit 2026</td>
+</tr>
+<tr>
+<td>Dailyglowup</td>
+<td>Adrian Axenie, 1</td>
+<td>Ad spend not disclosed; self-reported 2–3x ROAS, 50% margin unverified</td>
+<td><strong>$15,122 MRR &#x2F; 1,737 subs &#x2F; $150,528 all-time</strong> (RevenueCat via TrustMRR, Jan 1, 2027); last 30d $15,331 (-25.1%)</td>
+<td>TikTok Ads + Meta Ads only; no SEO</td>
+<td>4.8 App Store; $450K listing since Aug 6, 2026, 9 offers, unsold</td>
+</tr>
+</tbody></table>
+<p><strong>Verification note:</strong> Tether Mobile, Apogee and Dailyglowup figures are read from connected Stripe&#x2F;RevenueCat APIs by TrustMRR; they are gross revenue, not profit, and are not audited. HabitKit figures are founder self-reported from X&#x2F;Substack&#x2F;Indie Hackers. All cost figures not attributed to founders are labeled outside estimates.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>TrustMRR</tag>
+        <tag>Side-Income</tag>
+        <tag>Stripe-Verified</tag>
+        <tag>RevenueCat-Verified</tag>
+      </tags>
+  </entry>
 </search>
