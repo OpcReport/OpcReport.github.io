@@ -140920,4 +140920,139 @@
         <tag>Stripe-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Turn Free Output Into $38K ARR</title>
+    <url>/opc-report-2027-01-02-2252/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Turn-Free-Output-Into-38K-ARR"><a href="#How-Solo-Founders-Turn-Free-Output-Into-38K-ARR" class="headerlink" title="How Solo Founders Turn Free Output Into $38K ARR"></a>How Solo Founders Turn Free Output Into $38K ARR</h1><p><strong>OPC Report · January 2, 2027 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The hardest part of a one-person business is not building the thing. It is getting a stranger to trust it enough to pay. The four businesses below solve that with the same cheap move: <strong>let the public see the actual output for free, then charge for the private, longer, repeatable or copyable version.</strong> The free artifact is the storefront; the checkout sits behind it.</p>
+<p>All four subjects are new to this report. Revenue figures are labeled by source: three are verified through payment processors on TrustMRR with <strong>January 2, 2027</strong> syncs, and the largest one is a detailed December 30, 2026 Indie Hackers interview that is <strong>self-reported, not processor-verified</strong>. Where a founder did not disclose startup cash, the cost shown is an outside estimate from public tool prices and excludes founder hours. Two of the four sit below our $2,800&#x2F;month “small and beautiful” target and are marked as honest calibration, not disguised as wins.</p>
+<h3 id="Case-1-TranslateMom-—-Monta-Kaoh-free-X-bot-to-38k-ARR"><a href="#Case-1-TranslateMom-—-Monta-Kaoh-free-X-bot-to-38k-ARR" class="headerlink" title="Case 1: TranslateMom — Monta Kaoh, free X bot to ~$38k ARR"></a>Case 1: TranslateMom — Monta Kaoh, free X bot to ~$38k ARR</h3><p><strong>Monta Kaoh</strong> builds TranslateMom with his older brother — a <strong>two-person team</strong>, not a strict solo founder, though they describe themselves as a tiny bootstrapped indie operation with no VC. The product translates video with burned-in subtitles or AI dubbing. In an Indie Hackers interview published <strong>December 30, 2026</strong>, Kaoh said the business makes <strong>around $38k ARR with $132k in total net revenue</strong>, and targets <strong>$10k MRR</strong> while staying lean and independent. Treat those as founder-reported figures: no TrustMRR payment-verified snapshot was published for this case.</p>
+<p>The distribution mechanic is the whole lesson. Their X bot, <strong>@TranslateMom</strong>, is triggered when someone tags it under a foreign-language clip. It transcribes, translates, burns in subtitles, and replies in the thread with the finished video and a product link. Public bot translations are <strong>free</strong>. Paid work begins when a user wants a private upload, a longer video, AI dubbing, custom caption styling, or the iOS app. The bot has grown to <strong>126K+ followers</strong> (the article’s overview says 128K+) and <strong>140K+ completed translations</strong>, with tens of millions of impressions — every public reply is an ad placed inside the exact context where the need appears.</p>
+<p>Timeline and investment: Kaoh started in <strong>2023</strong> after reading OpenAI’s Whisper paper to learn Chinese, and shipped v1 in <strong>about one month</strong> using <strong>Whisper, ffmpeg, Svelte, Express.js and Firebase</strong>, funded from personal savings earned during a remote California job. After classic Reddit &#x2F; X &#x2F; Hacker News launch posts, TranslateMom reached roughly <strong>5,000 monthly free users at $0 revenue</strong> before adding a credit paywall. <strong>Less than 2%</strong> of free users converted; annual plans renew at about <strong>70%</strong>, while monthly plans churn quickly because translation is project-based, not a daily habit. Google Search ads failed on unit economics; a copycat Reddit bot was killed almost immediately by API limits and anti-bot moderators. Transcription, translation, dubbing and encoding cost <strong>a couple of cents per translated minute</strong>, and the free bot processes tens of thousands of minutes a month out of pocket, offset partly by <strong>sponsorships via sponsor.mom</strong> and transcript caching. Current stack: SvelteKit&#x2F;Vercel, Node&#x2F;Express, Redis&#x2F;Bull queues, ffmpeg on a VPS, Cloudflare R2, Firebase, Stripe, RevenueCat, Go&#x2F;Node bot workers and native SwiftUI.</p>
+<p>The honest caveat is platform risk: X rate limits, API pricing and account locks are outside the founder’s control, which is why he is pushing into iOS Share Sheet (from <strong>$0 to $500 MRR in six months</strong>), SEO free-tool pages, a Chrome extension and a planned API&#x2F;MCP server. His own retro is blunt: charge earlier, diversify distribution earlier, keep scope tighter.</p>
+<h3 id="Case-2-Write-It-Down-—-Larsen-Cundric-a-free-live-sheet-that-sells-a-8-99-copy"><a href="#Case-2-Write-It-Down-—-Larsen-Cundric-a-free-live-sheet-that-sells-a-8-99-copy" class="headerlink" title="Case 2: Write It Down — Larsen Cundric, a free live sheet that sells a $8.99 copy"></a>Case 2: Write It Down — Larsen Cundric, a free live sheet that sells a $8.99 copy</h3><p><strong>Larsen Cundric</strong> (Estonia, <strong>30.7k X followers</strong>, DR 22) founded <strong>Write It Down</strong> in <strong>September 2025</strong>. It is a Google Sheets personal-finance tracker with no bank login and no subscription: <strong>$5.99 for v1</strong>, <strong>$8.99 for v2</strong> (marked down from $12.99), and a Family &amp; Friends bundle from <strong>$4.99 per person</strong>. The storefront is unusually literal: anyone can <strong>open the real live demo sheet</strong> before paying, plus a free read-only multi-year dashboard. Stripe delivers the copy immediately into the buyer’s own Google Drive.</p>
+<p>The <strong>January 2, 2027, 02:01 PM</strong> TrustMRR sync (Stripe API) shows <strong>$2,732 all-time revenue, $49 in the last 30 days, no active subscriptions</strong> and roughly <strong>2,723 users</strong> — a <strong>one-time purchase</strong>, so MRR is zero by design. Stack is essentially a Google Sheet, a landing page and <strong>Stripe</strong>; startup cash was not disclosed, so <strong>~$0–$20&#x2F;month</strong> is an outside estimate for domain and hosting. Cundric never published a launch timeline beyond the September 2025 founding date.</p>
+<p>This is the most instructive calibration in the issue. A 30.7k following and 2,723 users produced $2,732 all-time — roughly <strong>$1 per user</strong> — because a $5.99–$8.99 one-time file has no compounding floor. The free demo removes trust friction, but it cannot fix unit economics that are too low for the traffic you have. If you copy this pattern, either sell a $49–$149 done-for-you setup alongside the sheet, or add a recurring reason to stay.</p>
+<h3 id="Case-3-Oranti-—-Demirci-Software-Services-0-to-683-MRR-on-a-20-month-stack"><a href="#Case-3-Oranti-—-Demirci-Software-Services-0-to-683-MRR-on-a-20-month-stack" class="headerlink" title="Case 3: Oranti — Demirci Software Services, $0 to $683 MRR on a $20&#x2F;month stack"></a>Case 3: Oranti — Demirci Software Services, $0 to $683 MRR on a $20&#x2F;month stack</h3><p><strong>Demirci Software Services</strong> (Türkiye, <strong>team size 1 person</strong>, bootstrapped) launched <strong>Oranti</strong> in <strong>November 2026</strong>: an iOS, Android and web AI face-analysis and glow-up coach that turns a selfie into a weekly plan with AI hairstyle try-ons. Face analysis runs <strong>on the user’s device</strong>; photos stay on the device. TrustMRR lists <strong>~2,500 users</strong>, pricing at <strong>$3.99&#x2F;week, $9.99&#x2F;month or $59.99&#x2F;year</strong>, and <strong>RevenueCat-verified $683 MRR, 116 active subscriptions and $808 all-time</strong> (synced <strong>January 2, 2027, 06:55 AM</strong>).</p>
+<p>The founder’s message states <strong>$0 to $680 MRR in 4 weeks</strong> (elsewhere “6 weeks”) with <strong>10.8% of new users paying in week one</strong>, <strong>95% of revenue from Türkiye</strong>, an Instagram account with <strong>1.9M views in 90 days</strong>, ad tests hitting <strong>3–5x ROAS</strong>, and <strong>$20&#x2F;month hosting</strong> on an existing Vercel account (Cloudflare could be $0). Stack: <strong>Capacitor, React, TypeScript, Supabase, PostgreSQL, RevenueCat, OpenAI, Vercel, Node.js</strong>; DR 0. The app is currently listed for sale at <strong>$10,000</strong> — an asking price, not a completed sale.</p>
+<p>Honest flags: <strong>$683 MRR is below our $2,800&#x2F;month bar</strong>, the 3–5x ROAS and week-one conversion are founder claims rather than audited ad accounts, the 4-week versus 6-week wording conflicts, and a face-appearance product is sensitive to platform policy and privacy expectations. What is copyable is not the niche but the <strong>cost floor and loop</strong>: a $20&#x2F;month infrastructure bill, a free first look at the result, and short-form content doing the distribution.</p>
+<h3 id="Calibration-larpr-—-Bryl-Lim-11-000-in-18-days-disqualified"><a href="#Calibration-larpr-—-Bryl-Lim-11-000-in-18-days-disqualified" class="headerlink" title="Calibration: larpr — Bryl Lim, $11,000 in 18 days, disqualified"></a>Calibration: larpr — Bryl Lim, $11,000 in 18 days, disqualified</h3><p><strong>Bryl Lim</strong> (Manila) launched <strong>larpr</strong> — “12 roadmaps, 24 No-AI builds and daily challenges” for practicing SQL, debugging, APIs, frontend and Linux — on <strong>November 28, 2026</strong>, during Marc Lou and Jack Friks’s $100K Hackathon, and said it made <strong>more than $11,000 in sales</strong> in the <strong>18 days</strong> to the contest close. An iPhone app followed nine days later. Organizers disqualified larpr because an unused iOS prototype had been started <strong>November 15</strong>, the day before the contest opened, and lesson text was reused. Friks said the same rule was applied to other entrants; Lim argued the prototype had <strong>0 users and $0</strong> and that he had been told existing apps could be bundled as a bonus. Revenue was <strong>self-reported, not payment-verified</strong>, and Lim did not disclose costs or acquisition channels. Use it as a reminder that a free daily-practice loop can convert fast, but verify your numbers and read contest rules before relying on them.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>The pattern in Cases 1–3 is <strong>one free artifact that proves the result, one paid version that removes friction or gives ownership</strong>, and <strong>a distribution surface that is not your personal follower count</strong>. You can run the whole loop below $300.</p>
+<ol>
+<li><strong>Choose the exact moment the output is worth showing.</strong> TranslateMom shows captioned clips under viral foreign-language videos; Write It Down opens a live spreadsheet; Oranti shows a face analysis before asking for a weekly plan. Tools: the existing feed or a public demo URL. Cost: <strong>$0</strong>. Pitfall: offering a free <em>blog post about</em> the result instead of the result itself.</li>
+<li><strong>Draw a hard line between public and paid.</strong> Public &#x3D; generic, shareable, one-shot, or anonymous. Paid &#x3D; private upload, longer runs, custom styling, a copy in your own Drive, or a recurring plan. Kaoh’s rule (“public translations on X are free”) is the cleanest version. Cost: <strong>$0</strong> to implement as a separate checkout. Pitfall: giving away the paid deliverable for free because you are afraid to charge — Kaoh sat at $0 for months to 5,000 users and called that his biggest mistake.</li>
+<li><strong>Price for the job, not for the software.</strong> A one-time $5.99 file (Write It Down) needs huge volume; a $3.99&#x2F;week or $9.99&#x2F;month plan (Oranti) compounds but faces App Store fees; a minute-credit pack plus annual discount (TranslateMom) fits episodic work better than a monthly subscription with <del>70% annual renewal. Tools: Stripe on web, RevenueCat for iOS, or a merchant of record. Cost: **</del>2.9% + $0.30** per Stripe card charge plus platform fees. Pitfall: copying a pure monthly SaaS model for a project-based task.</li>
+<li><strong>Model variable cost before you turn the free tier viral.</strong> Video, image and agent products are not 95%-margin CRUD apps. TranslateMom pays <strong>a couple of cents per translated minute</strong> on tens of thousands of free minutes; ClawBox (see Signal 2) bundles <strong>$10&#x2F;month of AI credits</strong> into a $29 plan. Tools: a per-task cost sheet, provider routing, caching&#x2F;deduplication, sponsorships or credit packs to offset free usage. Cost: <strong>$20–$100&#x2F;month</strong> starting ceiling (outside estimate). Pitfall: a free bot that grows faster than your bank account.</li>
+<li><strong>Build a second channel before the first one breaks.</strong> TranslateMom’s X bot drove discovery but rate limits and account locks pushed it into iOS Share Sheet, SEO free tools and a Chrome extension; Oranti paired ASO with Instagram content; Write It Down paired X with DR 22 search. Tools: Google Search Console, one app-store listing, one short-form account. Cost: <strong>$0–$30&#x2F;month</strong>. Pitfall: waking up after a platform policy change with no owned channel.</li>
+</ol>
+<p><strong>Your first step this week:</strong> pick one task where you can produce a real result in under 60 seconds with AI, <strong>publish three un-gated examples</strong> in the feed where your buyer already scrolls, and put a <strong>$9–$29 checkout</strong> behind one clearly named upgrade (private upload, custom version, or a copy they own). Get <strong>one payment before Friday</strong> — then write down the per-unit compute cost of the free examples you gave away.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><table>
+<thead>
+<tr>
+<th>Opportunity</th>
+<th>Target customer</th>
+<th>Entry approach</th>
+<th>Starting cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Free public caption&#x2F;dub preview, paid private export</strong> for a single language pair or niche (lectures, podcasts, real-estate tours)</td>
+<td>Creators and small agencies reposting across languages</td>
+<td>Tag-triggered bot or free 30-second clip on X&#x2F;TikTok; charge for full length, dubbing or watermark-free export</td>
+<td>~$30–$100&#x2F;mo inference + hosting (outside estimate)</td>
+</tr>
+<tr>
+<td><strong>Free live template, paid filled-in setup</strong> for a narrow spreadsheet or Notion system (freelance tax, rental bookkeeping, shift planning)</td>
+<td>Solo operators who abandon blank templates</td>
+<td>Publish a read-only live demo plus a $49–$149 “we populate your first month” option alongside a $8.99 self-serve copy</td>
+<td>$0–$20&#x2F;mo</td>
+</tr>
+<tr>
+<td><strong>Local-language AI self-improvement app</strong> in an underserved market (Turkish, Polish, Vietnamese, Arabic)</td>
+<td>18–34-year-olds on iOS&#x2F;Android</td>
+<td>On-device first result + weekly plan; ASO and short-form before&#x2F;after content; $3.99&#x2F;week or $9.99&#x2F;month via RevenueCat</td>
+<td>~$20–$100&#x2F;mo infra + $99 Apple Developer</td>
+</tr>
+<tr>
+<td><strong>Free daily practice challenges, paid structured roadmaps</strong> for one technical or language skill</td>
+<td>Junior devs and career switchers</td>
+<td>Ship one daily challenge in public; sell a fixed-price 12-roadmap bundle with a No-AI build requirement</td>
+<td>$0–$50&#x2F;mo</td>
+</tr>
+<tr>
+<td><strong>Managed setup for an open-source AI agent</strong> on WhatsApp or Telegram</td>
+<td>Non-technical solo operators who want an assistant but cannot host one</td>
+<td>Sell the hosted instance and ongoing debugging, not the code; bundle a stated monthly credit allowance</td>
+<td>~$20–$60&#x2F;mo server + credits (outside estimate)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. Selling code and “helpful content” is getting harder; distribution loops are the moat.</strong> In his <strong>December 22, 2026</strong> tenth year-in-review, <em>The End of an Era</em>, independent developer <strong>Cory Zue</strong> wrote that his flagship starter-kit business <strong>SaaS Pegasus is down 80% in annual revenue from its peak two years ago</strong>, and combined income from his personal projects fell from <strong>over $300k&#x2F;year at peak to roughly $65k in 2026</strong>. He attributed it to AI generating boilerplate code and flooding search and social with machine-made content, and noted he spent <strong>57.2% of his tracked 2026 hours (1,080 hours)</strong> on AI-engineering contract work for a Silicon Valley startup, versus <strong>17.1% (323 hours)</strong> on Pegasus. Indie Hackers reported on <strong>December 30–31</strong> that <strong>Marc Lou</strong>, whose 43 startups made <strong>$1.2 million in 2026</strong> and whose TrustMRR marketplace took in <strong>$455,034</strong>, said “what got me here is being replaced by AI in real time” and called TrustMRR “the only digital asset I own that you can’t prompt into existence.” Both are founder statements about their own numbers, not audited financials.<br><em>What it means for you:</em> do not build your moat out of boilerplate, starter kits or generic SEO articles — AI can print those. Put the free artifact inside the feed where your buyer already is (a bot reply, a live demo, a first result), and own an asset AI cannot clone: a verified revenue ledger, a delivery workflow, or a repeatable distribution channel.</p>
+<p><strong>2. Managed open-source agents are selling the setup, with a real recurring cost floor.</strong> <strong>Felipe Abello</strong> (1,621 X followers, DR 6) founded <strong>ClawBox</strong> in <strong>February 2026</strong> on top of the open-source OpenClaw project (189K+ GitHub stars): a dedicated hosted WhatsApp&#x2F;Telegram assistant with browser automation, email and scheduled tasks. <strong>$29&#x2F;month for founding members</strong> (40% off $49&#x2F;month, locked forever) <strong>includes $10&#x2F;month in AI credits</strong>, with extra credits sold separately. TrustMRR’s <strong>January 2, 2027, 09:16 AM</strong> Stripe sync shows <strong>$245 MRR, 5 active subscriptions and $3,135 all-time</strong> — far below $2,800&#x2F;month, an honest floor rather than a hit. Stack: Next.js, Supabase, Fly.io, Stripe.<br><em>What it means for you:</em> “I host it, configure it, and keep it running” is a sellable product even when the underlying software is free — but dedicated servers plus a $10 credit allowance set a hard margin floor. Price the managed service above the visible compute bill, and state the credit limit on the pricing page before you sell.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; team</th>
+<th>Startup cash &amp; stack</th>
+<th>Verified revenue (sync &#x2F; source)</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>TranslateMom</td>
+<td>Monta Kaoh + older brother (2 people), bootstrapped</td>
+<td>Personal savings from remote job; Whisper + ffmpeg + Firebase v1, now SvelteKit&#x2F;Vercel, Node, R2, Stripe, RevenueCat, Go bot workers; ~a couple of cents per translated minute</td>
+<td><strong>~$38k ARR &#x2F; $132k net</strong> (self-reported, IH interview Dec 30, 2026 — not processor-verified); &lt;2% free→paid, ~70% annual renewal, 126K–128K bot followers, 140K+ bot translations; iOS $0→$500 MRR in 6 months</td>
+<td>Free @TranslateMom X bot replies under viral clips; Reddit&#x2F;X&#x2F;HN launch; iOS Share Sheet, SEO free tools, Chrome extension, sponsor.mom</td>
+<td>Started 2023; v1 in ~1 month; ~5K monthly free users at $0 before credit paywall; $38k ARR by Dec 2026</td>
+</tr>
+<tr>
+<td>Write It Down</td>
+<td>Larsen Cundric (solo), Estonia, 30.7k X followers, DR 22</td>
+<td>Not disclosed; ~$0–$20&#x2F;mo outside estimate; Google Sheets + Stripe</td>
+<td><strong>$2,732 all-time &#x2F; $49 last 30d &#x2F; no active subs</strong> (Stripe via TrustMRR, Jan 2, 2027 02:01 PM); ~2,723 users; one-time $5.99 &#x2F; $8.99 &#x2F; bundle from $4.99 per person</td>
+<td>X audience + DR 22 search + live free demo sheet and free read-only dashboard</td>
+<td>Founded Sept 2025; v1 then v2; sales largely front-loaded, $49 in last 30d</td>
+</tr>
+<tr>
+<td>Oranti: Glow up &amp; Face Shape</td>
+<td>Demirci Software Services (solo), Türkiye, DR 0</td>
+<td><strong>$20&#x2F;mo hosting</strong> (founder-stated; Vercel, Cloudflare could be $0); Capacitor, React, Supabase, RevenueCat, OpenAI</td>
+<td><strong>$683 MRR &#x2F; 116 subs &#x2F; $808 all-time</strong> (RevenueCat via TrustMRR, Jan 2, 2027 06:55 AM); ~2,500 users; 10.8% week-one pay (founder claim); 95% Turkey; $10K asking price, unsold</td>
+<td>ASO + Instagram (1.9M views&#x2F;90d) + content marketing; ad tests 3–5x ROAS (founder claim)</td>
+<td>Founded Nov 2026; $0→$680 MRR in 4 weeks (elsewhere 6 weeks)</td>
+</tr>
+<tr>
+<td>larpr (calibration)</td>
+<td>Bryl Lim (solo), Manila</td>
+<td>Costs and channels not disclosed</td>
+<td><strong>&gt;$11,000 in 18 days</strong> (self-reported, IH Jan 1, 2027 — not payment-verified); disqualified from $100K Hackathon</td>
+<td>Free daily challenges + paid 12 roadmaps &#x2F; 24 No-AI builds; channel undisclosed</td>
+<td>Domain bought Nov 26, web + first sale Nov 28, iOS 9 days later, contest ended Dec 16</td>
+</tr>
+</tbody></table>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>TrustMRR</tag>
+        <tag>Side-Income</tag>
+        <tag>Stripe-Verified</tag>
+        <tag>RevenueCat-Verified</tag>
+      </tags>
+  </entry>
 </search>
