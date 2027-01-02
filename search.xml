@@ -140795,4 +140795,129 @@
         <tag>RevenueCat-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How Solo Founders Reach $21,960 MRR Without an Audience</title>
+    <url>/opc-report-2027-01-02-1853/</url>
+    <content><![CDATA[<h1 id="How-Solo-Founders-Reach-21-960-MRR-Without-an-Audience"><a href="#How-Solo-Founders-Reach-21-960-MRR-Without-an-Audience" class="headerlink" title="How Solo Founders Reach $21,960 MRR Without an Audience"></a>How Solo Founders Reach $21,960 MRR Without an Audience</h1><p><strong>OPC Report · January 2, 2027 · Case Collection Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Playbook"><a href="#This-Week’s-Playbook" class="headerlink" title="This Week’s Playbook"></a>This Week’s Playbook</h2><p>The three businesses below share an unpopular trait: <strong>none of them was built on a personal following</strong>. One founder had 265 X followers, one had a domain rated DR 6, and one never listed a marketing channel at all. All three sell to a buyer that already has a budget and a specific operational headache — a developer team tired of maintaining scrapers, a French executive who wants LinkedIn posts done, a multi-location manager who needs more Google reviews.</p>
+<p>Every revenue figure is <strong>Stripe-verified through TrustMRR</strong>, synced January 1–2, 2027. Revenue is gross cash or MRR, not profit. None of the founders published a full startup budget, so every cost figure labeled “outside estimate” comes from public tool prices and excludes founder hours. All three subjects are new to this report.</p>
+<h3 id="Case-1-Social-Fetch-—-Luke-Askew-201-to-11-203-MRR-with-265-X-followers"><a href="#Case-1-Social-Fetch-—-Luke-Askew-201-to-11-203-MRR-with-265-X-followers" class="headerlink" title="Case 1: Social Fetch — Luke Askew, $201 to $11,203 MRR with 265 X followers"></a>Case 1: Social Fetch — Luke Askew, $201 to $11,203 MRR with 265 X followers</h3><p><strong>Luke Askew</strong> (United Kingdom, 265 X followers) operates <strong>Social Fetch</strong> through Social Freak Ltd (UK company no. 14659411). It is a social-data API: one key, one JSON envelope (<code>{ data, meta }</code>), and a unified schema across <strong>240 endpoints on 25 platforms</strong> according to TrustMRR (the site now advertises 88 platforms and 1,100+ documented operations). The buyer is a developer, agency or research team building reputation monitoring, brand protection, influencer marketing or media monitoring that would otherwise have to maintain its own scrapers, proxies and browser fixes. TrustMRR lists <strong>founded March 2026</strong>; an April launch post and monthly revenue history put the first paying month in <strong>April 2026</strong>. The profile says “built and run solo,” while its team page lists <strong>3 people</strong> (Askew plus operations&#x2F;design and scraping specialists) and TrustMRR’s team field says 2–5 — treat it as a founder-led micro-team, not a strict one-person company.</p>
+<p>The pricing is deliberately low-friction: <strong>100 free credits with no card</strong>, 250 more for saving a card, non-expiring credit packs at <strong>$14 &#x2F; 1,000</strong>, <strong>$59 &#x2F; 25,000</strong> and <strong>$379 &#x2F; 230,000</strong>, plus monthly plans at <strong>$29 &#x2F; 18,000 credits</strong>, <strong>$79 &#x2F; 50,000</strong> and <strong>$225 &#x2F; 150,000</strong> (annual $310 &#x2F; $850 &#x2F; $2,430), a $999&#x2F;month Pro tier and $2,000+ one-off blocks. He added SDKs, n8n nodes, a hosted <strong>MCP server</strong> for Claude, ChatGPT, Cursor and Codex, and a separate pay-per-call endpoint settling in USDC on Base. The stack is <strong>Next.js, TypeScript, React, Tailwind, Node.js, PostgreSQL, Cloudflare, DigitalOcean, Vercel, Stripe and SendGrid</strong>. Startup cash was not disclosed; <strong>~$30–$100&#x2F;month</strong> for early hosting and database is an outside estimate, and proxy costs are folded into retrieval.</p>
+<p>Distribution is the part to copy. Askew did not post a build-in-public thread every day. He went after <strong>long-tail tool searches</strong> such as “linkedin profile viewer” and “linkedin viewer” — 235 ranked keywords, roughly 40% branded, with organic search making up <strong>65.22% of visits</strong> in one Similarweb snapshot and <strong>83.9%</strong> in a November 2026 traffic breakdown. <strong>Product Hunt #3 on April 28, 2026</strong> gave a one-week spike, followed by a second launch on July 7. Founder-listed channels on TrustMRR also include blog, Google Ads and YouTube Ads; Domain Rating is <strong>43</strong>.</p>
+<p>The verified monthly curve (TrustMRR &#x2F; Stripe snapshots): <strong>April 2026 $201 → May $890 → June $2,245 → July $1,223 → August $3,222 ($1,046 MRR, 24 subs) → September $4,788 ($2,155 MRR, 47 subs) → October $6,663 ($4,455 MRR, 104 subs, $19,232 all-time)</strong>. The <strong>January 1, 2027, 10:16 AM</strong> sync shows <strong>$11,203 MRR, 195 active subscriptions and $69,536 all-time</strong>, with roughly <strong>980,000 API requests in 30 days across 320+ active accounts</strong> and self-stated 99.8% uptime. Honest caveats: maintaining 88 platform connectors is a permanent maintenance burden, public-data scraping sits in a gray legal zone that varies by jurisdiction, and the gap between “built and run solo” and a 3-person team page matters if you are calculating your own hours.</p>
+<h3 id="Case-2-Redak-—-Maxime-Lamy-€490-month-done-for-you-LinkedIn-posts-21-960-MRR"><a href="#Case-2-Redak-—-Maxime-Lamy-€490-month-done-for-you-LinkedIn-posts-21-960-MRR" class="headerlink" title="Case 2: Redak — Maxime Lamy, €490&#x2F;month done-for-you LinkedIn posts, $21,960 MRR"></a>Case 2: Redak — Maxime Lamy, €490&#x2F;month done-for-you LinkedIn posts, $21,960 MRR</h3><p><strong>Maxime Lamy</strong> (France) founded <strong>Redak</strong> in <strong>September 2026</strong> with the team behind agency Skaale; TrustMRR lists <strong>2–5 people, bootstrapped, Domain Rating 6</strong>, and <strong>LinkedIn as the only marketing channel</strong>. This is not a pure software product — it is a <strong>productized service</strong> with a fixed price and a 72-hour delivery promise: copywriting, design, scheduling and community management for French-speaking executives, founders, coaches and B2B consultants who know LinkedIn brings clients but do not have hours to write, illustrate, reply and follow up.</p>
+<p>Pricing is blunt: <strong>€490 excluding tax per month for 10 posts</strong>, <strong>€790 for 20 posts</strong> plus industry news and a monthly review, and custom enterprise plans from three profiles. The first week of community management is included, there is no contract, and there is a satisfaction-or-refund promise. The stack is essentially <strong>Stripe plus human craft</strong> — startup cash was not disclosed, and <strong>~$30–$100&#x2F;month</strong> for design, scheduling and AI drafting tools is an outside estimate. The real input is 2–5 people’s writing and design time, so this is a “small team” blueprint rather than a pure solo-software blueprint.</p>
+<p>The <strong>January 2, 2027, 05:56 AM</strong> TrustMRR sync (Stripe API) shows <strong>$21,960 MRR from 30 active subscriptions, $70,370 all-time</strong>, and <strong>$32,667 in the last 30 days (+4% versus the prior period)</strong>. A December third-party snapshot on MRR Wars showed <strong>+94.4% 30-day MRR growth</strong>, a <strong>60% profit margin</strong> and only <strong>143 visitors and 1,137 Google impressions in 30 days</strong> — the margin figure is a platform estimate, not audited profit, and tiny site traffic is plausible because deals come from LinkedIn conversations, not a website funnel. The caution is concentration: <strong>30 clients at €490–€790&#x2F;month</strong> means losing three accounts is a 10% revenue hit, and fulfillment does not scale without hiring.</p>
+<h3 id="Case-3-MyFrank-—-Joseph-Lecomte-employee-attributed-Google-reviews-at-16-779-MRR"><a href="#Case-3-MyFrank-—-Joseph-Lecomte-employee-attributed-Google-reviews-at-16-779-MRR" class="headerlink" title="Case 3: MyFrank — Joseph Lecomte, employee-attributed Google reviews at $16,779 MRR"></a>Case 3: MyFrank — Joseph Lecomte, employee-attributed Google reviews at $16,779 MRR</h3><p><strong>Joseph Lecomte</strong> (Rennes, France) is co-founder of <strong>MyFrank</strong>, founded <strong>June 2025</strong>, bootstrapped, built with <strong>Vue.js, PHP and Stripe</strong>, Domain Rating <strong>28</strong>, about <strong>300 users</strong>. The product gives each frontline employee a QR code so every Google review is attributed to a specific person; managers run challenges, rewards and per-location leaderboards. The buyer is a <strong>multi-site hospitality, retail or franchise operator</strong> that already understands Google ratings drive walk-in traffic but cannot get staff to ask customers consistently. A plain QR poster failed because nobody knew which employee earned the credit; attributing the review turned it into an internal game.</p>
+<p>The <strong>January 2, 2027, 08:45 AM</strong> TrustMRR sync (Stripe API) shows <strong>$16,779 MRR, 200 active subscriptions and $94,701 all-time</strong> — roughly <strong>$84 average revenue per subscription</strong>, from a small user base with no published paid-ad spend. Marketing channels and startup costs are <strong>not disclosed</strong> on TrustMRR; <strong>~$30–$100&#x2F;month</strong> for shared hosting and tooling is an outside estimate. MyFrank is currently listed for sale at <strong>$600,000</strong> (an asking price, not a completed sale), and Lecomte’s founder message says he wants to focus time and capital on another core project, describing the product as having “strong margins, low operational complexity.” Treat that as a founder claim, not a verified margin. The lesson for a one-person builder is the <strong>pricing and the wedge</strong>: a narrow, measurable operational metric sold to a business with an existing revenue line, not a consumer app competing for attention.</p>
+<hr>
+<h2 id="How-to-Copy-This"><a href="#How-to-Copy-This" class="headerlink" title="How to Copy This"></a>How to Copy This</h2><p>All three cases follow the same sequence: <strong>find a buyer with a budget, remove one measurable operational cost, charge enough that the buyer does not need a sales call, and distribute where that buyer already looks.</strong> You do not need 65,000 followers first.</p>
+<ol>
+<li><strong>Pick a pain with a budget attached, not a hobby.</strong> Askew targeted teams paying ~$2,025&#x2F;month to maintain their own scrapers (his own pricing-page estimate: 8 hours&#x2F;month per platform at $75&#x2F;hour plus $75 proxies). Lamy targeted executives who can bill €490&#x2F;month for outsourced LinkedIn presence. Lecomte targeted multi-location operators whose Google rating affects daily foot traffic. Tools: 10 conversations with people who already pay for a workaround. Cost: <strong>$0</strong>. Pitfall: choosing a consumer annoyance where the median verified earner is $107&#x2F;month (see Signal 1).</li>
+<li><strong>Ship a tiny, testable unit before building a platform.</strong> Social Fetch’s first paid unit was a $14 credit pack behind 100 free credits; Redak’s was 10 posts in 72 hours; MyFrank’s was one QR code tied to one employee. Put a live checkout on that single unit. Tools: Stripe (or a merchant of record), a simple landing page, one delivery workflow. Cost: <strong>~$20–$100&#x2F;month</strong> (outside estimate). Pitfall: spending three months on dashboards and integrations before anyone pays.</li>
+<li><strong>Win distribution through search or direct outreach, not a follower count.</strong> With 265 X followers and DR 6, neither social feed could carry these businesses. Askew ranked for tool-intent keywords (“linkedin profile viewer”); Lamy worked LinkedIn directly; Social Fetch’s November traffic breakdown was <strong>83.9% search</strong>. Tools: Google Search Console, a plain keyword list, LinkedIn DMs to the exact job title you serve. Cost: <strong>$0–$30&#x2F;month</strong>. Pitfall: measuring likes instead of qualified searches and replies.</li>
+<li><strong>Sell the ongoing chore, not the one-off file.</strong> Credit packs that never expire bring Askew’s users back; €490&#x2F;month buys Redak’s weekly production; per-employee review tracking becomes a monthly management ritual. Strings of repeat purchases are why $69,536 and $94,701 all-time do not depend on one viral launch. Pitfall: a one-time $29 download with no reason to return.</li>
+<li><strong>Watch fulfillment and concentration as revenue grows.</strong> A 3-person team maintaining 88 platform connectors, 30 LinkedIn clients at €490–€790, or 200 multi-site subscriptions all have a ceiling tied to human hours or upstream breakage. Track time per customer and top-three-client share from month one, and raise prices before hiring. Pitfall: scaling ad spend into a service you cannot deliver.</li>
+</ol>
+<p><strong>Your first step this week:</strong> list <strong>10 businesses in one narrow category</strong> that already pay for a workaround (an agency, a clinic chain, a reseller team), and ask each what the workaround costs in dollars and hours. Pick the single step they all complain about, price a <strong>$49–$149 test</strong> that removes only that step, and get one paying customer before Friday.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><table>
+<thead>
+<tr>
+<th>Opportunity</th>
+<th>Target customer</th>
+<th>Entry approach</th>
+<th>Starting cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Unified data API for one neglected platform group</strong> (job boards, property listings, local event calendars)</td>
+<td>Dev teams and AI agents building monitoring or research tools</td>
+<td>Start with 3 platforms, one JSON schema, 100 free credits, non-expiring packs; rank for “X profile&#x2F;data viewer” tool keywords</td>
+<td>~$30–$100&#x2F;mo infra (outside estimate)</td>
+</tr>
+<tr>
+<td><strong>Productized LinkedIn or X ghostwriting in a single language&#x2F;niche</strong></td>
+<td>B2B consultants and founders in French, German, Spanish or Japanese markets</td>
+<td>Fixed €490&#x2F;month for 10 posts + 72h first delivery + free community management week; distribute via LinkedIn DMs, not a website</td>
+<td>~$30–$100&#x2F;mo tools; own writing time</td>
+</tr>
+<tr>
+<td><strong>Per-employee review attribution for single-site local businesses</strong></td>
+<td>Restaurants, salons, clinics with 5–30 staff</td>
+<td>One QR-per-employee tracker + weekly leaderboard; start at one city and one vertical before building multi-location features</td>
+<td>~$30–$80&#x2F;mo (outside estimate)</td>
+</tr>
+<tr>
+<td><strong>Scraper-upkeep insurance for small data teams</strong></td>
+<td>Startups whose Apify&#x2F;Playwright scripts break when a platform changes</td>
+<td>A $99–$299&#x2F;month monitoring + repair retainer with explicit endpoint SLAs and a public post-mortem log</td>
+<td>$0–$50&#x2F;mo</td>
+</tr>
+<tr>
+<td><strong>MCP + USDC pay-per-call wrapper for an existing niche dataset</strong></td>
+<td>AI coding agents and indie builders who want to pay per lookup without an account</td>
+<td>Ship a hosted MCP server plus a small no-account USDC endpoint alongside your normal Stripe checkout</td>
+<td>~$40–$120&#x2F;mo (outside estimate)</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. The January 2027 Stringers Indie Revenue Index (13,233 payment-verified products, data through January 2) shows why B2B beats build-in-public.</strong> Only <strong>44.2%</strong> earned anything in the last 30 days, and the median among earners is <strong>$155&#x2F;month</strong>; <strong>10.5%</strong> pass $1,000&#x2F;month. <strong>B2B products pass $1,000 at 13.6% with a $207 median</strong>, versus <strong>10.3% and $107 for B2C</strong>. Channel shares above $1,000&#x2F;month are highest for <strong>Influencers (33.6%), Meta Ads (33.1%), TikTok Ads (32.1%) and Affiliate (29.9%)</strong>, while <strong>SEO is 12.0%, Reddit 8.6%, X &#x2F; Twitter 7.9% and Hacker News 5.1%</strong> — the report explicitly warns these are self-reported shares, not causation, because products that buy ads are often already making money. <strong>40.4%</strong> of products above $1,000 earn mostly from one-time payments or credits rather than subscriptions, and of the 1,379 products above $1,000 in May 2026, <strong>70.7% were still above $1,000 in November</strong> while <strong>13.6% fell below $100</strong>.<br><em>What it means for you:</em> do not take a $155 median or an X&#x2F;HN launch as your baseline. Pick a B2B buyer with a budget, treat credits and one-time deliverables as legitimate revenue, and budget for a distribution channel that actually reaches buyers rather than other indie developers.</p>
+<p><strong>2. Hosting math is now a margin decision, not a technical detail.</strong> On <strong>December 28, 2026</strong>, supastarter founder <strong>Jonathan Wilke</strong> said he was moving his marketing site from Vercel to Cloudflare “to test it and see for myself.” The estimate that prompted him (published by Melvyn, reported by Indie Hackers on <strong>January 1, 2027</strong>) models <strong>100 million requests&#x2F;month</strong> with 30% running code and 10 ms of CPU per dynamic request: Vercel Pro’s Flat Rate CDN counts all 100 million requests and lands on the <strong>$300 tier ($320&#x2F;month with the $20 Pro plan)</strong>, while Cloudflare Workers Paid bills only the 30 million dynamic requests, pricing out at <strong>$16.40 before storage (~$17.38 with Melvyn’s storage estimate)</strong> because static-asset requests are free and unlimited. At 1 million requests the same model gives <strong>$20 vs $5.98</strong>. These are estimates built on stated assumptions, not vendor quotes, and Cloudflare’s own limits and egress still apply.<br><em>What it means for you:</em> if you sell an API, credit pack or high-traffic directory, model hosting at 10× your current volume before fixing prices — a flat-rate CDN tier can quietly eat the gross margin that made your $14 or $29 offer work.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; team</th>
+<th>Estimated startup cash</th>
+<th>Verified revenue (sync date)</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Social Fetch</td>
+<td>Luke Askew; 3-person micro-team (TrustMRR says “built and run solo”), 265 X followers</td>
+<td>Not disclosed; ~$30–$100&#x2F;mo early infra outside estimate; proxy costs not separated</td>
+<td><strong>$11,203 MRR &#x2F; 195 subs &#x2F; $69,536 all-time</strong> (Stripe via TrustMRR, Jan 1, 2027); ~980K API calls&#x2F;30d, 320+ accounts</td>
+<td>Long-tail SEO (235 keywords, 65–84% search traffic), Product Hunt #3 Apr 28 2026, blog, some Google&#x2F;YouTube Ads; DR 43</td>
+<td>Launched Apr 2026; $201 Apr → $2,245 Jun → $4,455 MRR Oct → $11,203 MRR Jan 1, 2027</td>
+</tr>
+<tr>
+<td>Redak</td>
+<td>Maxime Lamy; 2–5 people (agency Skaale)</td>
+<td>Not disclosed; ~$30–$100&#x2F;mo tools outside estimate; main cost is copywriting&#x2F;design labor</td>
+<td><strong>$21,960 MRR &#x2F; 30 subs &#x2F; $70,370 all-time</strong> (Stripe via TrustMRR, Jan 2, 2027); last 30d $32,667; 60% margin snapshot unverified</td>
+<td>LinkedIn only; DR 6; ~143 visitors&#x2F;30d in third-party snapshot</td>
+<td>Founded Sept 2026; €490&#x2F;€790 per month; 72h first posts; ~$13.7K MRR Nov 20 → $21,960 MRR Jan 2</td>
+</tr>
+<tr>
+<td>MyFrank</td>
+<td>Joseph Lecomte (co-founder), France</td>
+<td>Not disclosed; ~$30–$100&#x2F;mo hosting outside estimate; Vue.js + PHP + Stripe</td>
+<td><strong>$16,779 MRR &#x2F; 200 subs &#x2F; $94,701 all-time</strong> (Stripe via TrustMRR, Jan 2, 2027); ~300 users</td>
+<td>Not disclosed on TrustMRR; DR 28</td>
+<td>Founded June 2025; $10,990 MRR Dec 19 → $16,779 MRR Jan 2; listed at $600K asking price, unsold</td>
+</tr>
+</tbody></table>
+<p><strong>Verification note:</strong> all three ledgers are read from connected Stripe API keys by TrustMRR; they are gross revenue, not profit, and are not audited. Cost and margin figures not attributed to founders are labeled outside estimates or unverified snapshots. Discrepancies between “built and run solo” and Social Fetch’s 3-person team page, and between MyFrank’s $600K listing and a completed sale, are stated explicitly rather than resolved by assumption.</p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>TrustMRR</tag>
+        <tag>Side-Income</tag>
+        <tag>Stripe-Verified</tag>
+      </tags>
+  </entry>
 </search>
