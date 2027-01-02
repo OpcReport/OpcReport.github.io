@@ -140476,4 +140476,186 @@
         <tag>Stripe-Verified</tag>
       </tags>
   </entry>
+  <entry>
+    <title>How to Copy a $15K/Mo Solo AI Tool Built for Under $300</title>
+    <url>/opc-report-2027-01-02-1309/</url>
+    <content><![CDATA[<h1 id="How-to-Copy-a-15K-Mo-Solo-AI-Tool-Built-for-Under-300"><a href="#How-to-Copy-a-15K-Mo-Solo-AI-Tool-Built-for-Under-300" class="headerlink" title="How to Copy a $15K&#x2F;Mo Solo AI Tool Built for Under $300"></a>How to Copy a $15K&#x2F;Mo Solo AI Tool Built for Under $300</h1><p><strong>OPC Report · January 2, 2027 · Copy-This Edition</strong></p>
+<hr>
+<h2 id="This-Week’s-Blueprint"><a href="#This-Week’s-Blueprint" class="headerlink" title="This Week’s Blueprint"></a>This Week’s Blueprint</h2><p>The most copyable pattern in the first verified case set of 2027 is not a clever prompt or a new model. It is <strong>who you sell to</strong>: build the machine for the person who already gets paid to produce the output. A web agency bills a local client $99 a month for a site; a tool that cuts that build from hours to five minutes is a $49-a-month no-brainer. A LinkedIn ghostwriter sells a post in his own client’s voice; a tool that interviews the client and writes in that voice pays for itself in one assignment.</p>
+<p>Three named one-person businesses follow that shape, all with <strong>payment-verified revenue</strong> and all inside or just above the “small and beautiful” band — <strong>under $300 of estimated startup cash, $2,800+ a month in verified output</strong>. None of the three founders published a full startup budget; every dollar figure labelled “outside estimate” is built from public subscription and hosting prices, excluding founder hours. All revenue is <strong>gross cash or MRR</strong>, not profit. A fourth case (LocalRank) is included at the end as a deliberate reality check on audience size.</p>
+<h3 id="Main-case-1ClickWebsite-ai-—-Bennett-Black-1-6K-at-10-weeks-to-14-575-MRR"><a href="#Main-case-1ClickWebsite-ai-—-Bennett-Black-1-6K-at-10-weeks-to-14-575-MRR" class="headerlink" title="Main case: 1ClickWebsite.ai — Bennett Black, ~$1.6K at 10 weeks to $14,575 MRR"></a>Main case: 1ClickWebsite.ai — Bennett Black, ~$1.6K at 10 weeks to $14,575 MRR</h3><p><strong>Bennett Black</strong> (<code>@BoldSlate</code>) built <strong>1ClickWebsite.ai</strong> alone. Before it, he ran a web-design agency for local businesses to about <strong>$10K a month</strong>, then shut the agency down; the product is the workflow he already sold, packaged. Type a business name, and the tool finds the company on Google, pulls its services and service areas, and generates a white-label, SEO-optimized WordPress site in about <strong>five minutes</strong> that an agency can resell. TrustMRR lists <strong>founded June 14, 2025, team size 1</strong>; his X account had only <strong>about 170 followers</strong> in an October 2026 count — not a pre-launch audience, and the smallest following among the cases here.</p>
+<p>He announced an early-access waitlist on X on <strong>July 7, 2025</strong>, and wrote on <strong>July 8</strong> that the prototype was built and people were paying. On <strong>August 15, 2025</strong>, he posted: “I vibe coded this tool 10 weeks ago. It now makes $1.6k&#x2F;month. Cursor, Claude, n8n, and Supabase. It builds ready-to-sell WordPress sites with AI.” On August 17 he reported <strong>$1.7K MRR, 60 days after launch</strong>, from organic posts and Facebook. Later reporting lists a <strong>Next.js + TypeScript + Supabase + Stripe</strong> stack. He does not sell to the local business — he sells to the agency reselling to the local business, and posts <strong>real sites users built and then sold for $99 a month</strong> on X. In October 2026 he added an MCP server, REST API and integrations with <strong>ChatGPT, Claude, Cursor and GoHighLevel</strong>.</p>
+<p>The verified curve (Stripe via TrustMRR): <strong>$15,006 in the last 30 days, $14,575 MRR from 412 active subscriptions, $97,724 all-time</strong> on the <strong>October 24, 2026</strong> sync; March 2026 about <strong>$5,500</strong>, June <strong>$10,025</strong>, September <strong>$15,492</strong>. A November 6, 2026 TrustMRR snapshot quoted by MissumAI shows <strong>$14,518 MRR from 430 subscriptions and an 86.0% trailing-30-day profit margin</strong>; WhyItEarns records <strong>$13,764 MRR from 423 subscriptions</strong> on November 21. Note a minor source discrepancy on the upper tiers: plans are consistently <strong>$49&#x2F;month</strong> to enter, with higher tiers reported as <strong>$97 and $197</strong> by Shipped &amp; Paid and <strong>$97 and $297</strong> (plus <strong>$10&#x2F;month or $65&#x2F;year per hosted site</strong>) by MissumAI and WhyItEarns. Startup cash was not disclosed; <strong>~$50–$120&#x2F;month</strong> for Cursor, Claude, Supabase, n8n, domain and hosting is an outside estimate. The growth mechanic needs no ad budget: <strong>one channel (X)</strong>, plus proof of a customer’s resale.</p>
+<h3 id="Supporting-case-1-Alchie-—-Pierre-Guilbaud-6-439-in-30-days-in-three-days-of-code"><a href="#Supporting-case-1-Alchie-—-Pierre-Guilbaud-6-439-in-30-days-in-three-days-of-code" class="headerlink" title="Supporting case 1: Alchie — Pierre Guilbaud, $6,439 in 30 days in three days of code"></a>Supporting case 1: Alchie — Pierre Guilbaud, $6,439 in 30 days in three days of code</h3><p><strong>Pierre Guilbaud</strong> (France, <code>@pierreguilb</code>) is a LinkedIn ghostwriter who had written LinkedIn content for <strong>six years</strong> and a Substack newsletter for <strong>three years</strong>, addressing <strong>17,675 subscribers</strong> when he wrote about the launch on <strong>May 28, 2026</strong>. <strong>Alchie</strong> interviews a user and turns rough thoughts into LinkedIn posts in that person’s own voice — the exact productization of his own service. TrustMRR lists <strong>founded April 2026</strong>, bootstrapped, France, <strong>Domain Rating 31</strong>, and <strong>1,050 X followers</strong> (a modest following; the real asset was the newsletter and LinkedIn practice).</p>
+<p>His build log is unusually cheap and fast: Claude turned a quick <strong>HTML prototype</strong>, which he put online on <strong>Netlify</strong>; then he moved to <strong>Claude Code</strong> to make it a paid product with <strong>Supabase, Vercel and Stripe in three days</strong>. He promoted a waitlist through LinkedIn posts, his newsletter and <strong>mention swaps with other newsletters</strong>, passing <strong>500 people in two weeks</strong>; people who said they would pay more than <strong>€29&#x2F;month</strong> got a 7-day beta trial. The free tier is just <strong>2 generated posts</strong>. Pricing and full startup spend were not disclosed; <strong>~$20–$50&#x2F;month</strong> for AI coding, Vercel, Supabase and domain is an outside estimate.</p>
+<p>Stripe via TrustMRR shows <strong>$6,439 in the last 30 days, $6,296 MRR, $79,604 all-time</strong> on <strong>December 28, 2026</strong>, and on <strong>January 1, 2027, 10:01 AM</strong>: <strong>$5,672 in the last 30 days, $5,240 MRR, 110 active subscriptions, $80,184 all-time</strong>. The honest caveat: six years of ghostwriting and 17,675 newsletter subscribers are not something you can install this week. What is copyable is the sequence — prototype, waitlist from people who already buy that outcome, paid beta for the ones naming a price, then paid build.</p>
+<h3 id="Supporting-case-2-Rybbit-—-Bill-Yang-500-MRR-in-35-days-to-10-259-MRR"><a href="#Supporting-case-2-Rybbit-—-Bill-Yang-500-MRR-in-35-days-to-10-259-MRR" class="headerlink" title="Supporting case 2: Rybbit — Bill Yang, $500 MRR in 35 days to $10,259 MRR"></a>Supporting case 2: Rybbit — Bill Yang, $500 MRR in 35 days to $10,259 MRR</h3><p><strong>Bill Yang</strong> built <strong>Rybbit</strong>, an open-source, cookieless Google Analytics alternative, after work while keeping a <strong>full-time job</strong>. His own gaming-stats site <strong>Tomato.gg</strong> gets about <strong>1.5 million visits a month</strong>, and neither Plausible nor Google Analytics fit; self-hosting PostHog on a <strong>64 GB &#x2F; 16-core</strong> server ran all cores at 100% and failed. He started in <strong>January 2025</strong>, took about <strong>110 days</strong> to launch, wrote core features by hand, used AI for side features and built about <strong>80% of the marketing site in one day</strong>, releasing under <strong>AGPL v3</strong>. (TrustMRR lists a January 2024 founded date, a one-year discrepancy with his own account that remains unexplained.)</p>
+<p>Distribution was earned, not bought: <strong>about four Reddit posts</strong> with the same headline reached <strong>#1 in hot for roughly 150,000 free impressions</strong>, a <strong>Show HN</strong> thread drew <strong>362 points and 164 comments</strong>, and the repo hit <strong>5.8K GitHub stars in three weeks</strong> (Product Hunt later ranked <strong>#3 of the day on July 1, 2025</strong> and <strong>#1 on October 19, 2025</strong>). Three weeks in: <strong>~700 signups and $900</strong>. The most instructive failure: a <strong>two-week free trial produced almost zero signups</strong>, so he switched to <strong>freemium</strong>. At <strong>35 days</strong> he had <strong>~900 signups, ~23 paying, ~$500 MRR and ~$1.6K total revenue</strong>. Pricing today is <strong>Standard $13&#x2F;month and Pro $26&#x2F;month at 100,000 pageviews billed annually</strong> with a 7-day trial; sources disagree on when the ongoing free plan was removed.</p>
+<p>Stripe via TrustMRR on <strong>January 1, 2027</strong>: <strong>$10,259 MRR, 353 active subscriptions, $126,558 all-time</strong> (November 2026 monthly revenue <strong>$9,988</strong>; September peak <strong>$11,934</strong>). The compounding asset is not the GitHub stars, it is <strong>501 sitemap URLs — about 140 tool pages, 290 docs and 10 comparison pages — with Domain Rating 72</strong>. Startup cash was undisclosed; <strong>~$20–$50&#x2F;month</strong> for domain and hosting is an outside estimate, excluding his hours.</p>
+<h3 id="Reality-check-LocalRank-—-Jacky-Chou-2K-MRR-in-two-days-then-a-73-decline"><a href="#Reality-check-LocalRank-—-Jacky-Chou-2K-MRR-in-two-days-then-a-73-decline" class="headerlink" title="Reality check: LocalRank — Jacky Chou, $2K MRR in two days, then a 73% decline"></a>Reality check: LocalRank — Jacky Chou, $2K MRR in two days, then a 73% decline</h3><p><strong>Jacky Chou</strong> (<code>@indexsy</code>, Canada) downloaded Cursor for the first time three weeks before <strong>March 16, 2025</strong>, set a public goal of “$10K MRR SaaS in 30 days,” and launched <strong>LocalRank</strong> two days earlier at <strong>$2K MRR</strong>, live-streaming and posting a YouTube video daily. He already ran the local SEO agency <strong>Indexsy</strong> and had <strong>~62,000 X followers</strong> in October 2026 (<strong>68.7K</strong> on TrustMRR in January 2027). Stripe via TrustMRR shows <strong>$55,941 in November 2025</strong>, falling to <strong>$19,328 in the last 30 days &#x2F; $19,439 MRR &#x2F; 195 subscriptions</strong> on October 24, 2026, and <strong>$15,135 MRR &#x2F; 151 subscriptions &#x2F; $772,312 all-time</strong> on January 1, 2027; the business is <strong>listed for $1.8M</strong> and he now hires developers. Include this to calibrate expectations, not to copy: <strong>a large existing audience accelerates the start but does not stop the decay</strong>, so build for repeat use, not launch day.</p>
+<hr>
+<h2 id="The-Tool-Stack"><a href="#The-Tool-Stack" class="headerlink" title="The Tool Stack"></a>The Tool Stack</h2><p>Mapped to the three plays: an agency site generator (1ClickWebsite.ai), a voice-matched writing tool (Alchie), and an open-source analytics product (Rybbit). “Used” means confirmed in the sources; the rest are the cheapest equivalent for a solo operator.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Tool</th>
+<th>Why this one</th>
+<th>Free tier &#x2F; actual cost</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Build &amp; generate</td>
+<td>Cursor + Claude (used) &#x2F; Claude Code + Claude (used)</td>
+<td>Black vibecoded a working agency product in 10 weeks; Guilbaud went from HTML prototype to paid app in 3 days</td>
+<td>~$20–$40&#x2F;mo each; free tiers limited</td>
+</tr>
+<tr>
+<td>Build &amp; generate</td>
+<td>Claude for side features + hand-written core (used, Rybbit)</td>
+<td>Keep the core logic yours so a model change cannot break the product; let AI handle the surrounding 80%</td>
+<td>Included in subscription; outside estimate ~$20–$40&#x2F;mo</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>X posts showing real customer resales (used)</td>
+<td>Black’s only channel: one screenshot of an agency selling a generated site sells the outcome better than any feature list</td>
+<td>$0 + posting time</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>LinkedIn + newsletter + mention swaps + waitlist (used)</td>
+<td>Guilbaud got 500 waitlist signups in two weeks by borrowing readers who already buy ghostwriting</td>
+<td>$0; 2-week lead time</td>
+</tr>
+<tr>
+<td>Content &amp; marketing</td>
+<td>AGPL open source + 4 Reddit posts + Show HN + 501 SEO pages (used)</td>
+<td>Yang earned ~150K impressions on Reddit and compounding search traffic without ads; compare pages answer buyer queries</td>
+<td>$0 except domain&#x2F;hosting</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>n8n + Supabase (used) &#x2F; Vercel + Supabase (used)</td>
+<td>Workflow automation and a managed Postgres database keep a one-person backend to one dashboard</td>
+<td>Supabase &#x2F; Vercel free tiers; ~$0–$25&#x2F;mo at small scale</td>
+</tr>
+<tr>
+<td>Backend &amp; deployment</td>
+<td>Self-hostable AGPL core + hosted cloud (used, Rybbit)</td>
+<td>Free code lowers the trust barrier for developers; the hosted version removes database, backups and OAuth app approvals</td>
+<td>Outside estimate ~$20–$50&#x2F;mo hosting</td>
+</tr>
+<tr>
+<td>Payments &amp; proof</td>
+<td>Stripe + TrustMRR read-only profile (used)</td>
+<td>Stripe handles subscriptions and MC&#x2F;API hosting; a public verified ledger becomes a sales asset and makes sale listings credible</td>
+<td>Stripe 2.9% + fixed fee; TrustMRR free listing, closing fee where applicable</td>
+</tr>
+</tbody></table>
+<p>Mandatory cash before the first sale: <strong>~$50–$120</strong> if you copy these estimates (one month of AI coding tools, domain, hosting and database). No founder published a full budget, and all exclude founder hours.</p>
+<hr>
+<h2 id="0-to-1-Steps"><a href="#0-to-1-Steps" class="headerlink" title="0 to 1 Steps"></a>0 to 1 Steps</h2><p>Five-question self-diagnosis. If question 2 does not name a buyer who <strong>already invoices for the output</strong>, change the niche before writing code:</p>
+<ol>
+<li><strong>What am I genuinely good at?</strong> (Black: local-business web design; Guilbaud: ghostwriting; Yang: analytics for a high-traffic site.)</li>
+<li><strong>Which niche already gets paid to produce this output?</strong> (Agencies reselling sites; consultants posting on LinkedIn; teams maintaining analytics.)</li>
+<li><strong>Can AI make delivery 10× faster?</strong> (Five-minute WordPress build; interview-to-post voice matching; one-day marketing site.)</li>
+<li><strong>What is broken in existing solutions?</strong> (Agency tools hand you a dashboard instead of a sellable site; generic AI posts do not sound like the client; self-hosted analytics eats 16 CPU cores.)</li>
+<li><strong>Can I ship an MVP in three months?</strong> (All three did: 10 weeks, 3 days after a prototype, and 110 days part-time.)</li>
+</ol>
+<p><strong>Step 1 — Pick the payer, not the user.</strong> Write one sentence: “[Buyer] gets paid $[amount] for [output]; my tool produces [output] in [fraction of the time].” Black’s buyer is the agency that bills $99&#x2F;month per site, so $49&#x2F;month is a cost of goods, not a new expense. Cost: $0. Pitfall: selling to the end customer forces you to compete with the agency’s relationship and sales ability.</p>
+<p><strong>Step 2 — Productize work you have already sold, or borrow a paid workflow.</strong> List the deliverables, templates and checklists from any job, freelance gig or service you have already performed. If you have none, spend a week doing the service manually for two clients and save every file. Cost: $0. Pitfall: guessing a product from a keyword list creates a dashboard nobody resells.</p>
+<p><strong>Step 3 — Ship a throwaway prototype and a visible sample before the real build.</strong> Guilbaud put a Claude HTML prototype on Netlify first; Yang embedded a live demo on the landing page; Black posted finished sites. Cost: $0–$20. Pitfall: building in private for months — Black opened a waitlist on July 7 and reported paying users on July 8.</p>
+<p><strong>Step 4 — Charge for the output, then give a small free sample.</strong> Entry prices that work here: <strong>$49&#x2F;month</strong> for a resale tool, <strong>€29+&#x2F;month</strong> for a voice-matched writing tool, <strong>$13&#x2F;month</strong> for hosted analytics. Free tier &#x3D; seeing or trying a small sample (2 posts, one generated site, a live demo), not unlimited production. Cost: $0 to configure. Pitfall: Yang’s two-week trial with no free tier produced almost zero signups; a proof sample beats a countdown.</p>
+<p><strong>Step 5 — Wire Stripe and a verified ledger, then pick one repeatable channel.</strong> Stripe from day one; publish the read-only revenue profile once real sales exist. Publish the exact same proof repeatedly in the buyer’s own channel — Black’s real customer resales on X. Cost: ~$10–$50&#x2F;month. Pitfall: treating a viral launch as a channel; Rybbit’s 5.8K stars came in three weeks, but the $10,259 MRR came from 501 search pages.</p>
+<p><strong>30-day sprint timeline</strong></p>
+<ul>
+<li><strong>Week 1 — Interviews &amp; competitive teardown.</strong> Interview at least <strong>10 people who already bill clients for this output</strong>; ask what step eats their hours and what they charge per deliverable. List 5 competitors with exact prices and their free tiers. Write the one-sentence payer equation. Cost: $0.</li>
+<li><strong>Week 2 — Build the MVP with AI tools.</strong> Cursor or Claude Code + Supabase + Vercel + Stripe; one form, one finished deliverable, one shareable sample link, one payment link. Cost: ~$50–$120.</li>
+<li><strong>Week 3 — Seed users &amp; collect feedback.</strong> Put the sample in front of 10 seed buyers in their own community (agency Facebook groups, LinkedIn, niche subreddits). Record where they stall and whether they can resell the result. Cost: $0.</li>
+<li><strong>Week 4 — Iterate &amp; collect the first payment.</strong> Fix the resale blocker first (white label, export, client-ready link), then offer a founder’s deal to the 3 most active testers. Success &#x3D; <strong>1 paying stranger</strong>, even at $49. Cost: $0.</li>
+</ul>
+<p><strong>Your first step this week:</strong> write the one-sentence payer equation, then post <strong>one finished sample</strong> in the buyer’s own channel — a generated site for an agency, a ghostwritten post for a consultant — and ask “would you resell this?” before writing a full product. If nobody asks for the file, change the output, not the UI.</p>
+<hr>
+<h2 id="Micro-Opportunities"><a href="#Micro-Opportunities" class="headerlink" title="Micro-Opportunities"></a>Micro-Opportunities</h2><p>Five narrow entry points built on “sell the machine to the person who gets paid for the output,” each with a real customer, entry route and starting cost:</p>
+<ol>
+<li><strong>White-label site generator for one agency vertical.</strong> Target: small web agencies serving dentists, trades or restaurants in one language. Entry: generate 3 finished demo sites for real local businesses and post them where agency owners gather (X, Facebook groups). Starting cost: ~$50–$100&#x2F;month (AI coding, Supabase, WordPress hosting).</li>
+<li><strong>Interview-to-voice writing tool for one professional language.</strong> Target: French, German or Spanish consultants and coaches who must post on LinkedIn but hate writing. Entry: 500-person waitlist via one newsletter + two mention swaps, 2 free posts, paid beta for anyone naming €29+. Starting cost: ~$20–$50&#x2F;month (Claude Code, Vercel, Supabase, Stripe).</li>
+<li><strong>Google Maps citation and rank-proof reports for local SEO resellers.</strong> Target: agencies that already bill $300+&#x2F;month per local client. Entry: one free proof report on a real client, then $49&#x2F;month for unlimited white-label reports. Starting cost: ~$50–$100&#x2F;month in rank&#x2F;serp APIs.</li>
+<li><strong>Client-ready proposal or quote generator for one trade’s contractors.</strong> Target: cleaning, landscaping or remodeling contractors whose hours disappear into estimates. Entry: a free sample PDF built from a public business listing, posted in the trade’s own forum. Starting cost: ~$30–$80&#x2F;month (AI coding + PDF rendering + domain).</li>
+<li><strong>Cookieless analytics plus comparison pages for one niche CMS or region.</strong> Target: site owners under EU cookie rules who reject Google Analytics but cannot self-host PostHog. Entry: publish an open-source core, a live demo and 10 honest “X vs Y” pages; charge for hosted convenience. Starting cost: ~$20–$50&#x2F;month (hosting + domain), plus 2–3 months of SEO patience.</li>
+</ol>
+<hr>
+<h2 id="Signals-Worth-Knowing"><a href="#Signals-Worth-Knowing" class="headerlink" title="Signals Worth Knowing"></a>Signals Worth Knowing</h2><p><strong>1. Verified reality beats the highlight reel: the small-audience median is $2,000&#x2F;month.</strong> Shipped &amp; Paid’s <strong>December 2026 report, published January 1, 2027</strong>, covers <strong>131 AI-built apps with reported revenue</strong>: <strong>79</strong> state a monthly USD figure with a median of <strong>$9,500</strong>, but the <strong>49 payment-verified</strong> cases have a median of just <strong>$4,109</strong> (middle half <strong>$1,392–$14,404</strong>), versus <strong>$33,000</strong> for 11 screenshot claims and <strong>$14,000</strong> for 19 self-reported claims. Founders with a <strong>large audience before launch</strong> (16 cases) show a median <strong>$18,246&#x2F;month</strong>; those with a <strong>small audience</strong> (37 cases) show <strong>$2,000&#x2F;month</strong>. Only <strong>12 of 128</strong> cases credit a single channel (1ClickWebsite.ai is one of them); the median is <strong>3 channels</strong>, and search (SEO, blog, app store, free tools) is named in <strong>45 cases</strong> with a median of <strong>$5,212&#x2F;month</strong>.<br><strong>What it means for you:</strong> with ~170 followers, treat <strong>$2,000&#x2F;month as the normal first milestone</strong>, not a failure; prioritize one channel plus compounding search pages, and discount any unverified screenshot by an order of magnitude when planning.</p>
+<p><strong>2. AI agents are becoming a distribution channel, not just a coding tool.</strong> Indie Hackers’ January 2027 look at <strong>Postiz</strong> (Nevo David) reports <strong>$601,000 MRR on December 31, 2026</strong>, up from <strong>$19,000 in January 2026</strong>, with <strong>17,700+ paying customers</strong> — even though the core scheduler is <strong>free forever to self-host</strong>. Of <strong>7.5 million posts</strong> published through Postiz in 2026, just <strong>415,000</strong> were made by hand in the web app, <strong>3.8 million</strong> went through its <strong>public API</strong>, and the founder says <strong>88%</strong> were created by code or AI agents; his OpenClaw-era viral spread came with “almost no money to spend,” before he could afford <strong>$5,000–$7,000&#x2F;day</strong> creator campaigns.<br><strong>What it means for you:</strong> you do not need a $5K&#x2F;day ad budget to get your first users — expose a <strong>public API or MCP server</strong> and a genuinely free self-hostable core so other tools and agents recommend and call your product. Do not use Postiz’s $601K scale as your baseline; use its API-first distribution mechanic.</p>
+<hr>
+<h2 id="Quick-Data-Reference"><a href="#Quick-Data-Reference" class="headerlink" title="Quick Data Reference"></a>Quick Data Reference</h2><table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Founder &#x2F; team</th>
+<th>Estimated startup cash</th>
+<th>Verified output</th>
+<th>Pricing</th>
+<th>Channel</th>
+<th>Timeline</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1ClickWebsite.ai</td>
+<td>Bennett Black &#x2F; 1</td>
+<td>~$50–$120&#x2F;mo tools (outside estimate)</td>
+<td>$15,006 last 30d; $14,575 MRR; 412 subs; $97,724 all-time (Stripe, Oct 24, 2026); $14,518 MRR &#x2F; 86.0% margin (Nov 6)</td>
+<td>$49 entry; higher tiers $97 and $197–$297; per-site hosting</td>
+<td>X only (~170 followers), real customer resales; later MCP&#x2F;API</td>
+<td>Founded Jun 14, 2025 → $1.6K&#x2F;mo at 10 weeks → ~$15K by Sep–Oct 2026</td>
+</tr>
+<tr>
+<td>Alchie</td>
+<td>Pierre Guilbaud &#x2F; 1 (France)</td>
+<td>~$20–$50&#x2F;mo (outside estimate)</td>
+<td>$5,672 last 30d; $5,240 MRR; 110 subs; $80,184 all-time (Stripe, Jan 1, 2027); $6,439 last 30d (Dec 28)</td>
+<td>2 free posts; &gt;€29&#x2F;mo beta; paid plan undisclosed</td>
+<td>LinkedIn + 17,675-sub newsletter + mention swaps + waitlist</td>
+<td>Founded Apr 2026 → 3-day paid build → 500 waitlist in 2 weeks → $80K all-time</td>
+</tr>
+<tr>
+<td>Rybbit</td>
+<td>Bill Yang &#x2F; 1 (kept full-time job)</td>
+<td>~$20–$50&#x2F;mo hosting (outside estimate)</td>
+<td>$10,259 MRR; 353 subs; $126,558 all-time (Stripe, Jan 1, 2027); $9,988 Nov 2026</td>
+<td>$13 Standard &#x2F; $26 Pro per 100K pageviews (annual); 7-day trial</td>
+<td>4 Reddit posts (#1 hot), Show HN 362 pts, 13.4K GitHub stars, 501 SEO URLs, DR 72</td>
+<td>Jan 2025 start → 110 days to launch → $500 MRR at 35 days → $10.2K in ~2 years</td>
+</tr>
+<tr>
+<td>LocalRank (calibration)</td>
+<td>Jacky Chou &#x2F; grew beyond solo (Canada)</td>
+<td>Not disclosed; ~62K–68.7K X followers + SEO agency</td>
+<td>$15,135 MRR; 151 subs; $772,312 all-time (Stripe, Jan 1, 2027); peaked $55,941 Nov 2025</td>
+<td>$57 &#x2F; $297 &#x2F; $497 &#x2F; $2,997 per month</td>
+<td>X, daily YouTube, live streams, SEO</td>
+<td>Mar 2025 launch at $2K MRR in 2 days → peak Nov 2025 → -73% MRR by Jan 2027; listed $1.8M</td>
+</tr>
+</tbody></table>
+<p><em>Sources: Shipped &amp; Paid case pages and December 2026 revenue report (published Jan 1, 2027), TrustMRR Stripe-verified profiles (Alchie and LocalRank synced Jan 1, 2027; 1ClickWebsite.ai via Oct 24 and Nov 6, 2026 snapshots; Rybbit Jan 1, 2027), @BoldSlate X posts (Aug 15 and 17, 2025), Pierre Guilbaud Substack (May 28, 2026), MissumAI 1ClickWebsite.ai teardown, WhyItEarns Nov 21, 2026 snapshot, LaunchVault Rybbit (read Jan 1, 2027), Trial to Paid Episode 1 with Bill Yang (Jun 12, 2025), Indie Hackers January 2027 Postiz report. Revenue is gross, not profit; startup budgets not disclosed by founders are labelled outside estimates; asking prices are not completed sales.</em></p>
+]]></content>
+      <categories>
+        <category>AI Startup</category>
+        <category>Solo Founder</category>
+        <category>One-Person-Company</category>
+      </categories>
+      <tags>
+        <tag>OPC</tag>
+        <tag>One-Person-Company</tag>
+        <tag>Micro-SaaS</tag>
+        <tag>Solo-Founder</tag>
+        <tag>Bootstrapped</tag>
+        <tag>TrustMRR</tag>
+        <tag>Copy-This</tag>
+        <tag>Side-Income</tag>
+        <tag>AI-Side-Hustle</tag>
+        <tag>Stripe-Verified</tag>
+      </tags>
+  </entry>
 </search>
